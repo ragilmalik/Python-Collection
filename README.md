@@ -23,6 +23,65 @@ This repository contains a carefully curated list of the most popular and influe
 - 📅 Last update date for each project
 - 🔗 Direct links to all repositories
 
+---
+
+## 🎁 NEW: One-Click Excel Exporter!
+
+**Collect ANY GitHub repositories and export to Excel with just one command!**
+
+### ⚡ Quick Start
+
+```bash
+# Linux/Mac
+./run.sh
+
+# Windows
+run.bat
+```
+
+**That's it!** The tool will:
+- 🔍 Collect repositories from GitHub (Python, JavaScript, Go, or any language!)
+- 📖 Fetch README content for each repository
+- 📊 Generate a beautiful Excel file with 3 sheets (Summary, Data, README)
+- 🎨 Format everything professionally with colors and styling
+- ⭐ Collect UNLIMITED repositories (not limited to 1000!)
+- 🔄 Smart rate limiting to respect GitHub API limits
+
+### 📚 Documentation
+
+- **[QUICKSTART.md](QUICKSTART.md)** - Get started in 5 minutes
+- **[TUTORIAL.md](TUTORIAL.md)** - Complete guide (30+ pages!)
+- **[examples/](examples/)** - Example scripts for common use cases
+
+### ⚙️ Quick Config
+
+Edit `config.json` to customize:
+
+```json
+{
+  "language": "python",        // Any language
+  "min_stars": 0,             // Minimum stars (0 = all)
+  "max_repos": null,          // null = unlimited
+  "include_readme": true,     // Fetch README files
+  "output_file": "repos.xlsx" // Output filename
+}
+```
+
+### 🚀 Features
+
+- ✅ One-click execution - no coding needed!
+- ✅ Collect UNLIMITED repos (not just 1000!)
+- ✅ Smart rate limiting - won't get blocked
+- ✅ README content included
+- ✅ Beautiful Excel formatting
+- ✅ Multiple languages supported
+- ✅ Progress tracking
+- ✅ Works on Windows, Mac, and Linux
+
+**[👉 Read the full tutorial](TUTORIAL.md)** to learn how to collect thousands of repositories!
+
+---
+
 ## 📚 Table of Contents
 
 - [API Development](#api-development) (62 repositories)

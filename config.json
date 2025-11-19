@@ -1,0 +1,14 @@
+{
+  "language": "python",
+  "min_stars": 0,
+  "max_repos": null,
+  "include_readme": true,
+  "output_file": "github_python_repos.xlsx",
+  "comments": {
+    "language": "The programming language to search for (e.g., 'python', 'javascript', 'go')",
+    "min_stars": "Minimum number of stars (0 = all repos with at least 0 stars)",
+    "max_repos": "Maximum number of repos to collect (null = unlimited, collect as many as possible)",
+    "include_readme": "Whether to fetch and include README content (true/false)",
+    "output_file": "Name of the output Excel file"
+  }
+}
