@@ -7,8 +7,8 @@
 
 ## 📊 Collection Statistics
 
-- **Total Projects**: 2,077
-- **Total Stars**: ⭐ 28,704,756
+- **Total Projects**: 3,077
+- **Total Stars**: ⭐ 31,948,875
 - **Categories**: 18
 - **Last Updated**: 2025-11-19
 
@@ -25,837 +25,26 @@ This repository contains a carefully curated list of the most popular and influe
 
 ## 📚 Table of Contents
 
-- [API Development](#api-development) (120 repositories)
-- [Audio & Video](#audio-video) (118 repositories)
-- [CLI Tools](#cli-tools) (130 repositories)
-- [Computer Vision](#computer-vision) (73 repositories)
-- [Data Science & Analytics](#data-science-analytics) (140 repositories)
-- [Database](#database) (255 repositories)
-- [DevOps & Automation](#devops-automation) (133 repositories)
-- [GUI Applications](#gui-applications) (57 repositories)
-- [Game Development](#game-development) (13 repositories)
-- [Machine Learning & AI](#machine-learning-ai) (797 repositories)
-- [Natural Language Processing](#natural-language-processing) (105 repositories)
-- [Networking](#networking) (129 repositories)
-- [Scientific Computing](#scientific-computing) (15 repositories)
-- [Security & Cryptography](#security-cryptography) (77 repositories)
-- [Testing](#testing) (47 repositories)
-- [Utilities & Tools](#utilities-tools) (788 repositories)
-- [Web Frameworks](#web-frameworks) (82 repositories)
-- [Web Scraping](#web-scraping) (44 repositories)
+- [API Development](#api-development) (160 repositories)
+- [Audio & Video](#audio-video) (175 repositories)
+- [CLI Tools](#cli-tools) (172 repositories)
+- [Computer Vision](#computer-vision) (114 repositories)
+- [Data Science & Analytics](#data-science-analytics) (172 repositories)
+- [Database](#database) (352 repositories)
+- [DevOps & Automation](#devops-automation) (185 repositories)
+- [GUI Applications](#gui-applications) (76 repositories)
+- [Game Development](#game-development) (22 repositories)
+- [Machine Learning & AI](#machine-learning-ai) (1129 repositories)
+- [Natural Language Processing](#natural-language-processing) (146 repositories)
+- [Networking](#networking) (182 repositories)
+- [Scientific Computing](#scientific-computing) (20 repositories)
+- [Security & Cryptography](#security-cryptography) (115 repositories)
+- [Testing](#testing) (62 repositories)
+- [Utilities & Tools](#utilities-tools) (1230 repositories)
+- [Web Frameworks](#web-frameworks) (127 repositories)
+- [Web Scraping](#web-scraping) (61 repositories)
 
 ---
-
-## Machine Learning & AI
-
-| # | Repository | Description | Stars | Last Update |
-|---|------------|-------------|-------|-------------|
-| 1 | [free-programming-books](https://github.com/EbookFoundation/free-programming-books) | :books: Freely available programming books | ⭐ 377,099 | 2025-11-19 |
-| 2 | [AutoGPT](https://github.com/Significant-Gravitas/AutoGPT) | AutoGPT is the vision of accessible AI for everyone, to use and to build on. Our mission is to pr... | ⭐ 179,786 | 2025-11-19 |
-| 3 | [stable-diffusion-webui](https://github.com/AUTOMATIC1111/stable-diffusion-webui) | Stable Diffusion web UI | ⭐ 158,329 | 2025-11-19 |
-| 4 | [transformers](https://github.com/huggingface/transformers) | 🤗 Transformers: the model-definition framework for state-of-the-art machine learning models in te... | ⭐ 152,696 | 2025-11-19 |
-| 5 | [langflow](https://github.com/langflow-ai/langflow) | Langflow is a powerful tool for building and deploying AI-powered agents and workflows. | ⭐ 138,672 | 2025-11-19 |
-| 6 | [langchain](https://github.com/langchain-ai/langchain) | 🦜🔗 The platform for reliable agents. | ⭐ 119,998 | 2025-11-19 |
-| 7 | [pytorch](https://github.com/pytorch/pytorch) | Tensors and Dynamic neural networks in Python with strong GPU acceleration | ⭐ 95,200 | 2025-11-19 |
-| 8 | [ComfyUI](https://github.com/comfyanonymous/ComfyUI) | The most powerful and modular diffusion model GUI, api and backend with a graph/nodes interface. | ⭐ 93,958 | 2025-11-19 |
-| 9 | [awesome-llm-apps](https://github.com/Shubhamsaboo/awesome-llm-apps) | Collection of awesome LLM apps with AI Agents and RAG using OpenAI, Anthropic, Gemini and opensou... | ⭐ 78,903 | 2025-11-19 |
-| 10 | [models](https://github.com/tensorflow/models) | Models and examples built with TensorFlow | ⭐ 77,670 | 2025-11-19 |
-
-<details>
-<summary>Show 787 more Machine Learning & AI repositories...</summary>
-
-| # | Repository | Description | Stars | Last Update |
-|---|------------|-------------|-------|-------------|
-| 11 | [funNLP](https://github.com/fighting41love/funNLP) | 中英文敏感词、语言检测、中外手机/电话归属地/运营商查询、名字推断性别、手机号抽取、身份证抽取、邮箱抽取、中日文人名库、中文缩写库、拆字词典、词汇情感值、停用词、反动词表、暴恐词表、繁简体转换、英文模拟中文发音、汪峰歌词生成器、职业名称词库、同义词库、反义词库、否定词库、汽车品牌词库、汽车零件词库、连续英文切割、各种中文词向量、公司名字大全、古诗词库、IT词库、财经词库、成语词库、地名词库、历史名人词库、诗词词库、医学词库、饮食词库、法律词库、汽车词库、动物词库、中文聊天语料、中文谣言数据、百度中文问答数据集、句子相似度匹配算法集合、bert资源、文本生成&摘要相关工具、cocoNLP信息抽取工具、国内电话号码正则匹配、清华大学XLORE:中英文跨语言百科知识图谱、清华大学人工智能技术系列报告、自然语言生成、NLU太难了系列、自动对联数据及机器人、用户名黑名单列表、罪名法务名词及分类模型、微信公众号语料、cs224n深度学习自然语言处理课程、中文手写汉字识别、中文自然语言处理 语料/数据集、变量命名神器、分词语料库+代码、任务型对话英文数据集、ASR 语音数据集 + 基于深度学习的中文语音识别系统、笑声检测器、Microsoft多语言数字/单位/如日期时间识别包、中华新华字典数据库及api(包括常用歇后语、成语、词语和汉字)、文档图谱自动生成、SpaCy 中文模型、Common Voice语音识别数据集新版、神经网络关系抽取、基于bert的命名实体识别、关键词(Keyphrase)抽取包pke、基于医疗领域知识图谱的问答系统、基于依存句法与语义角色标注的事件三元组抽取、依存句法分析4万句高质量标注数据、cnocr：用来做中文OCR的Python3包、中文人物关系知识图谱项目、中文nlp竞赛项目及代码汇总、中文字符数据、speech-aligner: 从“人声语音”及其“语言文本”产生音素级别时间对齐标注的工具、AmpliGraph: 知识图谱表示学习(Python)库：知识图谱概念链接预测、Scattertext 文本可视化(python)、语言/知识表示工具：BERT & ERNIE、中文对比英文自然语言处理NLP的区别综述、Synonyms中文近义词工具包、HarvestText领域自适应文本挖掘工具（新词发现-情感分析-实体链接等）、word2word：(Python)方便易用的多语言词-词对集：62种语言/3,564个多语言对、语音识别语料生成工具：从具有音频/字幕的在线视频创建自动语音识别(ASR)语料库、构建医疗实体识别的模型（包含词典和语料标注）、单文档非监督的关键词抽取、Kashgari中使用gpt-2语言模型、开源的金融投资数据提取工具、文本自动摘要库TextTeaser: 仅支持英文、人民日报语料处理工具集、一些关于自然语言的基本模型、基于14W歌曲知识库的问答尝试--功能包括歌词接龙and已知歌词找歌曲以及歌曲歌手歌词三角关系的问答、基于Siamese bilstm模型的相似句子判定模型并提供训练数据集和测试数据集、用Transformer编解码模型实现的根据Hacker News文章标题自动生成评论、用BERT进行序列标记和文本分类的模板代码、LitBank：NLP数据集——支持自然语言处理和计算人文学科任务的100部带标记英文小说语料、百度开源的基准信息抽取系统、虚假新闻数据集、Facebook: LAMA语言模型分析，提供Transformer-XL/BERT/ELMo/GPT预训练语言模型的统一访问接口、CommonsenseQA：面向常识的英文QA挑战、中文知识图谱资料、数据及工具、各大公司内部里大牛分享的技术文档 PDF 或者 PPT、自然语言生成SQL语句（英文）、中文NLP数据增强（EDA）工具、英文NLP数据增强工具 、基于医药知识图谱的智能问答系统、京东商品知识图谱、基于mongodb存储的军事领域知识图谱问答项目、基于远监督的中文关系抽取、语音情感分析、中文ULMFiT-情感分析-文本分类-语料及模型、一个拍照做题程序、世界各国大规模人名库、一个利用有趣中文语料库 qingyun 训练出来的中文聊天机器人、中文聊天机器人seqGAN、省市区镇行政区划数据带拼音标注、教育行业新闻语料库包含自动文摘功能、开放了对话机器人-知识图谱-语义理解-自然语言处理工具及数据、中文知识图谱：基于百度百科中文页面-抽取三元组信息-构建中文知识图谱、masr: 中文语音识别-提供预训练模型-高识别率、Python音频数据增广库、中文全词覆盖BERT及两份阅读理解数据、ConvLab：开源多域端到端对话系统平台、中文自然语言处理数据集、基于最新版本rasa搭建的对话系统、基于TensorFlow和BERT的管道式实体及关系抽取、一个小型的证券知识图谱/知识库、复盘所有NLP比赛的TOP方案、OpenCLaP：多领域开源中文预训练语言模型仓库、UER：基于不同语料+编码器+目标任务的中文预训练模型仓库、中文自然语言处理向量合集、基于金融-司法领域(兼有闲聊性质)的聊天机器人、g2pC：基于上下文的汉语读音自动标记模块、Zincbase 知识图谱构建工具包、诗歌质量评价/细粒度情感诗歌语料库、快速转化「中文数字」和「阿拉伯数字」、百度知道问答语料库、基于知识图谱的问答系统、jieba_fast 加速版的jieba、正则表达式教程、中文阅读理解数据集、基于BERT等最新语言模型的抽取式摘要提取、Python利用深度学习进行文本摘要的综合指南、知识图谱深度学习相关资料整理、维基大规模平行文本语料、StanfordNLP 0.2.0：纯Python版自然语言处理包、NeuralNLP-NeuralClassifier：腾讯开源深度学习文本分类工具、端到端的封闭域对话系统、中文命名实体识别：NeuroNER vs. BertNER、新闻事件线索抽取、2019年百度的三元组抽取比赛：“科学空间队”源码、基于依存句法的开放域文本知识三元组抽取和知识库构建、中文的GPT2训练代码、ML-NLP - 机器学习(Machine Learning)NLP面试中常考到的知识点和代码实现、nlp4han:中文自然语言处理工具集(断句/分词/词性标注/组块/句法分析/语义分析/NER/N元语法/HMM/代词消解/情感分析/拼写检查、XLM：Facebook的跨语言预训练语言模型、用基于BERT的微调和特征提取方法来进行知识图谱百度百科人物词条属性抽取、中文自然语言处理相关的开放任务-数据集-当前最佳结果、CoupletAI - 基于CNN+Bi-LSTM+Attention 的自动对对联系统、抽象知识图谱、MiningZhiDaoQACorpus - 580万百度知道问答数据挖掘项目、brat rapid annotation tool: 序列标注工具、大规模中文知识图谱数据：1.4亿实体、数据增强在机器翻译及其他nlp任务中的应用及效果、allennlp阅读理解:支持多种数据和模型、PDF表格数据提取工具 、 Graphbrain：AI开源软件库和科研工具，目的是促进自动意义提取和文本理解以及知识的探索和推断、简历自动筛选系统、基于命名实体识别的简历自动摘要、中文语言理解测评基准，包括代表性的数据集&基准模型&语料库&排行榜、树洞 OCR 文字识别 、从包含表格的扫描图片中识别表格和文字、语声迁移、Python口语自然语言处理工具集(英文)、 similarity：相似度计算工具包，java编写、海量中文预训练ALBERT模型 、Transformers 2.0 、基于大规模音频数据集Audioset的音频增强 、Poplar：网页版自然语言标注工具、图片文字去除，可用于漫画翻译 、186种语言的数字叫法库、Amazon发布基于知识的人-人开放领域对话数据集 、中文文本纠错模块代码、繁简体转换 、 Python实现的多种文本可读性评价指标、类似于人名/地名/组织机构名的命名体识别数据集 、东南大学《知识图谱》研究生课程(资料)、. 英文拼写检查库 、 wwsearch是企业微信后台自研的全文检索引擎、CHAMELEON：深度学习新闻推荐系统元架构 、 8篇论文梳理BERT相关模型进展与反思、DocSearch：免费文档搜索引擎、 LIDA：轻量交互式对话标注工具 、aili - the fastest in-memory index in the East 东半球最快并发索引 、知识图谱车音工作项目、自然语言生成资源大全 、中日韩分词库mecab的Python接口库、中文文本摘要/关键词提取、汉字字符特征提取器 (featurizer)，提取汉字的特征（发音特征、字形特征）用做深度学习的特征、中文生成任务基准测评 、中文缩写数据集、中文任务基准测评 - 代表性的数据集-基准(预训练)模型-语料库-baseline-工具包-排行榜、PySS3：面向可解释AI的SS3文本分类器机器可视化工具 、中文NLP数据集列表、COPE - 格律诗编辑程序、doccano：基于网页的开源协同多语言文本标注工具 、PreNLP：自然语言预处理库、简单的简历解析器，用来从简历中提取关键信息、用于中文闲聊的GPT2模型：GPT2-chitchat、基于检索聊天机器人多轮响应选择相关资源列表(Leaderboards、Datasets、Papers)、(Colab)抽象文本摘要实现集锦(教程 、词语拼音数据、高效模糊搜索工具、NLP数据增广资源集、微软对话机器人框架 、 GitHub Typo Corpus：大规模GitHub多语言拼写错误/语法错误数据集、TextCluster：短文本聚类预处理模块 Short text cluster、面向语音识别的中文文本规范化、BLINK：最先进的实体链接库、BertPunc：基于BERT的最先进标点修复模型、Tokenizer：快速、可定制的文本词条化库、中文语言理解测评基准，包括代表性的数据集、基准(预训练)模型、语料库、排行榜、spaCy 医学文本挖掘与信息提取 、 NLP任务示例项目代码集、 python拼写检查库、chatbot-list - 行业内关于智能客服、聊天机器人的应用和架构、算法分享和介绍、语音质量评价指标(MOSNet, BSSEval, STOI, PESQ, SRMR)、 用138GB语料训练的法文RoBERTa预训练语言模型 、BERT-NER-Pytorch：三种不同模式的BERT中文NER实验、无道词典 - 有道词典的命令行版本，支持英汉互查和在线查询、2019年NLP亮点回顾、 Chinese medical dialogue data 中文医疗对话数据集 、最好的汉字数字(中文数字)-阿拉伯数字转换工具、 基于百科知识库的中文词语多词义/义项获取与特定句子词语语义消歧、awesome-nlp-sentiment-analysis - 情感分析、情绪原因识别、评价对象和评价词抽取、LineFlow：面向所有深度学习框架的NLP数据高效加载器、中文医学NLP公开资源整理 、MedQuAD：(英文)医学问答数据集、将自然语言数字串解析转换为整数和浮点数、Transfer Learning in Natural Language Processing (NLP) 、面向语音识别的中文/英文发音辞典、Tokenizers：注重性能与多功能性的最先进分词器、CLUENER 细粒度命名实体识别 Fine Grained Named Entity Recognition、 基于BERT的中文命名实体识别、中文谣言数据库、NLP数据集/基准任务大列表、nlp相关的一些论文及代码, 包括主题模型、词向量(Word Embedding)、命名实体识别(NER)、文本分类(Text Classificatin)、文本生成(Text Generation)、文本相似性(Text Similarity)计算等，涉及到各种与nlp相关的算法，基于keras和tensorflow 、Python文本挖掘/NLP实战示例、 Blackstone：面向非结构化法律文本的spaCy pipeline和NLP模型通过同义词替换实现文本“变脸” 、中文 预训练 ELECTREA 模型: 基于对抗学习 pretrain Chinese Model 、albert-chinese-ner - 用预训练语言模型ALBERT做中文NER 、基于GPT2的特定主题文本生成/文本增广、开源预训练语言模型合集、多语言句向量包、编码、标记和实现：一种可控高效的文本生成方法、 英文脏话大列表 、attnvis：GPT2、BERT等transformer语言模型注意力交互可视化、CoVoST：Facebook发布的多语种语音-文本翻译语料库，包括11种语言(法语、德语、荷兰语、俄语、西班牙语、意大利语、土耳其语、波斯语、瑞典语、蒙古语和中文)的语音、文字转录及英文译文、Jiagu自然语言处理工具 - 以BiLSTM等模型为基础，提供知识图谱关系抽取 中文分词 词性标注 命名实体识别 情感分析 新词发现 关键词 文本摘要 文本聚类等功能、用unet实现对文档表格的自动检测，表格重建、NLP事件提取文献资源列表 、 金融领域自然语言处理研究资源大列表、CLUEDatasetSearch - 中英文NLP数据集：搜索所有中文NLP数据集，附常用英文NLP数据集 、medical_NER - 中文医学知识图谱命名实体识别 、(哈佛)讲因果推理的免费书、知识图谱相关学习资料/数据集/工具资源大列表、Forte：灵活强大的自然语言处理pipeline工具集 、Python字符串相似性算法库、PyLaia：面向手写文档分析的深度学习工具包、TextFooler：针对文本分类/推理的对抗文本生成模块、Haystack：灵活、强大的可扩展问答(QA)框架、中文关键短语抽取工具 | ⭐ 77,313 | 2025-11-19 |
-| 12 | [Deep-Live-Cam](https://github.com/hacksider/Deep-Live-Cam) | real time face swap and one-click video deepfake with only a single image | ⭐ 75,828 | 2025-11-19 |
-| 13 | [d2l-zh](https://github.com/d2l-ai/d2l-zh) | 《动手学深度学习》：面向中文读者、能运行、可讨论。中英文版被70多个国家的500多所大学用于教学。 | ⭐ 73,927 | 2025-11-19 |
-| 14 | [browser-use](https://github.com/browser-use/browser-use) | 🌐 Make websites accessible for AI agents. Automate tasks online with ease. | ⭐ 72,712 | 2025-11-19 |
-| 15 | [screenshot-to-code](https://github.com/abi/screenshot-to-code) | Drop in a screenshot and convert it to clean code (HTML/Tailwind/React/Vue) | ⭐ 71,197 | 2025-11-19 |
-| 16 | [awesome-machine-learning](https://github.com/josephmisiti/awesome-machine-learning) | A curated list of awesome Machine Learning frameworks, libraries and software. | ⭐ 70,640 | 2025-11-19 |
-| 17 | [ragflow](https://github.com/infiniflow/ragflow) | RAGFlow is a leading open-source Retrieval-Augmented Generation (RAG) engine that fuses cutting-edge RAG with Agent capabilities to create a superior context layer for LLMs | ⭐ 67,962 | 2025-11-19 |
-| 18 | [ansible](https://github.com/ansible/ansible) | Ansible is a radically simple IT automation platform that makes your applications and systems easier to deploy and maintain. Automate everything from code deployment to network configuration to cloud management, in a language that approaches plain English, using SSH, with no agents to install on remote systems. https://docs.ansible.com. | ⭐ 67,044 | 2025-11-19 |
-| 19 | [OpenHands](https://github.com/OpenHands/OpenHands) | 🙌 OpenHands: Code Less, Make More | ⭐ 65,082 | 2025-11-19 |
-| 20 | [annotated_deep_learning_paper_implementations](https://github.com/labmlai/annotated_deep_learning_paper_implementations) | 🧑‍🏫 60+ Implementations/tutorials of deep learning papers with side-by-side notes 📝; including transformers (original, xl, switch, feedback, vit, ...), optimizers (adam, adabelief, sophia, ...), gans(cyclegan, stylegan2, ...), 🎮 reinforcement learning (ppo, dqn), capsnet, distillation, ... 🧠 | ⭐ 64,359 | 2025-11-19 |
-| 21 | [PaddleOCR](https://github.com/PaddlePaddle/PaddleOCR) | Turn any PDF or image document into structured data for your AI. A powerful, lightweight OCR toolkit that bridges the gap between images/PDFs and LLMs. Supports 100+ languages. | ⭐ 64,267 | 2025-11-19 |
-| 22 | [scikit-learn](https://github.com/scikit-learn/scikit-learn) | scikit-learn: machine learning in Python | ⭐ 64,064 | 2025-11-19 |
-| 23 | [keras](https://github.com/keras-team/keras) | Deep Learning for humans | ⭐ 63,570 | 2025-11-19 |
-| 24 | [vllm](https://github.com/vllm-project/vllm) | A high-throughput and memory-efficient inference and serving engine for LLMs | ⭐ 63,429 | 2025-11-19 |
-| 25 | [LLaMA-Factory](https://github.com/hiyouga/LLaMA-Factory) | Unified Efficient Fine-Tuning of 100+ LLMs & VLMs (ACL 2024) | ⭐ 62,694 | 2025-11-19 |
-| 26 | [MetaGPT](https://github.com/FoundationAgents/MetaGPT) | 🌟 The Multi-Agent Framework: First AI Software Company, Towards Natural Language Programming | ⭐ 59,560 | 2025-11-19 |
-| 27 | [Real-Time-Voice-Cloning](https://github.com/CorentinJ/Real-Time-Voice-Cloning) | Clone a voice in 5 seconds to generate arbitrary speech in real-time | ⭐ 58,864 | 2025-11-19 |
-| 28 | [yolov5](https://github.com/ultralytics/yolov5) | YOLOv5 🚀 in PyTorch > ONNX > CoreML > TFLite | ⭐ 56,075 | 2025-11-19 |
-| 29 | [crawl4ai](https://github.com/unclecode/crawl4ai) | 🚀🤖 Crawl4AI: Open-source LLM Friendly Web Crawler & Scraper. Don't be shy, join here: https://discord.gg/jP8KfhDhyN | ⭐ 56,069 | 2025-11-19 |
-| 30 | [face_recognition](https://github.com/ageitgey/face_recognition) | The world's simplest facial recognition api for Python and the command line | ⭐ 55,771 | 2025-11-19 |
-| 31 | [gpt-engineer](https://github.com/AntonOsika/gpt-engineer) | CLI platform to experiment with codegen. Precursor to: https://lovable.dev | ⭐ 55,037 | 2025-11-18 |
-| 32 | [faceswap](https://github.com/deepfakes/faceswap) | Deepfakes Software For All | ⭐ 54,723 | 2025-11-19 |
-| 33 | [OpenBB](https://github.com/OpenBB-finance/OpenBB) | Financial data platform for analysts, quants and AI agents. | ⭐ 54,638 | 2025-11-19 |
-| 34 | [GPT-SoVITS](https://github.com/RVC-Boss/GPT-SoVITS) | 1 min voice data can also be used to train a good TTS model! (few shot voice cloning) | ⭐ 52,355 | 2025-11-19 |
-| 35 | [autogen](https://github.com/microsoft/autogen) | A programming framework for agentic AI | ⭐ 51,800 | 2025-11-19 |
-| 36 | [nanoGPT](https://github.com/karpathy/nanoGPT) | The simplest, fastest repository for training/finetuning medium-sized GPTs. | ⭐ 49,745 | 2025-11-19 |
-| 37 | [spec-kit](https://github.com/github/spec-kit) | 💫 Toolkit to help you get started with Spec-Driven Development | ⭐ 49,594 | 2025-11-19 |
-| 38 | [ultralytics](https://github.com/ultralytics/ultralytics) | Ultralytics YOLO 🚀 | ⭐ 48,849 | 2025-11-19 |
-| 39 | [unsloth](https://github.com/unslothai/unsloth) | Fine-tuning & Reinforcement Learning for LLMs. 🦥 Train OpenAI gpt-oss, DeepSeek-R1, Qwen3, Gemma 3, TTS 2x faster with 70% less VRAM. | ⭐ 48,431 | 2025-11-19 |
-| 40 | [MoneyPrinterTurbo](https://github.com/harry0703/MoneyPrinterTurbo) | 利用AI大模型，一键生成高清短视频 Generate short videos with one click using AI LLM. | ⭐ 47,824 | 2025-11-19 |
-| 41 | [text-generation-webui](https://github.com/oobabooga/text-generation-webui) | The definitive Web UI for local AI, with powerful features and easy setup. | ⭐ 45,417 | 2025-11-19 |
-| 42 | [llama_index](https://github.com/run-llama/llama_index) | LlamaIndex is the leading framework for building LLM-powered agents over your data. | ⭐ 45,305 | 2025-11-19 |
-| 43 | [docling](https://github.com/docling-project/docling) | Get your documents ready for gen AI | ⭐ 44,268 | 2025-11-19 |
-| 44 | [TTS](https://github.com/coqui-ai/TTS) | 🐸💬 - a deep learning toolkit for Text-to-Speech, battle-tested in research and production | ⭐ 43,511 | 2025-11-19 |
-| 45 | [mem0](https://github.com/mem0ai/mem0) | Universal memory layer for AI Agents | ⭐ 43,304 | 2025-11-19 |
-| 46 | [airflow](https://github.com/apache/airflow) | Apache Airflow - A platform to programmatically author, schedule, and monitor workflows | ⭐ 43,243 | 2025-11-19 |
-| 47 | [cursor-free-vip](https://github.com/yeongpin/cursor-free-vip) | [Support 0.49.x]（Reset Cursor AI MachineID & Bypass Higher Token Limit） Cursor Ai ，自动重置机器ID ， 免费升级使用Pro功能: You've reached your trial request limit. / Too many free trial accounts used on this machine. Please upgrade to pro. We have this limit in place to prevent abuse. Please let us know if you believe this is a mistake. | ⭐ 42,645 | 2025-11-19 |
-| 48 | [ai-hedge-fund](https://github.com/virattt/ai-hedge-fund) | An AI Hedge Fund Team | ⭐ 42,371 | 2025-11-19 |
-| 49 | [streamlit](https://github.com/streamlit/streamlit) | Streamlit — A faster way to build and share data apps. | ⭐ 42,278 | 2025-11-19 |
-| 50 | [ailearning](https://github.com/apachecn/ailearning) | AiLearning：数据分析+机器学习实战+线性代数+PyTorch+NLTK+TF2 | ⭐ 41,733 | 2025-11-19 |
-| 51 | [ColossalAI](https://github.com/hpcaitech/ColossalAI) | Making large AI models cheaper, faster and more accessible | ⭐ 41,249 | 2025-11-19 |
-| 52 | [DeepSpeed](https://github.com/deepspeedai/DeepSpeed) | DeepSpeed is a deep learning optimization library that makes distributed training and inference easy, efficient, and effective. | ⭐ 40,735 | 2025-11-19 |
-| 53 | [crewAI](https://github.com/crewAIInc/crewAI) | Framework for orchestrating role-playing, autonomous AI agents. By fostering collaborative intelligence, CrewAI empowers agents to work together seamlessly, tackling complex tasks. | ⭐ 40,580 | 2025-11-19 |
-| 54 | [gradio](https://github.com/gradio-app/gradio) | Build and share delightful machine learning apps, all in Python. 🌟 Star to support our work! | ⭐ 40,561 | 2025-11-19 |
-| 55 | [ray](https://github.com/ray-project/ray) | Ray is an AI compute engine. Ray consists of a core distributed runtime and a set of AI Libraries for accelerating ML workloads. | ⭐ 39,900 | 2025-11-19 |
-| 56 | [chatgpt-on-wechat](https://github.com/zhayujie/chatgpt-on-wechat) | 基于大模型搭建的聊天机器人，同时支持 微信公众号、企业微信应用、飞书、钉钉 等接入，可选择ChatGPT/Claude/DeepSeek/文心一言/讯飞星火/通义千问/ Gemini/GLM-4/Kimi/LinkAI，能处理文本、语音和图片，访问操作系统和互联网，支持基于自有知识库进行定制企业智能客服。 | ⭐ 39,749 | 2025-11-19 |
-| 57 | [bert](https://github.com/google-research/bert) | TensorFlow code and pre-trained models for BERT | ⭐ 39,664 | 2025-11-19 |
-| 58 | [Deep-Learning-Papers-Reading-Roadmap](https://github.com/floodsung/Deep-Learning-Papers-Reading-Roadmap) | Deep Learning papers reading roadmap for anyone who are eager to learn this amazing tech! | ⭐ 39,365 | 2025-11-19 |
-| 59 | [FastChat](https://github.com/lm-sys/FastChat) | An open platform for training, serving, and evaluating large language models. Release repo for Vicuna and Chatbot Arena. | ⭐ 39,256 | 2025-11-19 |
-| 60 | [quivr](https://github.com/QuivrHQ/quivr) | Opiniated RAG for integrating GenAI in your apps 🧠   Focus on your product rather than the RAG. Easy integration in existing products with customisation!  Any LLM: GPT4, Groq, Llama. Any Vectorstore: PGVector, Faiss. Any Files. Anyway you want.  | ⭐ 38,624 | 2025-11-19 |
-| 61 | [aider](https://github.com/Aider-AI/aider) | aider is AI pair programming in your terminal | ⭐ 38,464 | 2025-11-19 |
-| 62 | [ChatTTS](https://github.com/2noise/ChatTTS) | A generative speech model for daily dialogue. | ⭐ 38,175 | 2025-11-19 |
-| 63 | [Open-Assistant](https://github.com/LAION-AI/Open-Assistant) | OpenAssistant is a chat-based assistant that understands tasks, can interact with third-party systems, and retrieve information dynamically to do so. | ⭐ 37,498 | 2025-11-18 |
-| 64 | [mindsdb](https://github.com/mindsdb/mindsdb) | Federated query engine for AI - The only MCP Server you'll ever need | ⭐ 37,348 | 2025-11-19 |
-| 65 | [GFPGAN](https://github.com/TencentARC/GFPGAN) | GFPGAN aims at developing Practical Algorithms for Real-world Face Restoration. | ⭐ 37,229 | 2025-11-19 |
-| 66 | [MockingBird](https://github.com/babysor/MockingBird) | 🚀AI拟声: 5秒内克隆您的声音并生成任意语音内容 Clone a voice in 5 seconds to generate arbitrary speech in real-time | ⭐ 36,772 | 2025-11-19 |
-| 67 | [Langchain-Chatchat](https://github.com/chatchat-space/Langchain-Chatchat) | Langchain-Chatchat（原Langchain-ChatGLM）基于 Langchain 与 ChatGLM, Qwen 与 Llama 等语言模型的 RAG 与 Agent 应用 \| Langchain-Chatchat (formerly langchain-ChatGLM), local knowledge based LLM (like ChatGLM, Qwen and Llama) RAG and Agent app with langchain  | ⭐ 36,588 | 2025-11-19 |
-| 68 | [copyparty](https://github.com/9001/copyparty) | Portable file server with accelerated resumable uploads, dedup, WebDAV, FTP, TFTP, zeroconf, media indexer, thumbnails++ all in one file, no deps | ⭐ 36,323 | 2025-11-19 |
-| 69 | [DragGAN](https://github.com/XingangPan/DragGAN) | Official Code for DragGAN (SIGGRAPH 2023) | ⭐ 35,987 | 2025-11-18 |
-| 70 | [supervision](https://github.com/roboflow/supervision) | We write your reusable computer vision tools. 💜 | ⭐ 35,932 | 2025-11-19 |
-| 71 | [pytorch-image-models](https://github.com/huggingface/pytorch-image-models) | The largest collection of PyTorch image encoders / backbones. Including train, eval, inference, export scripts, and pretrained weights -- ResNet, ResNeXT, EfficientNet, NFNet, Vision Transformer (ViT), MobileNetV4, MobileNet-V3 & V2, RegNet, DPN, CSPNet, Swin Transformer, MaxViT, CoAtNet, ConvNeXt, and more | ⭐ 35,798 | 2025-11-19 |
-| 72 | [manim](https://github.com/ManimCommunity/manim) | A community-maintained Python framework for creating mathematical animations.  | ⭐ 35,625 | 2025-11-19 |
-| 73 | [agno](https://github.com/agno-agi/agno) | Multi-agent framework, runtime and control plane. Built for speed, privacy, and scale. | ⭐ 35,347 | 2025-11-19 |
-| 74 | [paperless-ngx](https://github.com/paperless-ngx/paperless-ngx) | A community-supported supercharged document management system: scan, index and archive all your documents | ⭐ 34,320 | 2025-11-19 |
-| 75 | [minimind](https://github.com/jingyaogong/minimind) | 🚀🚀 「大模型」2小时完全从0训练26M的小参数GPT！🌏 Train a 26M-parameter GPT from scratch in just 2h! | ⭐ 33,976 | 2025-11-19 |
-| 76 | [qlib](https://github.com/microsoft/qlib) | Qlib is an AI-oriented Quant investment platform that aims to use AI tech to empower Quant Research, from exploring ideas to implementing productions. Qlib supports diverse ML modeling paradigms, including supervised learning, market dynamics modeling, and RL, and is now equipped with https://github.com/microsoft/RD-Agent to automate R&D process. | ⭐ 33,846 | 2025-11-19 |
-| 77 | [gpt-pilot](https://github.com/Pythagora-io/gpt-pilot) | The first real AI developer | ⭐ 33,638 | 2025-11-18 |
-| 78 | [Real-ESRGAN](https://github.com/xinntao/Real-ESRGAN) | Real-ESRGAN aims at developing Practical Algorithms for General Image/Video Restoration. | ⭐ 33,225 | 2025-11-19 |
-| 79 | [Retrieval-based-Voice-Conversion-WebUI](https://github.com/RVC-Project/Retrieval-based-Voice-Conversion-WebUI) | Easily train a good VC model with voice data <= 10 mins! | ⭐ 32,977 | 2025-11-19 |
-| 80 | [spaCy](https://github.com/explosion/spaCy) | 💫 Industrial-strength Natural Language Processing (NLP) in Python | ⭐ 32,837 | 2025-11-18 |
-| 81 | [certbot](https://github.com/certbot/certbot) | Certbot is EFF's tool to obtain certs from Let's Encrypt and (optionally) auto-enable HTTPS on your server.  It can also act as a client for any other CA that uses the ACME protocol. | ⭐ 32,615 | 2025-11-19 |
-| 82 | [exo](https://github.com/exo-explore/exo) | Run your own AI cluster at home with everyday devices 📱💻 🖥️⌚ | ⭐ 32,465 | 2025-11-19 |
-| 83 | [mmdetection](https://github.com/open-mmlab/mmdetection) | OpenMMLab Detection Toolbox and Benchmark | ⭐ 32,022 | 2025-11-19 |
-| 84 | [fairseq](https://github.com/facebookresearch/fairseq) | Facebook AI Research Sequence-to-Sequence Toolkit written in Python. | ⭐ 31,952 | 2025-11-19 |
-| 85 | [pytorch-tutorial](https://github.com/yunjey/pytorch-tutorial) | PyTorch Tutorial for Deep Learning Researchers | ⭐ 31,933 | 2025-11-19 |
-| 86 | [diffusers](https://github.com/huggingface/diffusers) | 🤗 Diffusers: State-of-the-art diffusion models for image, video, and audio generation in PyTorch. | ⭐ 31,665 | 2025-11-19 |
-| 87 | [khoj](https://github.com/khoj-ai/khoj) | Your AI second brain. Self-hostable. Get answers from the web or your docs. Build custom agents, schedule automations, do deep research. Turn any online or local LLM into your personal, autonomous AI (gpt, claude, gemini, llama, qwen, mistral). Get started - free. | ⭐ 31,604 | 2025-11-19 |
-| 88 | [litellm](https://github.com/BerriAI/litellm) | Python SDK, Proxy Server (AI Gateway) to call 100+ LLM APIs in OpenAI (or native) format, with cost tracking, guardrails, loadbalancing and logging. [Bedrock, Azure, OpenAI, VertexAI, Cohere, Anthropic, Sagemaker, HuggingFace, VLLM, NVIDIA NIM] | ⭐ 31,289 | 2025-11-19 |
-| 89 | [tqdm](https://github.com/tqdm/tqdm) | :zap: A Fast, Extensible Progress Bar for Python and CLI | ⭐ 30,677 | 2025-11-19 |
-| 90 | [tinygrad](https://github.com/tinygrad/tinygrad) | You like pytorch? You like micrograd? You love tinygrad! ❤️  | ⭐ 30,631 | 2025-11-19 |
-| 91 | [pytorch-lightning](https://github.com/Lightning-AI/pytorch-lightning) | Pretrain, finetune ANY AI model of ANY size on 1 or 10,000+ GPUs with zero code changes. | ⭐ 30,467 | 2025-11-19 |
-| 92 | [roop](https://github.com/s0md3v/roop) | one-click face swap | ⭐ 30,370 | 2025-11-19 |
-| 93 | [stanford_alpaca](https://github.com/tatsu-lab/stanford_alpaca) | Code and documentation to train Stanford's Alpaca models, and generate the data. | ⭐ 30,222 | 2025-11-19 |
-| 94 | [DeepFaceLive](https://github.com/iperov/DeepFaceLive) | Real-time face swap for PC streaming or video calls | ⭐ 30,114 | 2025-11-19 |
-| 95 | [PDFMathTranslate](https://github.com/PDFMathTranslate/PDFMathTranslate) | [EMNLP 2025 Demo] PDF scientific paper translation with preserved formats - 基于 AI 完整保留排版的 PDF 文档全文双语翻译，支持 Google/DeepL/Ollama/OpenAI 等服务，提供 CLI/GUI/MCP/Docker/Zotero | ⭐ 29,930 | 2025-11-19 |
-| 96 | [openai-python](https://github.com/openai/openai-python) | The official Python library for the OpenAI API | ⭐ 29,324 | 2025-11-19 |
-| 97 | [ML-From-Scratch](https://github.com/eriklindernoren/ML-From-Scratch) | Machine Learning From Scratch. Bare bones NumPy implementations of machine learning models and algorithms with a focus on accessibility. Aims to cover everything from linear regression to deep learning. | ⭐ 29,213 | 2025-11-19 |
-| 98 | [Jobs_Applier_AI_Agent_AIHawk](https://github.com/feder-cr/Jobs_Applier_AI_Agent_AIHawk) | AIHawk aims to easy job hunt process by automating the job application process. Utilizing artificial intelligence, it enables users to apply for multiple jobs in a tailored way. | ⭐ 29,071 | 2025-11-19 |
-| 99 | [data-science-ipython-notebooks](https://github.com/donnemartin/data-science-ipython-notebooks) | Data science Python notebooks: Deep learning (TensorFlow, Theano, Caffe, Keras), scikit-learn, Kaggle, big data (Spark, Hadoop MapReduce, HDFS), matplotlib, pandas, NumPy, SciPy, Python essentials, AWS, and various command lines. | ⭐ 28,690 | 2025-11-19 |
-| 100 | [linkedin-skill-assessments-quizzes](https://github.com/Ebazhanov/linkedin-skill-assessments-quizzes) | Full reference of LinkedIn answers 2024 for skill assessments (aws-lambda, rest-api, javascript, react, git, html, jquery, mongodb, java, Go, python, machine-learning, power-point) linkedin excel test lösungen, linkedin machine learning test LinkedIn test questions and answers  | ⭐ 28,665 | 2025-11-18 |
-| 101 | [EasyOCR](https://github.com/JaidedAI/EasyOCR) | Ready-to-use OCR with 80+ supported languages and all popular writing scripts including Latin, Chinese, Arabic, Devanagari, Cyrillic and etc. | ⭐ 28,402 | 2025-11-19 |
-| 102 | [so-vits-svc](https://github.com/svc-develop-team/so-vits-svc) | SoftVC VITS Singing Voice Conversion | ⭐ 27,778 | 2025-11-19 |
-| 103 | [spleeter](https://github.com/deezer/spleeter) | Deezer source separation library including pretrained models. | ⭐ 27,776 | 2025-11-19 |
-| 104 | [Genesis](https://github.com/Genesis-Embodied-AI/Genesis) | A generative world for general-purpose robotics & embodied AI learning. | ⭐ 27,646 | 2025-11-19 |
-| 105 | [d2l-en](https://github.com/d2l-ai/d2l-en) | Interactive deep learning book with multi-framework code, math, and discussions. Adopted at 500 universities from 70 countries including Stanford, MIT, Harvard, and Cambridge. | ⭐ 27,365 | 2025-11-19 |
-| 106 | [locust](https://github.com/locustio/locust) | Write scalable load tests in plain Python 🚗💨 | ⭐ 27,093 | 2025-11-19 |
-| 107 | [insightface](https://github.com/deepinsight/insightface) | State-of-the-art 2D and 3D Face Analysis Project | ⭐ 27,061 | 2025-11-19 |
-| 108 | [generative-models](https://github.com/Stability-AI/generative-models) | Generative Models by Stability AI | ⭐ 26,614 | 2025-11-19 |
-| 109 | [Detectron](https://github.com/facebookresearch/Detectron) | FAIR's research platform for object detection research, implementing popular algorithms like Mask R-CNN and RetinaNet. | ⭐ 26,394 | 2025-11-19 |
-| 110 | [facefusion](https://github.com/facefusion/facefusion) | Industry leading face manipulation platform | ⭐ 25,847 | 2025-11-19 |
-| 111 | [deep-learning-for-image-processing](https://github.com/WZMIAOMIAO/deep-learning-for-image-processing) | deep learning for image processing including classification and object-detection etc. | ⭐ 25,768 | 2025-11-19 |
-| 112 | [Mask_RCNN](https://github.com/matterport/Mask_RCNN) | Mask R-CNN for object detection and instance segmentation on Keras and TensorFlow | ⭐ 25,423 | 2025-11-19 |
-| 113 | [pytorch-CycleGAN-and-pix2pix](https://github.com/junyanz/pytorch-CycleGAN-and-pix2pix) | Image-to-Image Translation in PyTorch | ⭐ 24,703 | 2025-11-19 |
-| 114 | [labelImg](https://github.com/HumanSignal/labelImg) | LabelImg is now part of the Label Studio community. The popular image annotation tool created by Tzutalin is no longer actively being developed, but you can check out Label Studio, the open source data labeling tool for images, text, hypertext, audio, video and time-series data. | ⭐ 24,487 | 2025-11-19 |
-| 115 | [vit-pytorch](https://github.com/lucidrains/vit-pytorch) | Implementation of Vision Transformer, a simple way to achieve SOTA in vision classification with only a single transformer encoder, in Pytorch | ⭐ 24,467 | 2025-11-19 |
-| 116 | [JARVIS](https://github.com/microsoft/JARVIS) | JARVIS, a system to connect LLMs with ML community. Paper: https://arxiv.org/pdf/2303.17580.pdf | ⭐ 24,450 | 2025-11-19 |
-| 117 | [mihomo](https://github.com/MetaCubeX/mihomo) | A simple Python Pydantic model for Honkai: Star Rail parsed data from the Mihomo API. | ⭐ 24,414 | 2025-11-19 |
-| 118 | [gpt-researcher](https://github.com/assafelovic/gpt-researcher) | An LLM agent that conducts deep research (local and web) on any given topic and generates a long report with citations. | ⭐ 24,191 | 2025-11-19 |
-| 119 | [Resume-Matcher](https://github.com/srbhr/Resume-Matcher) | Improve your resumes with Resume Matcher. Get insights, keyword suggestions and tune your resumes to job descriptions.  | ⭐ 23,915 | 2025-11-19 |
-| 120 | [agenticSeek](https://github.com/Fosowl/agenticSeek) | Fully Local Manus AI. No APIs, No $200 monthly bills. Enjoy an autonomous agent that thinks, browses the web, and code for the sole cost of electricity. 🔔 Official updates only via twitter @Martin993886460 (Beware of fake account) | ⭐ 23,700 | 2025-11-19 |
-| 121 | [examples](https://github.com/pytorch/examples) | A set of examples around pytorch in Vision, Text, Reinforcement Learning, etc. | ⭐ 23,559 | 2025-11-19 |
-| 122 | [pytorch_geometric](https://github.com/pyg-team/pytorch_geometric) | Graph Neural Network Library for PyTorch | ⭐ 23,157 | 2025-11-19 |
-| 123 | [mlflow](https://github.com/mlflow/mlflow) | The open source developer platform to build AI agents and models with confidence. Enhance your AI applications with end-to-end tracking, observability, and evaluations, all in one integrated platform. | ⭐ 22,990 | 2025-11-19 |
-| 124 | [NLP-progress](https://github.com/sebastianruder/NLP-progress) | Repository to track the progress in Natural Language Processing (NLP), including the datasets and the current state-of-the-art for the most common NLP tasks. | ⭐ 22,962 | 2025-11-19 |
-| 125 | [minGPT](https://github.com/karpathy/minGPT) | A minimal PyTorch re-implementation of the OpenAI GPT (Generative Pretrained Transformer) training | ⭐ 22,934 | 2025-11-19 |
-| 126 | [pandas-ai](https://github.com/sinaptik-ai/pandas-ai) | Chat with your database or your datalake (SQL, CSV, parquet). PandasAI makes data analysis conversational using LLMs and RAG. | ⭐ 22,598 | 2025-11-19 |
-| 127 | [ultimatevocalremovergui](https://github.com/Anjok07/ultimatevocalremovergui) |  GUI for a Vocal Remover that uses Deep Neural Networks. | ⭐ 22,466 | 2025-11-19 |
-| 128 | [IOPaint](https://github.com/Sanster/IOPaint) | Image inpainting tool powered by SOTA AI Model. Remove any unwanted object, defect, people from your pictures or erase and replace(powered by stable diffusion) any thing on your pictures. | ⭐ 22,358 | 2025-11-19 |
-| 129 | [unilm](https://github.com/microsoft/unilm) | Large-scale Self-supervised Pre-training Across Tasks, Languages, and Modalities | ⭐ 21,837 | 2025-11-19 |
-| 130 | [Scrapegraph-ai](https://github.com/ScrapeGraphAI/Scrapegraph-ai) | Python scraper based on AI | ⭐ 21,817 | 2025-11-19 |
-| 131 | [serve](https://github.com/jina-ai/serve) | ☁️ Build multimodal AI applications with cloud-native stack | ⭐ 21,787 | 2025-11-19 |
-| 132 | [vanna](https://github.com/vanna-ai/vanna) | 🤖 Chat with your SQL database 📊. Accurate Text-to-SQL Generation via LLMs using Agentic Retrieval 🔄. | ⭐ 21,651 | 2025-11-19 |
-| 133 | [recommenders](https://github.com/recommenders-team/recommenders) | Best Practices on Recommendation Systems | ⭐ 21,147 | 2025-11-19 |
-| 134 | [deepface](https://github.com/serengil/deepface) | A Lightweight Face Recognition and Facial Attribute Analysis (Age, Gender, Emotion and Race) Library for Python | ⭐ 21,078 | 2025-11-19 |
-| 135 | [datasets](https://github.com/huggingface/datasets) | 🤗 The largest hub of ready-to-use datasets for AI models with fast, easy-to-use and efficient data manipulation tools | ⭐ 20,870 | 2025-11-19 |
-| 136 | [rasa](https://github.com/RasaHQ/rasa) | 💬   Open source machine learning framework to automate text- and voice-based conversations: NLU, dialogue management, connect to Slack, Facebook, and more - Create chatbots and voice assistants | ⭐ 20,857 | 2025-11-19 |
-| 137 | [maple-font](https://github.com/subframe7536/maple-font) | Maple Mono: Open source monospace font with round corner, ligatures and Nerd-Font icons for IDE and terminal, fine-grained customization options. 带连字和控制台图标的圆角等宽字体，中英文宽度完美2:1，细粒度的自定义选项 | ⭐ 20,761 | 2025-11-19 |
-| 138 | [swarm](https://github.com/openai/swarm) | Educational framework exploring ergonomic, lightweight multi-agent orchestration. Managed by OpenAI Solution team. | ⭐ 20,620 | 2025-11-19 |
-| 139 | [graphiti](https://github.com/getzep/graphiti) | Build Real-Time Knowledge Graphs for AI Agents | ⭐ 20,286 | 2025-11-19 |
-| 140 | [sglang](https://github.com/sgl-project/sglang) | SGLang is a fast serving framework for large language models and vision language models. | ⭐ 20,251 | 2025-11-19 |
-| 141 | [Ciphey](https://github.com/bee-san/Ciphey) | ⚡ Automatically decrypt encryptions without knowing the key or cipher, decode encodings, and crack hashes ⚡ | ⭐ 20,187 | 2025-11-19 |
-| 142 | [HivisionIDPhotos](https://github.com/Zeyi-Lin/HivisionIDPhotos) | ⚡️HivisionIDPhotos: a lightweight and efficient AI ID photos tools. 一个轻量级的AI证件照制作算法。 | ⭐ 20,183 | 2025-11-19 |
-| 143 | [peft](https://github.com/huggingface/peft) | 🤗 PEFT: State-of-the-art Parameter-Efficient Fine-Tuning. | ⭐ 20,078 | 2025-11-19 |
-| 144 | [airbyte](https://github.com/airbytehq/airbyte) | The leading data integration platform for ETL / ELT data pipelines from APIs, databases & files to data warehouses, data lakes & data lakehouses. Both self-hosted and Cloud-hosted. | ⭐ 20,057 | 2025-11-19 |
-| 145 | [onnx](https://github.com/onnx/onnx) | Open standard for machine learning interoperability | ⭐ 19,901 | 2025-11-19 |
-| 146 | [wagtail](https://github.com/wagtail/wagtail) | A Django content management system focused on flexibility and user experience | ⭐ 19,841 | 2025-11-18 |
-| 147 | [Qwen](https://github.com/QwenLM/Qwen) | The official repo of Qwen (通义千问) chat & pretrained large language model proposed by Alibaba Cloud. | ⭐ 19,745 | 2025-11-19 |
-| 148 | [nginx-proxy](https://github.com/nginx-proxy/nginx-proxy) | Automated nginx proxy for Docker containers using docker-gen | ⭐ 19,654 | 2025-11-18 |
-| 149 | [TrendRadar](https://github.com/sansan0/TrendRadar) | 🎯 告别信息过载，AI 助你看懂新闻资讯热点，简单的舆情监控分析 - 多平台热点聚合+基于 MCP 的AI分析工具。监控35个平台（抖音、知乎、B站、华尔街见闻、财联社等），智能筛选+自动推送+AI对话分析（用自然语言深度挖掘新闻：趋势追踪、情感分析、相似检索等13种工具）。支持企业微信/飞书/钉钉/Telegram/邮件/ntfy推送，30秒网页部署，1分钟手机通知，无需编程。支持Docker部署⭐ 让算法为你服务，用AI理解热点 | ⭐ 19,633 | 2025-11-19 |
-| 150 | [lerobot](https://github.com/huggingface/lerobot) | 🤗 LeRobot: Making AI for Robotics more accessible with end-to-end learning | ⭐ 19,482 | 2025-11-19 |
-| 151 | [python-spider](https://github.com/Jack-Cherish/python-spider) | :rainbow:Python3网络爬虫实战：淘宝、京东、网易云、B站、12306、抖音、笔趣阁、漫画小说下载、音乐电影下载等 | ⭐ 19,298 | 2025-11-19 |
-| 152 | [gpt-oss](https://github.com/openai/gpt-oss) | gpt-oss-120b and gpt-oss-20b are two open-weight language models by OpenAI | ⭐ 19,235 | 2025-11-19 |
-| 153 | [letta](https://github.com/letta-ai/letta) | Letta is the platform for building stateful agents: open AI with advanced memory that can learn and self-improve over time. | ⭐ 19,212 | 2025-11-19 |
-| 154 | [faster-whisper](https://github.com/SYSTRAN/faster-whisper) | Faster Whisper transcription with CTranslate2 | ⭐ 19,107 | 2025-11-19 |
-| 155 | [taipy](https://github.com/Avaiga/taipy) | Turns Data and AI algorithms into production-ready web applications in no time. | ⭐ 18,890 | 2025-11-19 |
-| 156 | [dia](https://github.com/nari-labs/dia) | A TTS model capable of generating ultra-realistic dialogue in one pass. | ⭐ 18,840 | 2025-11-19 |
-| 157 | [DeepFaceLab](https://github.com/iperov/DeepFaceLab) | DeepFaceLab is the leading software for creating deepfakes. | ⭐ 18,797 | 2025-11-17 |
-| 158 | [skyvern](https://github.com/Skyvern-AI/skyvern) | Automate browser based workflows with AI | ⭐ 18,378 | 2025-11-19 |
-| 159 | [owl](https://github.com/camel-ai/owl) | 🦉 OWL: Optimized Workforce Learning for General Multi-Agent Assistance in Real-World Task Automation | ⭐ 18,337 | 2025-11-19 |
-| 160 | [deer-flow](https://github.com/bytedance/deer-flow) | DeerFlow is a community-driven Deep Research framework, combining language models with tools like web search, crawling, and Python execution, while contributing back to the open-source community. | ⭐ 18,160 | 2025-11-19 |
-| 161 | [maigret](https://github.com/soxoj/maigret) | 🕵️‍♂️ Collect a dossier on a person by username from thousands of sites | ⭐ 17,943 | 2025-11-19 |
-| 162 | [SWE-agent](https://github.com/SWE-agent/SWE-agent) | SWE-agent takes a GitHub issue and tries to automatically fix it, using your LM of choice. It can also be employed for offensive cybersecurity or competitive coding challenges. [NeurIPS 2024]  | ⭐ 17,801 | 2025-11-19 |
-| 163 | [CodeFormer](https://github.com/sczhou/CodeFormer) | [NeurIPS 2022] Towards Robust Blind Face Restoration with Codebook Lookup Transformer | ⭐ 17,649 | 2025-11-19 |
-| 164 | [DB-GPT](https://github.com/eosphoros-ai/DB-GPT) | AI Native Data App Development framework with AWEL(Agentic Workflow Expression Language) and Agents | ⭐ 17,642 | 2025-11-19 |
-| 165 | [learn-python](https://github.com/trekhleb/learn-python) | 📚 Playground and cheatsheet for learning Python. Collection of Python scripts that are split by topics and contain code examples with explanations. | ⭐ 17,454 | 2025-11-18 |
-| 166 | [openai-agents-python](https://github.com/openai/openai-agents-python) | A lightweight, powerful framework for multi-agent workflows | ⭐ 17,391 | 2025-11-19 |
-| 167 | [DocsGPT](https://github.com/arc53/DocsGPT) | Private AI platform for agents, assistants and enterprise search. Built-in Agent Builder, Deep research, Document analysis, Multi-model support, and API connectivity for agents. | ⭐ 17,378 | 2025-11-19 |
-| 168 | [PyTorch-GAN](https://github.com/eriklindernoren/PyTorch-GAN) | PyTorch implementations of Generative Adversarial Networks. | ⭐ 17,334 | 2025-11-18 |
-| 169 | [vision](https://github.com/pytorch/vision) | Datasets, Transforms and Models specific to Computer Vision | ⭐ 17,321 | 2025-11-18 |
-| 170 | [LivePortrait](https://github.com/KlingTeam/LivePortrait) | Bring portraits to life! | ⭐ 17,315 | 2025-11-19 |
-| 171 | [marimo](https://github.com/marimo-team/marimo) | A reactive notebook for Python — run reproducible experiments, query with SQL, execute as a script, deploy as an app, and version with git. Stored as pure Python. All in a modern, AI-native editor. | ⭐ 17,291 | 2025-11-19 |
-| 172 | [CosyVoice](https://github.com/FunAudioLLM/CosyVoice) | Multi-lingual large voice generation model, providing inference, training and deployment full-stack ability. | ⭐ 17,291 | 2025-11-19 |
-| 173 | [DeepResearch](https://github.com/Alibaba-NLP/DeepResearch) | Tongyi Deep Research, the Leading Open-source Deep Research Agent | ⭐ 17,244 | 2025-11-19 |
-| 174 | [neural-networks-and-deep-learning](https://github.com/mnielsen/neural-networks-and-deep-learning) | Code samples for my book "Neural Networks and Deep Learning" | ⭐ 17,213 | 2025-11-19 |
-| 175 | [kirara-ai](https://github.com/lss233/kirara-ai) | 🤖 可 DIY 的 多模态 AI 聊天机器人 \| 🚀 快速接入 微信、 QQ、Telegram、等聊天平台 \| 🦈支持DeepSeek、Grok、Claude、Ollama、Gemini、OpenAI \| 工作流系统、网页搜索、AI画图、人设调教、虚拟女仆、语音对话 \|  | ⭐ 17,185 | 2025-11-19 |
-| 176 | [SuperAGI](https://github.com/TransformerOptimus/SuperAGI) | <⚡️> SuperAGI - A dev-first open source autonomous AI agent framework. Enabling developers to build, manage & run useful autonomous agents quickly and reliably. | ⭐ 16,875 | 2025-11-18 |
-| 177 | [tensor2tensor](https://github.com/tensorflow/tensor2tensor) | Library of deep learning models and datasets designed to make deep learning more accessible and accelerate ML research. | ⭐ 16,729 | 2025-11-19 |
-| 178 | [ipython](https://github.com/ipython/ipython) | Official repository for IPython itself. Other repos in the IPython organization contain things like the website, documentation builds, etc. | ⭐ 16,614 | 2025-11-18 |
-| 179 | [tiktoken](https://github.com/openai/tiktoken) | tiktoken is a fast BPE tokeniser for use with OpenAI's models. | ⭐ 16,595 | 2025-11-19 |
-| 180 | [PySnooper](https://github.com/cool-RR/PySnooper) | Never use print for debugging again | ⭐ 16,583 | 2025-11-18 |
-| 181 | [baselines](https://github.com/openai/baselines) | OpenAI Baselines: high-quality implementations of reinforcement learning algorithms | ⭐ 16,554 | 2025-11-19 |
-| 182 | [trl](https://github.com/huggingface/trl) | Train transformer language models with reinforcement learning. | ⭐ 16,335 | 2025-11-19 |
-| 183 | [gensim](https://github.com/piskvorky/gensim) | Topic Modelling for Humans | ⭐ 16,270 | 2025-11-19 |
-| 184 | [numpy-ml](https://github.com/ddbourgin/numpy-ml) | Machine learning, in numpy | ⭐ 16,192 | 2025-11-17 |
-| 185 | [serena](https://github.com/oraios/serena) | A powerful coding agent toolkit providing semantic retrieval and editing capabilities (MCP server & other integrations) | ⭐ 16,163 | 2025-11-19 |
-| 186 | [NeMo](https://github.com/NVIDIA-NeMo/NeMo) | A scalable generative AI framework built for researchers and developers working on Large Language Models, Multimodal, and Speech AI (Automatic Speech Recognition and Text-to-Speech) | ⭐ 16,119 | 2025-11-18 |
-| 187 | [aiohttp](https://github.com/aio-libs/aiohttp) | Asynchronous HTTP client/server framework for asyncio and Python | ⭐ 16,097 | 2025-11-18 |
-| 188 | [RagaAI-Catalyst](https://github.com/raga-ai-hub/RagaAI-Catalyst) | Python SDK for Agent AI Observability, Monitoring and Evaluation Framework. Includes features like agent, llm and tools tracing, debugging multi-agentic system, self-hosted dashboard and advanced analytics with timeline and execution graph view  | ⭐ 16,065 | 2025-11-18 |
-| 189 | [fail2ban](https://github.com/fail2ban/fail2ban) | Daemon to ban hosts that cause multiple authentication errors | ⭐ 15,997 | 2025-11-19 |
-| 190 | [olmocr](https://github.com/allenai/olmocr) | Toolkit for linearizing PDFs for LLM datasets/training | ⭐ 15,989 | 2025-11-19 |
-| 191 | [LaTeX-OCR](https://github.com/lukas-blecher/LaTeX-OCR) | pix2tex: Using a ViT to convert images of equations into LaTeX code. | ⭐ 15,957 | 2025-11-19 |
-| 192 | [onyx](https://github.com/onyx-dot-app/onyx) | Open Source AI Platform - AI Chat with advanced features that works with every LLM | ⭐ 15,826 | 2025-11-19 |
-| 193 | [ml-engineering](https://github.com/stas00/ml-engineering) | Machine Learning Engineering Open Book | ⭐ 15,775 | 2025-11-19 |
-| 194 | [buzz](https://github.com/chidiwilliams/buzz) | Buzz transcribes and translates audio offline on your personal computer. Powered by OpenAI's Whisper. | ⭐ 15,663 | 2025-11-19 |
-| 195 | [Bringing-Old-Photos-Back-to-Life](https://github.com/microsoft/Bringing-Old-Photos-Back-to-Life) | Bringing Old Photo Back to Life (CVPR 2020 oral) | ⭐ 15,644 | 2025-11-19 |
-| 196 | [abu](https://github.com/bbfamily/abu) | 阿布量化交易系统(股票，期权，期货，比特币，机器学习) 基于python的开源量化交易，量化投资架构 | ⭐ 15,363 | 2025-11-19 |
-| 197 | [VideoLingo](https://github.com/Huanshere/VideoLingo) | Netflix-level subtitle cutting, translation, alignment, and even dubbing - one-click fully automated AI video subtitle team \| Netflix级字幕切割、翻译、对齐、甚至加上配音，一键全自动视频搬运AI字幕组 | ⭐ 15,277 | 2025-11-19 |
-| 198 | [adk-python](https://github.com/google/adk-python) | An open-source, code-first Python toolkit for building, evaluating, and deploying sophisticated AI agents with flexibility and control. | ⭐ 15,277 | 2025-11-19 |
-| 199 | [labelme](https://github.com/wkentaro/labelme) | Image Polygonal Annotation with Python (polygon, rectangle, circle, line, point and image-level flag annotation). | ⭐ 15,270 | 2025-11-19 |
-| 200 | [web-ui](https://github.com/browser-use/web-ui) | 🖥️ Run AI Agent in your browser. | ⭐ 15,204 | 2025-11-19 |
-| 201 | [albumentations](https://github.com/albumentations-team/albumentations) | Fast and flexible image augmentation library. Paper about the library: https://www.mdpi.com/2078-2489/11/2/125 | ⭐ 15,197 | 2025-11-16 |
-| 202 | [dvc](https://github.com/iterative/dvc) | 🦉 Data Versioning and ML Experiments | ⭐ 15,108 | 2025-11-18 |
-| 203 | [mailinabox](https://github.com/mail-in-a-box/mailinabox) | Mail-in-a-Box helps individuals take back control of their email by defining a one-click, easy-to-deploy SMTP+everything else server: a mail server in a box. | ⭐ 15,046 | 2025-11-19 |
-| 204 | [theHarvester](https://github.com/laramies/theHarvester) | E-mails, subdomains and names Harvester - OSINT  | ⭐ 14,999 | 2025-11-19 |
-| 205 | [camel](https://github.com/camel-ai/camel) | 🐫 CAMEL: The first and the best multi-agent framework. Finding the Scaling Law of Agents. https://www.camel-ai.org | ⭐ 14,836 | 2025-11-19 |
-| 206 | [cvat](https://github.com/cvat-ai/cvat) | Annotate better with CVAT, the industry-leading data engine for machine learning. Used and trusted by teams at any scale, for data of any scale. | ⭐ 14,773 | 2025-11-19 |
-| 207 | [imgaug](https://github.com/aleju/imgaug) | Image augmentation for machine learning experiments. | ⭐ 14,705 | 2025-11-19 |
-| 208 | [the-gan-zoo](https://github.com/hindupuravinash/the-gan-zoo) | A list of all named GANs! | ⭐ 14,663 | 2025-11-19 |
-| 209 | [horovod](https://github.com/horovod/horovod) | Distributed training framework for TensorFlow, Keras, PyTorch, and Apache MXNet. | ⭐ 14,631 | 2025-11-17 |
-| 210 | [Second-Me](https://github.com/mindverse/Second-Me) | Train your AI self, amplify you, bridge the world | ⭐ 14,611 | 2025-11-19 |
-| 211 | [pre-commit](https://github.com/pre-commit/pre-commit) | A framework for managing and maintaining multi-language pre-commit hooks. | ⭐ 14,602 | 2025-11-19 |
-| 212 | [ChatterBot](https://github.com/gunthercox/ChatterBot) | ChatterBot is a machine learning, conversational dialog engine for creating chat bots | ⭐ 14,452 | 2025-11-18 |
-| 213 | [reinforcement-learning-an-introduction](https://github.com/ShangtongZhang/reinforcement-learning-an-introduction) | Python Implementation of Reinforcement Learning: An Introduction | ⭐ 14,412 | 2025-11-18 |
-| 214 | [nltk](https://github.com/nltk/nltk) | NLTK Source | ⭐ 14,399 | 2025-11-18 |
-| 215 | [stylegan](https://github.com/NVlabs/stylegan) | StyleGAN - Official TensorFlow Implementation | ⭐ 14,397 | 2025-11-18 |
-| 216 | [flair](https://github.com/flairNLP/flair) | A very simple framework for state-of-the-art Natural Language Processing (NLP) | ⭐ 14,322 | 2025-11-19 |
-| 217 | [beets](https://github.com/beetbox/beets) | music library manager and MusicBrainz tagger | ⭐ 14,305 | 2025-11-19 |
-| 218 | [nni](https://github.com/microsoft/nni) | An open source AutoML toolkit for automate machine learning lifecycle, including feature engineering, neural architecture search, model compression and hyper-parameter tuning. | ⭐ 14,292 | 2025-11-17 |
-| 219 | [facenet](https://github.com/davidsandberg/facenet) | Face recognition using Tensorflow | ⭐ 14,242 | 2025-11-18 |
-| 220 | [ivy](https://github.com/ivy-llc/ivy) | Convert Machine Learning Code Between Frameworks | ⭐ 14,233 | 2025-11-17 |
-| 221 | [Megatron-LM](https://github.com/NVIDIA/Megatron-LM) | Ongoing research training transformer models at scale | ⭐ 14,230 | 2025-11-19 |
-| 222 | [scipy](https://github.com/scipy/scipy) | SciPy library main repository | ⭐ 14,199 | 2025-11-19 |
-| 223 | [transferlearning](https://github.com/jindongwang/transferlearning) | Transfer learning / domain adaptation / domain generalization / multi-task learning etc. Papers, codes, datasets, applications, tutorials.-迁移学习 | ⭐ 14,161 | 2025-11-19 |
-| 224 | [RWKV-LM](https://github.com/BlinkDL/RWKV-LM) | RWKV (pronounced RwaKuv) is an RNN with great LLM performance, which can also be directly trained like a GPT transformer (parallelizable). We are at RWKV-7 "Goose". So it's combining the best of RNN and transformer - great performance, linear time, constant space (no kv-cache), fast training, infinite ctx_len, and free sentence embedding. | ⭐ 14,148 | 2025-11-18 |
-| 225 | [dgl](https://github.com/dmlc/dgl) | Python package built to ease deep learning on graph, on top of existing DL frameworks. | ⭐ 14,141 | 2025-11-18 |
-| 226 | [LangBot](https://github.com/langbot-app/LangBot) | 🤩 Easy-to-use global IM bot platform designed for LLM era / 简单易用的大模型即时通信机器人开发平台 ⚡️ Bots for QQ / QQ频道 / Discord / LINE / WeChat(微信, 企业微信)/ Telegram / 飞书 / 钉钉 / Slack 🧩 Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Google Gemini, Kimi, PPIO, Ollama, MiniMax, SiliconFlow, Qwen, Moonshot, MCP etc. LLM & Agent & RAG | ⭐ 14,039 | 2025-11-19 |
-| 227 | [gel](https://github.com/geldata/gel) | Gel supercharges Postgres with a modern data model, graph queries, Auth & AI solutions, and much more. | ⭐ 13,945 | 2025-11-18 |
-| 228 | [explainshell](https://github.com/idank/explainshell) | match command-line arguments to their help text | ⭐ 13,849 | 2025-11-18 |
-| 229 | [awesome-aws](https://github.com/donnemartin/awesome-aws) | A curated list of awesome Amazon Web Services (AWS) libraries, open source repos, guides, blogs, and other resources.  Featuring the Fiery Meter of AWSome. | ⭐ 13,807 | 2025-11-19 |
-| 230 | [PySimpleGUI](https://github.com/PySimpleGUI/PySimpleGUI) | Python GUIs for Humans! PySimpleGUI is the top-rated Python application development environment. Launched in 2018 and actively developed, maintained, and supported in 2024. Transforms tkinter, Qt, WxPython, and Remi into a simple, intuitive, and fun experience for both hobbyists and expert users. | ⭐ 13,689 | 2025-11-18 |
-| 231 | [F5-TTS](https://github.com/SWivid/F5-TTS) | Official code for "F5-TTS: A Fairytaler that Fakes Fluent and Faithful Speech with Flow Matching" | ⭐ 13,615 | 2025-11-19 |
-| 232 | [dask](https://github.com/dask/dask) | Parallel computing with task scheduling | ⭐ 13,603 | 2025-11-19 |
-| 233 | [FunASR](https://github.com/modelscope/FunASR) | A Fundamental End-to-End Speech Recognition Toolkit and Open Source SOTA Pretrained Models, Supporting Speech Recognition, Voice Activity Detection, Text Post-processing etc. | ⭐ 13,508 | 2025-11-19 |
-| 234 | [AstrBot](https://github.com/AstrBotDevs/AstrBot) | ✨ Agentic IM ChatBot Infrastructure ✨ Integration with multiple IMs, easy-to-use plugin system, supports OpenAI, Gemini, Anthropic, Dify, Coze, built-in Knowledge Base, Agent. ✨ 一站式大模型聊天机器人平台及开发框架 ✨ 多消息平台（QQ, Telegram, 企微, 飞书, 钉钉等）集成，易用的插件系统，支持接入 OpenAI, Gemini, Anthropic, Dify, Coze, 阿里云百炼应用等平台，内置知识库、Agent 智能体 | ⭐ 13,446 | 2025-11-19 |
-| 235 | [pydantic-ai](https://github.com/pydantic/pydantic-ai) | GenAI Agent Framework, the Pydantic way | ⭐ 13,435 | 2025-11-19 |
-| 236 | [ydata-profiling](https://github.com/ydataai/ydata-profiling) | 1 Line of code data quality profiling & exploratory data analysis for Pandas and Spark DataFrames.  | ⭐ 13,261 | 2025-11-18 |
-| 237 | [Archon](https://github.com/coleam00/Archon) | Beta release of Archon OS - the knowledge and task management backbone for AI coding assistants. | ⭐ 13,251 | 2025-11-19 |
-| 238 | [gitingest](https://github.com/coderamp-labs/gitingest) | Replace 'hub' with 'ingest' in any GitHub URL to get a prompt-friendly extract of a codebase  | ⭐ 13,105 | 2025-11-18 |
-| 239 | [scalene](https://github.com/plasma-umass/scalene) | Scalene: a high-performance, high-precision CPU, GPU, and memory profiler for Python with AI-powered optimization proposals | ⭐ 13,096 | 2025-11-18 |
-| 240 | [optuna](https://github.com/optuna/optuna) | A hyperparameter optimization framework | ⭐ 13,058 | 2025-11-19 |
-| 241 | [open_clip](https://github.com/mlfoundations/open_clip) | An open source implementation of CLIP. | ⭐ 12,974 | 2025-11-19 |
-| 242 | [LoRA](https://github.com/microsoft/LoRA) | Code for loralib, an implementation of "LoRA: Low-Rank Adaptation of Large Language Models" | ⭐ 12,951 | 2025-11-19 |
-| 243 | [litgpt](https://github.com/Lightning-AI/litgpt) | 20+ high-performance LLMs with recipes to pretrain, finetune and deploy at scale. | ⭐ 12,942 | 2025-11-19 |
-| 244 | [PaddleFormers](https://github.com/PaddlePaddle/PaddleFormers) | PaddleFormers is an easy-to-use library of pre-trained large language model zoo based on PaddlePaddle. | ⭐ 12,941 | 2025-11-19 |
-| 245 | [tvm](https://github.com/apache/tvm) | Open Machine Learning Compiler Framework | ⭐ 12,824 | 2025-11-19 |
-| 246 | [aisuite](https://github.com/andrewyng/aisuite) | Simple, unified interface to multiple Generative AI providers  | ⭐ 12,796 | 2025-11-18 |
-| 247 | [clip-as-service](https://github.com/jina-ai/clip-as-service) | 🏄 Scalable embedding, reasoning, ranking for images and sentences with CLIP | ⭐ 12,771 | 2025-11-18 |
-| 248 | [tutorials](https://github.com/MorvanZhou/tutorials) | 机器学习相关教程 | ⭐ 12,693 | 2025-11-18 |
-| 249 | [Wav2Lip](https://github.com/Rudrabha/Wav2Lip) | This repository contains the codes of "A Lip Sync Expert Is All You Need for Speech to Lip Generation In the Wild", published at ACM Multimedia 2020. For HD commercial model, please try out Sync Labs  | ⭐ 12,595 | 2025-11-19 |
-| 250 | [gorilla](https://github.com/ShishirPatil/gorilla) | Gorilla: Training and Evaluating LLMs for Function Calls (Tool Calls) | ⭐ 12,559 | 2025-11-19 |
-| 251 | [fashion-mnist](https://github.com/zalandoresearch/fashion-mnist) | A MNIST-like fashion product database. Benchmark :point_down:  | ⭐ 12,531 | 2025-11-19 |
-| 252 | [strix](https://github.com/usestrix/strix) | Open-source AI agents for penetration testing | ⭐ 12,456 | 2025-11-19 |
-| 253 | [theZoo](https://github.com/ytisf/theZoo) | A repository of LIVE malwares for your own joy and pleasure. theZoo is a project created to make the possibility of malware analysis open and available to the public. | ⭐ 12,427 | 2025-11-19 |
-| 254 | [pytorch-grad-cam](https://github.com/jacobgil/pytorch-grad-cam) | Advanced AI Explainability for computer vision.  Support for CNNs, Vision Transformers, Classification, Object detection, Segmentation, Image similarity and more. | ⭐ 12,355 | 2025-11-19 |
-| 255 | [agent-zero](https://github.com/agent0ai/agent-zero) | Agent Zero AI framework | ⭐ 12,291 | 2025-11-19 |
-| 256 | [deepwiki-open](https://github.com/AsyncFuncAI/deepwiki-open) | Open Source DeepWiki: AI-Powered Wiki Generator for GitHub/Gitlab/Bitbucket Repositories. Join the discord: https://discord.gg/gMwThUMeme | ⭐ 12,180 | 2025-11-19 |
-| 257 | [External-Attention-pytorch](https://github.com/xmu-xiaoma666/External-Attention-pytorch) | 🍀 Pytorch implementation of various Attention Mechanisms, MLP, Re-parameter, Convolution, which is helpful to further understand papers.⭐⭐⭐ | ⭐ 12,104 | 2025-11-17 |
-| 258 | [stable-baselines3](https://github.com/DLR-RM/stable-baselines3) | PyTorch version of Stable Baselines, reliable implementations of reinforcement learning algorithms.  | ⭐ 12,078 | 2025-11-19 |
-| 259 | [Fay](https://github.com/xszyou/Fay) | fay是一个帮助数字人（2.5d、3d、移动、pc、网页）或大语言模型（openai兼容、deepseek）连通业务系统的mcp框架。 | ⭐ 12,075 | 2025-11-19 |
-| 260 | [Open-Sora-Plan](https://github.com/PKU-YuanGroup/Open-Sora-Plan) | This project aim to reproduce Sora (Open AI T2V model), we wish the open source community contribute to this project. | ⭐ 12,074 | 2025-11-18 |
-| 261 | [MOSS](https://github.com/OpenMOSS/MOSS) | An open-source tool-augmented conversational language model from Fudan University | ⭐ 12,066 | 2025-11-17 |
-| 262 | [pix2code](https://github.com/tonybeltramelli/pix2code) | pix2code: Generating Code from a Graphical User Interface Screenshot | ⭐ 12,053 | 2025-11-18 |
-| 263 | [h2ogpt](https://github.com/h2oai/h2ogpt) | Private chat with local GPT with document, images, video, etc. 100% private, Apache 2.0. Supports oLLaMa, Mixtral, llama.cpp, and more. Demo: https://gpt.h2o.ai/ https://gpt-docs.h2o.ai/ | ⭐ 11,966 | 2025-11-19 |
-| 264 | [OpenLLM](https://github.com/bentoml/OpenLLM) | Run any open-source LLMs, such as DeepSeek and Llama, as OpenAI compatible API endpoint in the cloud. | ⭐ 11,934 | 2025-11-19 |
-| 265 | [allennlp](https://github.com/allenai/allennlp) | An open-source NLP research library, built on PyTorch. | ⭐ 11,882 | 2025-11-17 |
-| 266 | [txtai](https://github.com/neuml/txtai) | 💡 All-in-one open-source AI framework for semantic search, LLM orchestration and language model workflows | ⭐ 11,829 | 2025-11-18 |
-| 267 | [HRM](https://github.com/sapientinc/HRM) | Hierarchical Reasoning Model Official Release | ⭐ 11,742 | 2025-11-18 |
-| 268 | [english-words](https://github.com/dwyl/english-words) | :memo: A text file containing 479k English words for all your dictionary/word-based projects e.g: auto-completion / autosuggestion | ⭐ 11,733 | 2025-11-19 |
-| 269 | [VideoCaptioner](https://github.com/WEIFENG2333/VideoCaptioner) | 🎬 卡卡字幕助手 \| VideoCaptioner - 基于 LLM 的智能字幕助手 - 视频字幕生成、断句、校正、字幕翻译全流程处理！- A powered tool for easy and efficient video subtitling. | ⭐ 11,658 | 2025-11-19 |
-| 270 | [ludwig](https://github.com/ludwig-ai/ludwig) | Low-code framework for building custom LLMs, neural networks, and other AI models | ⭐ 11,614 | 2025-11-19 |
-| 271 | [shell_gpt](https://github.com/TheR1D/shell_gpt) | A command-line productivity tool powered by AI large language models like GPT-4, will help you accomplish your tasks faster and more efficiently. | ⭐ 11,539 | 2025-11-19 |
-| 272 | [deep_learning_object_detection](https://github.com/hoya012/deep_learning_object_detection) | A paper list of object detection using deep learning. | ⭐ 11,430 | 2025-11-19 |
-| 273 | [awesome-chatgpt-zh](https://github.com/EmbraceAGI/awesome-chatgpt-zh) | ChatGPT 中文指南🔥，ChatGPT 中文调教指南，指令指南，应用开发指南，精选资源清单，更好的使用 chatGPT 让你的生产力 up up up! 🚀 | ⭐ 11,387 | 2025-11-19 |
-| 274 | [context-engineering-intro](https://github.com/coleam00/context-engineering-intro) | Context engineering is the new vibe coding - it's the way to actually make AI coding assistants work. Claude Code is the best for this so that's what this repo is centered around, but you can apply this strategy with any AI coding assistant! | ⭐ 11,377 | 2025-11-19 |
-| 275 | [DALLE2-pytorch](https://github.com/lucidrains/DALLE2-pytorch) | Implementation of DALL-E 2, OpenAI's updated text-to-image synthesis neural network,  in Pytorch | ⭐ 11,335 | 2025-11-18 |
-| 276 | [cua](https://github.com/trycua/cua) | Open-source infrastructure for Computer-Use Agents. Sandboxes, SDKs, and benchmarks to train and evaluate AI agents that can control full desktops (macOS, Linux, Windows). | ⭐ 11,291 | 2025-11-18 |
-| 277 | [stylegan2](https://github.com/NVlabs/stylegan2) | StyleGAN2 - Official TensorFlow Implementation | ⭐ 11,161 | 2025-11-18 |
-| 278 | [claude-engineer](https://github.com/Doriandarko/claude-engineer) | Claude Engineer is an interactive command-line interface (CLI) that leverages the power of Anthropic's Claude-3.5-Sonnet model to assist with software development tasks.This framework enables Claude to generate and manage its own tools, continuously expanding its capabilities through conversation. Available both as a CLI and a modern web interface | ⭐ 11,140 | 2025-11-19 |
-| 279 | [ms-swift](https://github.com/modelscope/ms-swift) | Use PEFT or Full-parameter to CPT/SFT/DPO/GRPO 500+ LLMs (Qwen3, Qwen3-MoE, Llama4, GLM4.5, InternLM3, DeepSeek-R1, ...) and 200+ MLLMs (Qwen3-VL, Qwen3-Omni, InternVL3.5, Ovis2.5, Llava, GLM4v, Phi4, ...) (AAAI 2025). | ⭐ 11,129 | 2025-11-19 |
-| 280 | [cleanlab](https://github.com/cleanlab/cleanlab) | Cleanlab's open-source library is the standard data-centric AI package for data quality and machine learning with messy, real-world data and labels. | ⭐ 11,091 | 2025-11-18 |
-| 281 | [fastapi_mcp](https://github.com/tadata-org/fastapi_mcp) | Expose your FastAPI endpoints as Model Context Protocol (MCP) tools, with Auth! | ⭐ 11,085 | 2025-11-19 |
-| 282 | [segmentation_models.pytorch](https://github.com/qubvel-org/segmentation_models.pytorch) | Semantic segmentation models with 500+ pretrained convolutional and transformer-based backbones. | ⭐ 11,076 | 2025-11-19 |
-| 283 | [faceai](https://github.com/vipstone/faceai) | 一款入门级的人脸、视频、文字检测以及识别的项目. | ⭐ 11,050 | 2025-11-17 |
-| 284 | [fast-style-transfer](https://github.com/lengstrom/fast-style-transfer) | TensorFlow CNN for fast style transfer ⚡🖥🎨🖼 | ⭐ 10,976 | 2025-11-17 |
-| 285 | [keep](https://github.com/keephq/keep) | The open-source AIOps and alert management platform | ⭐ 10,958 | 2025-11-19 |
-| 286 | [PythonPark](https://github.com/Jack-Cherish/PythonPark) | Python 开源项目之「自学编程之路」，保姆级教程：AI实验室、宝藏视频、数据结构、学习指南、机器学习实战、深度学习实战、网络爬虫、大厂面经、程序人生、资源分享。 | ⭐ 10,952 | 2025-11-19 |
-| 287 | [MLAlgorithms](https://github.com/rushter/MLAlgorithms) | Minimal and clean examples of machine learning algorithms implementations | ⭐ 10,927 | 2025-11-19 |
-| 288 | [nerfstudio](https://github.com/nerfstudio-project/nerfstudio) | A collaboration friendly studio for NeRFs | ⭐ 10,893 | 2025-11-19 |
-| 289 | [promptflow](https://github.com/microsoft/promptflow) | Build high-quality LLM apps - from prototyping, testing to production deployment and monitoring. | ⭐ 10,876 | 2025-11-19 |
-| 290 | [DALL-E](https://github.com/openai/DALL-E) | PyTorch package for the discrete VAE used for DALL·E. | ⭐ 10,876 | 2025-11-18 |
-| 291 | [kornia](https://github.com/kornia/kornia) | 🐍 Geometric Computer Vision Library for Spatial AI | ⭐ 10,857 | 2025-11-19 |
-| 292 | [Pytorch-UNet](https://github.com/milesial/Pytorch-UNet) | PyTorch implementation of the U-Net for image semantic segmentation with high quality images | ⭐ 10,846 | 2025-11-19 |
-| 293 | [chia-blockchain](https://github.com/Chia-Network/chia-blockchain) | Chia blockchain python implementation (full node, farmer, harvester, timelord, and wallet) | ⭐ 10,840 | 2025-11-19 |
-| 294 | [speechbrain](https://github.com/speechbrain/speechbrain) | A PyTorch-based Speech Toolkit | ⭐ 10,802 | 2025-11-19 |
-| 295 | [dolly](https://github.com/databrickslabs/dolly) | Databricks’ Dolly, a large language model trained on the Databricks Machine Learning Platform | ⭐ 10,795 | 2025-11-18 |
-| 296 | [Sublist3r](https://github.com/aboul3la/Sublist3r) | Fast subdomains enumeration tool for penetration testers | ⭐ 10,698 | 2025-11-18 |
-| 297 | [SurfSense](https://github.com/MODSetter/SurfSense) | Open source alternative to NotebookLM, Perplexity, and Glean. Connects to search engines, Slack, Linear, Jira, ClickUp, Notion, YouTube, GitHub, Discord, and more.  Join our Discord: https://discord.gg/ejRNvftDp9 | ⭐ 10,672 | 2025-11-19 |
-| 298 | [text-generation-inference](https://github.com/huggingface/text-generation-inference) | Large Language Model Text Generation Inference | ⭐ 10,656 | 2025-11-19 |
-| 299 | [Time-Series-Library](https://github.com/thuml/Time-Series-Library) | A Library for Advanced Deep Time Series Models for General Time Series Analysis. | ⭐ 10,651 | 2025-11-19 |
-| 300 | [kedro](https://github.com/kedro-org/kedro) | Kedro is a toolbox for production-ready data science. It uses software engineering best practices to help you create data engineering and data science pipelines that are reproducible, maintainable, and modular. | ⭐ 10,640 | 2025-11-18 |
-| 301 | [ParlAI](https://github.com/facebookresearch/ParlAI) | A framework for training and evaluating AI models on a variety of openly available dialogue datasets. | ⭐ 10,618 | 2025-11-18 |
-| 302 | [wandb](https://github.com/wandb/wandb) | The AI developer platform. Use Weights & Biases to train and fine-tune models, and manage models from experimentation to production. | ⭐ 10,549 | 2025-11-19 |
-| 303 | [yolov3](https://github.com/ultralytics/yolov3) | YOLOv3 in PyTorch > ONNX > CoreML > TFLite | ⭐ 10,477 | 2025-11-19 |
-| 304 | [memvid](https://github.com/Olow304/memvid) | Video-based AI memory library. Store millions of text chunks in MP4 files with lightning-fast semantic search. No database needed. | ⭐ 10,402 | 2025-11-19 |
-| 305 | [doccano](https://github.com/doccano/doccano) | Open source annotation tool for machine learning practitioners. | ⭐ 10,395 | 2025-11-18 |
-| 306 | [thumbor](https://github.com/thumbor/thumbor) | thumbor is an open-source photo thumbnail service by globo.com | ⭐ 10,393 | 2025-11-17 |
-| 307 | [stanford-tensorflow-tutorials](https://github.com/chiphuyen/stanford-tensorflow-tutorials) | This repository contains code examples for the Stanford's course: TensorFlow for Deep Learning Research.  | ⭐ 10,373 | 2025-11-17 |
-| 308 | [mlcourse.ai](https://github.com/Yorko/mlcourse.ai) | Open Machine Learning Course | ⭐ 10,332 | 2025-11-18 |
-| 309 | [waydroid](https://github.com/waydroid/waydroid) | Waydroid uses a container-based approach to boot a full Android system on a regular GNU/Linux system like Ubuntu. | ⭐ 10,324 | 2025-11-19 |
-| 310 | [llm](https://github.com/simonw/llm) | Access large language models from the command-line | ⭐ 10,247 | 2025-11-19 |
-| 311 | [EverydayWechat](https://github.com/sfyc23/EverydayWechat) | 微信助手：1.每日定时给好友（女友）发送定制消息。2.机器人自动回复好友。3.群助手功能（例如：查询垃圾分类、天气、日历、电影实时票房、快递物流、PM2.5等） | ⭐ 10,246 | 2025-11-19 |
-| 312 | [denoising-diffusion-pytorch](https://github.com/lucidrains/denoising-diffusion-pytorch) | Implementation of Denoising Diffusion Probabilistic Model in Pytorch | ⭐ 10,187 | 2025-11-19 |
-| 313 | [YOLOX](https://github.com/Megvii-BaseDetection/YOLOX) | YOLOX is a high-performance anchor-free YOLO, exceeding yolov3~v5 with MegEngine, ONNX, TensorRT, ncnn, and OpenVINO supported. Documentation: https://yolox.readthedocs.io/ | ⭐ 10,175 | 2025-11-19 |
-| 314 | [minbpe](https://github.com/karpathy/minbpe) | Minimal, clean code for the Byte Pair Encoding (BPE) algorithm commonly used in LLM tokenization. | ⭐ 10,146 | 2025-11-19 |
-| 315 | [Chinese-BERT-wwm](https://github.com/ymcui/Chinese-BERT-wwm) | Pre-Training with Whole Word Masking for Chinese BERT（中文BERT-wwm系列模型） | ⭐ 10,125 | 2025-11-18 |
-| 316 | [altair](https://github.com/vega/altair) | Declarative visualization library for Python | ⭐ 10,114 | 2025-11-18 |
-| 317 | [Machine-Learning](https://github.com/Jack-Cherish/Machine-Learning) | :zap:机器学习实战（Python3）：kNN、决策树、贝叶斯、逻辑回归、SVM、线性回归、树回归 | ⭐ 10,063 | 2025-11-19 |
-| 318 | [server](https://github.com/triton-inference-server/server) | The Triton Inference Server provides an optimized cloud and edge inferencing solution.  | ⭐ 10,049 | 2025-11-19 |
-| 319 | [fiftyone](https://github.com/voxel51/fiftyone) | Refine high-quality datasets and visual AI models | ⭐ 10,041 | 2025-11-19 |
-| 320 | [eat_tensorflow2_in_30_days](https://github.com/lyhue1991/eat_tensorflow2_in_30_days) | Tensorflow2.0 🍎🍊 is delicious, just eat it! 😋😋 | ⭐ 9,990 | 2025-11-10 |
-| 321 | [icecream](https://github.com/gruns/icecream) | 🍦 Never use print() to debug again. | ⭐ 9,944 | 2025-11-19 |
-| 322 | [sonnet](https://github.com/google-deepmind/sonnet) | TensorFlow-based neural network library | ⭐ 9,894 | 2025-11-19 |
-| 323 | [neural-doodle](https://github.com/alexjc/neural-doodle) | Turn your two-bit doodles into fine artworks with deep neural networks, generate seamless textures from photos, transfer style from one image to another, perform example-based upscaling, but wait... there's more! (An implementation of Semantic Style Transfer.) | ⭐ 9,882 | 2025-11-17 |
-| 324 | [petals](https://github.com/bigscience-workshop/petals) | 🌸 Run LLMs at home, BitTorrent-style. Fine-tuning and inference up to 10x faster than offloading | ⭐ 9,837 | 2025-11-18 |
-| 325 | [PySyft](https://github.com/OpenMined/PySyft) | Perform data science on data that remains in someone else's server | ⭐ 9,808 | 2025-11-19 |
-| 326 | [sigma](https://github.com/SigmaHQ/sigma) | Main Sigma Rule Repository | ⭐ 9,802 | 2025-11-19 |
-| 327 | [magika](https://github.com/google/magika) | Fast and accurate AI powered file content types detection  | ⭐ 9,783 | 2025-11-19 |
-| 328 | [wait-for-it](https://github.com/vishnubob/wait-for-it) | Pure bash script to test and wait on the availability of a TCP host and port | ⭐ 9,752 | 2025-11-17 |
-| 329 | [holehe](https://github.com/megadose/holehe) | holehe allows you to check if the mail is used on different sites like twitter, instagram and will retrieve information on sites with the forgotten password function. | ⭐ 9,703 | 2025-11-19 |
-| 330 | [zen-mcp-server](https://github.com/BeehiveInnovations/zen-mcp-server) | The power of Claude Code / GeminiCLI / CodexCLI + [Gemini / OpenAI / OpenRouter / Azure / Grok / Ollama / Custom Model / All Of The Above] working as one. | ⭐ 9,663 | 2025-11-19 |
-| 331 | [metaflow](https://github.com/Netflix/metaflow) | Build, Manage and Deploy AI/ML Systems | ⭐ 9,632 | 2025-11-18 |
-| 332 | [tflearn](https://github.com/tflearn/tflearn) | Deep learning library featuring a higher-level API for TensorFlow. | ⭐ 9,619 | 2025-11-13 |
-| 333 | [pytorch3d](https://github.com/facebookresearch/pytorch3d) | PyTorch3D is FAIR's library of reusable components for deep learning with 3D data | ⭐ 9,618 | 2025-11-19 |
-| 334 | [autogluon](https://github.com/autogluon/autogluon) | Fast and Accurate ML in 3 Lines of Code | ⭐ 9,599 | 2025-11-18 |
-| 335 | [espnet](https://github.com/espnet/espnet) | End-to-End Speech Processing Toolkit | ⭐ 9,592 | 2025-11-18 |
-| 336 | [pyod](https://github.com/yzhao062/pyod) | A Python Library for Outlier and Anomaly Detection, Integrating Classical and Deep Learning Techniques | ⭐ 9,589 | 2025-11-19 |
-| 337 | [ChatRWKV](https://github.com/BlinkDL/ChatRWKV) | ChatRWKV is like ChatGPT but powered by RWKV (100% RNN) language model, and open source. | ⭐ 9,514 | 2025-11-18 |
-| 338 | [attention-is-all-you-need-pytorch](https://github.com/jadore801120/attention-is-all-you-need-pytorch) | A PyTorch implementation of the Transformer model in "Attention is All You Need". | ⭐ 9,505 | 2025-11-19 |
-| 339 | [RD-Agent](https://github.com/microsoft/RD-Agent) | Research and development (R&D) is crucial for the enhancement of industrial productivity, especially in the AI era, where the core aspects of R&D are mainly focused on data and models. We are committed to automating these high-value generic R&D processes through R&D-Agent, which lets AI drive data-driven AI. 🔗https://aka.ms/RD-Agent-Tech-Report | ⭐ 9,501 | 2025-11-19 |
-| 340 | [AI-Trader](https://github.com/HKUDS/AI-Trader) | "AI-Trader: Can AI Beat the Market?" Live Trading Bench: https://ai4trade.ai | ⭐ 9,489 | 2025-11-19 |
-| 341 | [U-2-Net](https://github.com/xuebinqin/U-2-Net) | The code for our newly accepted paper in Pattern Recognition 2020: "U^2-Net: Going Deeper with Nested U-Structure for Salient Object Detection." | ⭐ 9,483 | 2025-11-19 |
-| 342 | [Github-Ranking](https://github.com/EvanLi/Github-Ranking) | :star:Github Ranking:star: Github stars and forks ranking list. Github Top100 stars list of different languages. Automatically update daily. \| Github仓库排名，每日自动更新 | ⭐ 9,483 | 2025-11-19 |
-| 343 | [pr-agent](https://github.com/qodo-ai/pr-agent) | 🚀 PR-Agent: An AI-Powered 🤖 Tool for Automated Pull Request Analysis, Feedback, Suggestions and More! 💻🔍  | ⭐ 9,478 | 2025-11-19 |
-| 344 | [cookiecutter-data-science](https://github.com/drivendataorg/cookiecutter-data-science) | A logical, reasonably standardized, but flexible project structure for doing and sharing data science work. | ⭐ 9,437 | 2025-11-18 |
-| 345 | [mmsegmentation](https://github.com/open-mmlab/mmsegmentation) | OpenMMLab Semantic Segmentation Toolbox and Benchmark. | ⭐ 9,405 | 2025-11-19 |
-| 346 | [maskrcnn-benchmark](https://github.com/facebookresearch/maskrcnn-benchmark) | Fast, modular reference implementation of Instance Segmentation and Object Detection algorithms in PyTorch. | ⭐ 9,381 | 2025-11-19 |
-| 347 | [FlexLLMGen](https://github.com/FMInference/FlexLLMGen) | Running large language models on a single GPU for throughput-oriented scenarios. | ⭐ 9,379 | 2025-11-19 |
-| 348 | [Reinforcement-learning-with-tensorflow](https://github.com/MorvanZhou/Reinforcement-learning-with-tensorflow) | Simple Reinforcement learning tutorials, 莫烦Python 中文AI教学 | ⭐ 9,371 | 2025-11-18 |
-| 349 | [krita-ai-diffusion](https://github.com/Acly/krita-ai-diffusion) | Streamlined interface for generating images with AI in Krita. Inpaint and outpaint with optional text prompt, no tweaking required. | ⭐ 9,367 | 2025-11-19 |
-| 350 | [sktime](https://github.com/sktime/sktime) | A unified framework for machine learning with time series | ⭐ 9,357 | 2025-11-18 |
-| 351 | [accelerate](https://github.com/huggingface/accelerate) | 🚀 A simple way to launch, train, and use PyTorch models on almost any device and distributed configuration, automatic mixed precision (including fp8), and easy-to-configure FSDP and DeepSpeed support | ⭐ 9,295 | 2025-11-18 |
-| 352 | [GroundingDINO](https://github.com/IDEA-Research/GroundingDINO) | [ECCV 2024] Official implementation of the paper "Grounding DINO: Marrying DINO with Grounded Pre-Training for Open-Set Object Detection" | ⭐ 9,294 | 2025-11-19 |
-| 353 | [autokeras](https://github.com/keras-team/autokeras) | AutoML library for deep learning | ⭐ 9,282 | 2025-11-18 |
-| 354 | [einops](https://github.com/arogozhnikov/einops) | Flexible and powerful tensor operations for readable and reliable code (for pytorch, jax, TF and others) | ⭐ 9,275 | 2025-11-18 |
-| 355 | [opendrop](https://github.com/seemoo-lab/opendrop) | An open Apple AirDrop implementation written in Python | ⭐ 9,243 | 2025-11-19 |
-| 356 | [Keras-GAN](https://github.com/eriklindernoren/Keras-GAN) | Keras implementations of Generative Adversarial Networks. | ⭐ 9,239 | 2025-11-17 |
-| 357 | [PaddleSeg](https://github.com/PaddlePaddle/PaddleSeg) | Easy-to-use image segmentation library with awesome pre-trained model zoo, supporting wide-range of practical tasks in Semantic Segmentation, Interactive Segmentation, Panoptic Segmentation, Image Matting, 3D Segmentation, etc. | ⭐ 9,219 | 2025-11-18 |
-| 358 | [so-vits-svc-fork](https://github.com/voicepaw/so-vits-svc-fork) | so-vits-svc fork with realtime support, improved interface and more features. | ⭐ 9,180 | 2025-11-19 |
-| 359 | [RobustVideoMatting](https://github.com/PeterL1n/RobustVideoMatting) | Robust Video Matting in PyTorch, TensorFlow, TensorFlow.js, ONNX, CoreML! | ⭐ 9,153 | 2025-11-19 |
-| 360 | [pdfplumber](https://github.com/jsvine/pdfplumber) | Plumb a PDF for detailed information about each char, rectangle, line, et cetera — and easily extract text and tables. | ⭐ 9,137 | 2025-11-19 |
-| 361 | [pretrained-models.pytorch](https://github.com/Cadene/pretrained-models.pytorch) | Pretrained ConvNets for pytorch: NASNet, ResNeXt, ResNet, InceptionV4, InceptionResnetV2, Xception, DPN, etc. | ⭐ 9,117 | 2025-11-18 |
-| 362 | [nano-vllm](https://github.com/GeeeekExplorer/nano-vllm) | Nano vLLM | ⭐ 9,071 | 2025-11-19 |
-| 363 | [anomaly-detection-resources](https://github.com/yzhao062/anomaly-detection-resources) | Anomaly detection related books, papers, videos, and toolboxes | ⭐ 9,028 | 2025-11-18 |
-| 364 | [darts](https://github.com/unit8co/darts) | A python library for user-friendly forecasting and anomaly detection on time series. | ⭐ 9,028 | 2025-11-19 |
-| 365 | [Airtest](https://github.com/AirtestProject/Airtest) | UI Automation Framework for Games and Apps | ⭐ 8,995 | 2025-11-19 |
-| 366 | [skypilot](https://github.com/skypilot-org/skypilot) | Run, manage, and scale AI workloads on any AI infrastructure. Use one system to access & manage all AI compute (Kubernetes, 20+ clouds, or on-prem). | ⭐ 8,973 | 2025-11-19 |
-| 367 | [pipecat](https://github.com/pipecat-ai/pipecat) | Open Source framework for voice and multimodal conversational AI | ⭐ 8,958 | 2025-11-19 |
-| 368 | [tianshou](https://github.com/thu-ml/tianshou) | An elegant PyTorch deep reinforcement learning library. | ⭐ 8,936 | 2025-11-19 |
-| 369 | [PocketFlow](https://github.com/The-Pocket/PocketFlow) | Pocket Flow: 100-line LLM framework. Let Agents build Agents! | ⭐ 8,934 | 2025-11-19 |
-| 370 | [bilingual_book_maker](https://github.com/yihong0618/bilingual_book_maker) | Make bilingual epub books Using AI translate | ⭐ 8,931 | 2025-11-18 |
-| 371 | [pyro](https://github.com/pyro-ppl/pyro) | Deep universal probabilistic programming with Python and PyTorch | ⭐ 8,914 | 2025-11-17 |
-| 372 | [deeplake](https://github.com/activeloopai/deeplake) | Database for AI. Store Vectors, Images, Texts, Videos, etc. Use with LLMs/LangChain. Store, query, version, & visualize any AI data. Stream data in real-time to PyTorch/TensorFlow. https://activeloop.ai | ⭐ 8,900 | 2025-11-19 |
-| 373 | [tutorials](https://github.com/pytorch/tutorials) | PyTorch tutorials. | ⭐ 8,894 | 2025-11-19 |
-| 374 | [manga-image-translator](https://github.com/zyddnys/manga-image-translator) | Translate manga/image 一键翻译各类图片内文字 https://cotrans.touhou.ai/ (no longer working) | ⭐ 8,882 | 2025-11-19 |
-| 375 | [Mailpile](https://github.com/mailpile/Mailpile) | A free & open modern, fast email client with user-friendly encryption and privacy features | ⭐ 8,853 | 2025-11-16 |
-| 376 | [apex](https://github.com/NVIDIA/apex) | A PyTorch Extension:  Tools for easy mixed precision and distributed training in Pytorch | ⭐ 8,846 | 2025-11-19 |
-| 377 | [pattern](https://github.com/clips/pattern) | Web mining module for Python, with tools for scraping, natural language processing, machine learning, network analysis and visualization. | ⭐ 8,844 | 2025-11-18 |
-| 378 | [ImageAI](https://github.com/OlafenwaMoses/ImageAI) | A python library built to empower developers to build applications and systems  with self-contained Computer Vision capabilities | ⭐ 8,841 | 2025-11-17 |
-| 379 | [TinyLlama](https://github.com/jzhang38/TinyLlama) | The TinyLlama project is an open endeavor to pretrain a 1.1B Llama model on 3 trillion tokens. | ⭐ 8,799 | 2025-11-18 |
-| 380 | [cognee](https://github.com/topoteretes/cognee) | Memory for AI Agents in 6 lines of code | ⭐ 8,774 | 2025-11-19 |
-| 381 | [inference](https://github.com/xorbitsai/inference) | Swap GPT for any LLM by changing a single line of code. Xinference lets you run open-source, speech, and multimodal models on cloud, on-prem, or your laptop — all through one unified, production-ready inference API. | ⭐ 8,755 | 2025-11-19 |
-| 382 | [machine_learning_examples](https://github.com/lazyprogrammer/machine_learning_examples) | A collection of machine learning examples and tutorials. | ⭐ 8,743 | 2025-11-19 |
-| 383 | [pwnagotchi](https://github.com/evilsocket/pwnagotchi) | (⌐■_■) - Deep Reinforcement Learning instrumenting bettercap for WiFi pwning. | ⭐ 8,727 | 2025-11-19 |
-| 384 | [vid2vid](https://github.com/NVIDIA/vid2vid) | Pytorch implementation of our method for high-resolution (e.g. 2048x1024) photorealistic video-to-video translation. | ⭐ 8,705 | 2025-11-18 |
-| 385 | [hallo](https://github.com/fudan-generative-vision/hallo) | Hallo: Hierarchical Audio-Driven Visual Synthesis for Portrait Image Animation | ⭐ 8,612 | 2025-11-18 |
-| 386 | [quant-trading](https://github.com/je-suis-tm/quant-trading) | Python quantitative trading strategies including VIX Calculator, Pattern Recognition, Commodity Trading Advisor, Monte Carlo, Options Straddle, Shooting Star, London Breakout, Heikin-Ashi, Pair Trading, RSI, Bollinger Bands, Parabolic SAR, Dual Thrust, Awesome, MACD | ⭐ 8,602 | 2025-11-19 |
-| 387 | [agent-lightning](https://github.com/microsoft/agent-lightning) | The absolute trainer to light up AI agents. | ⭐ 8,598 | 2025-11-19 |
-| 388 | [mage-ai](https://github.com/mage-ai/mage-ai) | 🧙 Build, run, and manage data pipelines for integrating and transforming data. | ⭐ 8,558 | 2025-11-19 |
-| 389 | [video-subtitle-remover](https://github.com/YaoFANGUK/video-subtitle-remover) | 基于AI的图片/视频硬字幕去除、文本水印去除，无损分辨率生成去字幕、去水印后的图片/视频文件。无需申请第三方API，本地实现。AI-based tool for removing hard-coded subtitles and text-like watermarks from videos or Pictures. | ⭐ 8,544 | 2025-11-19 |
-| 390 | [python-dotenv](https://github.com/theskumar/python-dotenv) | Reads key-value pairs from a .env file and can set them as environment variables. It helps in developing applications following the 12-factor principles. | ⭐ 8,496 | 2025-11-19 |
-| 391 | [LMFlow](https://github.com/OptimalScale/LMFlow) | An Extensible Toolkit for Finetuning and Inference of Large Foundation Models. Large Models for All. | ⭐ 8,484 | 2025-11-18 |
-| 392 | [modelscope](https://github.com/modelscope/modelscope) | ModelScope: bring the notion of Model-as-a-Service to life. | ⭐ 8,479 | 2025-11-19 |
-| 393 | [ipex-llm](https://github.com/intel/ipex-llm) | Accelerate local LLM inference and finetuning (LLaMA, Mistral, ChatGLM, Qwen, DeepSeek, Mixtral, Gemma, Phi, MiniCPM, Qwen-VL, MiniCPM-V, etc.) on Intel XPU (e.g., local PC with iGPU and NPU, discrete GPU such as Arc, Flex and Max); seamlessly integrate with llama.cpp, Ollama, HuggingFace, LangChain, LlamaIndex, vLLM, DeepSpeed, Axolotl, etc. | ⭐ 8,460 | 2025-11-19 |
-| 394 | [AlphaPose](https://github.com/MVIG-SJTU/AlphaPose) | Real-Time and Accurate Full-Body Multi-Person Pose Estimation&Tracking System | ⭐ 8,451 | 2025-11-19 |
-| 395 | [vaex](https://github.com/vaexio/vaex) | Out-of-Core hybrid Apache Arrow/NumPy DataFrame for Python, ML, visualization and exploration of big tabular data at a billion rows per second 🚀 | ⭐ 8,450 | 2025-11-19 |
-| 396 | [bypy](https://github.com/houtianze/bypy) | Python client for Baidu Yun (Personal Cloud Storage) 百度云/百度网盘Python客户端 | ⭐ 8,420 | 2025-11-19 |
-| 397 | [imagen-pytorch](https://github.com/lucidrains/imagen-pytorch) | Implementation of Imagen, Google's Text-to-Image Neural Network, in Pytorch | ⭐ 8,392 | 2025-11-19 |
-| 398 | [EmotiVoice](https://github.com/netease-youdao/EmotiVoice) | EmotiVoice 😊: a Multi-Voice and Prompt-Controlled TTS Engine | ⭐ 8,376 | 2025-11-19 |
-| 399 | [docker-stacks](https://github.com/jupyter/docker-stacks) | Ready-to-run Docker images containing Jupyter applications | ⭐ 8,374 | 2025-11-18 |
-| 400 | [optimate](https://github.com/nebuly-ai/optimate) | A collection of libraries to optimise AI model performances | ⭐ 8,363 | 2025-11-17 |
-| 401 | [DAIN](https://github.com/baowenbo/DAIN) | Depth-Aware Video Frame Interpolation (CVPR 2019) | ⭐ 8,326 | 2025-11-15 |
-| 402 | [Machine-Learning-Collection](https://github.com/aladdinpersson/Machine-Learning-Collection) | A resource for learning about Machine learning & Deep Learning | ⭐ 8,319 | 2025-11-19 |
-| 403 | [cleanrl](https://github.com/vwxyzjn/cleanrl) | High-quality single file implementation of Deep Reinforcement Learning algorithms with research-friendly features (PPO, DQN, C51, DDPG, TD3, SAC, PPG) | ⭐ 8,299 | 2025-11-19 |
-| 404 | [ASRT_SpeechRecognition](https://github.com/nl8590687/ASRT_SpeechRecognition) | A Deep-Learning-Based Chinese Speech Recognition System 基于深度学习的中文语音识别系统 | ⭐ 8,294 | 2025-11-18 |
-| 405 | [trax](https://github.com/google/trax) | Trax — Deep Learning with Clear Code and Speed | ⭐ 8,292 | 2025-11-18 |
-| 406 | [gpt-neo](https://github.com/EleutherAI/gpt-neo) | An implementation of model parallel GPT-2 and GPT-3-style models using the mesh-tensorflow library. | ⭐ 8,289 | 2025-11-18 |
-| 407 | [financial-machine-learning](https://github.com/firmai/financial-machine-learning) | A curated list of practical financial machine learning tools and applications. | ⭐ 8,274 | 2025-11-19 |
-| 408 | [agents](https://github.com/livekit/agents) | A powerful framework for building realtime voice AI agents 🤖🎙️📹  | ⭐ 8,257 | 2025-11-19 |
-| 409 | [KAG](https://github.com/OpenSPG/KAG) | KAG is a logical form-guided reasoning and retrieval framework based on OpenSPG engine and LLMs.  It is used to build logical reasoning and factual Q&A solutions for professional domain knowledge bases. It can effectively overcome the shortcomings of the traditional RAG vector similarity calculation model. | ⭐ 8,254 | 2025-11-19 |
-| 410 | [checkov](https://github.com/bridgecrewio/checkov) | Prevent cloud misconfigurations and find vulnerabilities during build-time in infrastructure as code, container images and open source packages with Checkov by Bridgecrew. | ⭐ 8,230 | 2025-11-19 |
-| 411 | [BentoML](https://github.com/bentoml/BentoML) | The easiest way to serve AI apps and models - Build Model Inference APIs, Job queues, LLM apps, Multi-model pipelines, and more! | ⭐ 8,212 | 2025-11-18 |
-| 412 | [pysc2](https://github.com/google-deepmind/pysc2) | StarCraft II Learning Environment | ⭐ 8,212 | 2025-11-19 |
-| 413 | [EfficientNet-PyTorch](https://github.com/lukemelas/EfficientNet-PyTorch) | A PyTorch implementation of EfficientNet | ⭐ 8,187 | 2025-11-19 |
-| 414 | [Scrapling](https://github.com/D4Vinci/Scrapling) | 🕷️ An undetectable, powerful, flexible, high-performance Python library to make Web Scraping Easy and Effortless as it should be! | ⭐ 8,169 | 2025-11-19 |
-| 415 | [pytorch-cnn-visualizations](https://github.com/utkuozbulak/pytorch-cnn-visualizations) | Pytorch implementation of convolutional neural network visualization techniques | ⭐ 8,156 | 2025-11-19 |
-| 416 | [imaginAIry](https://github.com/brycedrennan/imaginAIry) | Pythonic AI generation of images and videos | ⭐ 8,145 | 2025-11-17 |
-| 417 | [InfoSpider](https://github.com/kangvcar/InfoSpider) | INFO-SPIDER 是一个集众多数据源于一身的爬虫工具箱🧰，旨在安全快捷的帮助用户拿回自己的数据，工具代码开源，流程透明。支持数据源包括GitHub、QQ邮箱、网易邮箱、阿里邮箱、新浪邮箱、Hotmail邮箱、Outlook邮箱、京东、淘宝、支付宝、中国移动、中国联通、中国电信、知乎、哔哩哔哩、网易云音乐、QQ好友、QQ群、生成朋友圈相册、浏览器浏览历史、12306、博客园、CSDN博客、开源中国博客、简书。 | ⭐ 8,139 | 2025-11-18 |
-| 418 | [python-small-examples](https://github.com/jackzhenguo/python-small-examples) | 告别枯燥，致力于打造 Python 实用小例子，更多Python良心教程见  https://ai-jupyter.com | ⭐ 8,116 | 2025-11-18 |
-| 419 | [mae](https://github.com/facebookresearch/mae) | PyTorch implementation of MAE https//arxiv.org/abs/2111.06377 | ⭐ 8,097 | 2025-11-19 |
-| 420 | [dream-textures](https://github.com/carson-katri/dream-textures) | Stable Diffusion built-in to Blender | ⭐ 8,091 | 2025-11-19 |
-| 421 | [dailycheckin](https://github.com/Sitoi/dailycheckin) | 基于「Docker」/「青龙面板」/「群晖」的每日签到脚本（支持多账号）签到列表: ｜爱奇艺｜全民K歌｜有道云笔记｜百度贴吧｜Bilibili｜V2EX｜AcFun｜什么值得买｜阿里云盘｜i茅台申购｜小米运动｜百度搜索资源平台｜恩山论坛｜奥拉星｜ | ⭐ 8,081 | 2025-11-18 |
-| 422 | [video-subtitle-extractor](https://github.com/YaoFANGUK/video-subtitle-extractor) | 视频硬字幕提取，生成srt文件。无需申请第三方API，本地实现文本识别。基于深度学习的视频字幕提取框架，包含字幕区域检测、字幕内容提取。A GUI tool for extracting hard-coded subtitle (hardsub) from videos and generating srt files.  | ⭐ 8,064 | 2025-11-18 |
-| 423 | [PaddleGAN](https://github.com/PaddlePaddle/PaddleGAN) | PaddlePaddle GAN library, including lots of interesting applications like First-Order motion transfer,  Wav2Lip, picture repair, image editing, photo2cartoon, image style transfer, GPEN, and so on. | ⭐ 8,057 | 2025-11-15 |
-| 424 | [DiT](https://github.com/facebookresearch/DiT) | Official PyTorch Implementation of "Scalable Diffusion Models with Transformers" | ⭐ 8,041 | 2025-11-19 |
-| 425 | [jukebox](https://github.com/openai/jukebox) | Code for the paper "Jukebox: A Generative Model for Music" | ⭐ 8,033 | 2025-11-18 |
-| 426 | [PyTorch_Tutorial](https://github.com/TingsongYu/PyTorch_Tutorial) | 《Pytorch模型训练实用教程》中配套代码 | ⭐ 8,004 | 2025-11-19 |
-| 427 | [auto-sklearn](https://github.com/automl/auto-sklearn) | Automated Machine Learning with scikit-learn | ⭐ 8,003 | 2025-11-19 |
-| 428 | [umap](https://github.com/lmcinnes/umap) | Uniform Manifold Approximation and Projection | ⭐ 7,996 | 2025-11-16 |
-| 429 | [diff-match-patch](https://github.com/google/diff-match-patch) | Diff Match Patch is a high-performance library in multiple languages that manipulates plain text. | ⭐ 7,978 | 2025-11-19 |
-| 430 | [tensorboardX](https://github.com/lanpa/tensorboardX) | tensorboard for pytorch (and chainer, mxnet, numpy, ...) | ⭐ 7,975 | 2025-11-17 |
-| 431 | [VALL-E-X](https://github.com/Plachtaa/VALL-E-X) | An open source implementation of Microsoft's VALL-E X zero-shot TTS model. Demo is available in https://plachtaa.github.io/vallex/ | ⭐ 7,974 | 2025-11-18 |
-| 432 | [EdgeGPT](https://github.com/acheong08/EdgeGPT) | Reverse engineered API of Microsoft's Bing Chat AI | ⭐ 7,969 | 2025-11-15 |
-| 433 | [DeepCTR](https://github.com/shenweichen/DeepCTR) | Easy-to-use,Modular and Extendible package of deep-learning based CTR models . | ⭐ 7,943 | 2025-11-19 |
-| 434 | [text_classification](https://github.com/brightmart/text_classification) | all kinds of text classification models and more with deep learning | ⭐ 7,942 | 2025-11-18 |
-| 435 | [magentic-ui](https://github.com/microsoft/magentic-ui) | A research prototype of a human-centered web agent | ⭐ 7,942 | 2025-11-19 |
-| 436 | [BasicSR](https://github.com/XPixelGroup/BasicSR) | Open Source Image and Video Restoration Toolbox for Super-resolution, Denoise, Deblurring, etc. Currently, it includes EDSR, RCAN, SRResNet, SRGAN, ESRGAN, EDVR, BasicVSR, SwinIR, ECBSR, etc. Also support StyleGAN2, DFDNet. | ⭐ 7,902 | 2025-11-19 |
-| 437 | [PaLM-rlhf-pytorch](https://github.com/lucidrains/PaLM-rlhf-pytorch) | Implementation of RLHF (Reinforcement Learning with Human Feedback) on top of the PaLM architecture. Basically ChatGPT but with PaLM | ⭐ 7,873 | 2025-11-18 |
-| 438 | [patroni](https://github.com/patroni/patroni) | A template for PostgreSQL High Availability with Etcd, Consul, ZooKeeper, or Kubernetes | ⭐ 7,872 | 2025-11-19 |
-| 439 | [fast-stable-diffusion](https://github.com/TheLastBen/fast-stable-diffusion) | fast-stable-diffusion + DreamBooth | ⭐ 7,866 | 2025-11-16 |
-| 440 | [paper-qa](https://github.com/Future-House/paper-qa) | High accuracy RAG for answering questions from scientific documents with citations | ⭐ 7,854 | 2025-11-19 |
-| 441 | [faster-rcnn.pytorch](https://github.com/jwyang/faster-rcnn.pytorch) | A faster pytorch implementation of faster r-cnn | ⭐ 7,849 | 2025-11-19 |
-| 442 | [ART](https://github.com/OpenPipe/ART) | Agent Reinforcement Trainer: train multi-step agents for real-world tasks using GRPO. Give your agents on-the-job training. Reinforcement learning for Qwen2.5, Qwen3, Llama, and more! | ⭐ 7,841 | 2025-11-19 |
-| 443 | [librephotos](https://github.com/LibrePhotos/librephotos) | A self-hosted open source photo management service. This is the repository of the backend. | ⭐ 7,840 | 2025-11-19 |
-| 444 | [GPTCache](https://github.com/zilliztech/GPTCache) | Semantic cache for LLMs. Fully integrated with LangChain and llama_index.  | ⭐ 7,829 | 2025-11-18 |
-| 445 | [dowhy](https://github.com/py-why/dowhy) | DoWhy is a Python library for causal inference that supports explicit modeling and testing of causal assumptions. DoWhy is based on a unified language for causal inference, combining causal graphical models and potential outcomes frameworks.  | ⭐ 7,822 | 2025-11-19 |
-| 446 | [boxmot](https://github.com/mikel-brostrom/boxmot) | BoxMOT: Pluggable SOTA multi-object tracking modules modules for segmentation, object detection and pose estimation models | ⭐ 7,809 | 2025-11-19 |
-| 447 | [bertviz](https://github.com/jessevig/bertviz) | BertViz: Visualize Attention in NLP Models (BERT, GPT2, BART, etc.)  | ⭐ 7,772 | 2025-11-19 |
-| 448 | [bitsandbytes](https://github.com/bitsandbytes-foundation/bitsandbytes) | Accessible large language models via k-bit quantization for PyTorch. | ⭐ 7,760 | 2025-11-19 |
-| 449 | [mcp-agent](https://github.com/lastmile-ai/mcp-agent) | Build effective agents using Model Context Protocol and simple workflow patterns | ⭐ 7,756 | 2025-11-19 |
-| 450 | [vits](https://github.com/jaywalnut310/vits) | VITS: Conditional Variational Autoencoder with Adversarial Learning for End-to-End Text-to-Speech | ⭐ 7,738 | 2025-11-18 |
-| 451 | [maltrail](https://github.com/stamparm/maltrail) | Malicious traffic detection system | ⭐ 7,712 | 2025-11-19 |
-| 452 | [GLM-130B](https://github.com/zai-org/GLM-130B) | GLM-130B: An Open Bilingual Pre-Trained Model (ICLR 2023) | ⭐ 7,679 | 2025-11-19 |
-| 453 | [stanza](https://github.com/stanfordnlp/stanza) | Stanford NLP Python library for tokenization, sentence segmentation, NER, and parsing of many human languages | ⭐ 7,655 | 2025-11-18 |
-| 454 | [higgs-audio](https://github.com/boson-ai/higgs-audio) | Text-audio foundation model from Boson AI | ⭐ 7,640 | 2025-11-19 |
-| 455 | [backgroundremover](https://github.com/nadermx/backgroundremover) | Background Remover lets you Remove Background from images and video using AI with a simple command line interface that is free and open source. | ⭐ 7,620 | 2025-11-19 |
-| 456 | [GPT2-Chinese](https://github.com/Morizeyao/GPT2-Chinese) | Chinese version of GPT2 training code, using BERT tokenizer. | ⭐ 7,598 | 2025-11-17 |
-| 457 | [TrumpScript](https://github.com/samshadwell/TrumpScript) | Make Python great again | ⭐ 7,597 | 2025-11-18 |
-| 458 | [featuretools](https://github.com/alteryx/featuretools) | An open source python library for automated feature engineering | ⭐ 7,573 | 2025-11-18 |
-| 459 | [universe](https://github.com/openai/universe) | Universe: a software platform for measuring and training an AI's general intelligence across the world's supply of games, websites and other applications. | ⭐ 7,514 | 2025-11-16 |
-| 460 | [generative-models](https://github.com/wiseodd/generative-models) | Collection of generative models, e.g. GAN, VAE in Pytorch and Tensorflow. | ⭐ 7,477 | 2025-11-19 |
-| 461 | [MONAI](https://github.com/Project-MONAI/MONAI) | AI Toolkit for Healthcare Imaging | ⭐ 7,475 | 2025-11-19 |
-| 462 | [R2R](https://github.com/SciPhi-AI/R2R) | SoTA production-ready AI retrieval system. Agentic Retrieval-Augmented Generation (RAG) with a RESTful API. | ⭐ 7,460 | 2025-11-18 |
-| 463 | [PyTorch-VAE](https://github.com/AntixK/PyTorch-VAE) | A Collection of Variational Autoencoders (VAE) in PyTorch. | ⭐ 7,455 | 2025-11-19 |
-| 464 | [azure-search-openai-demo](https://github.com/Azure-Samples/azure-search-openai-demo) | A sample app for the Retrieval-Augmented Generation pattern running in Azure, using Azure AI Search for retrieval and Azure OpenAI large language models  to power ChatGPT-style and Q&A experiences. | ⭐ 7,451 | 2025-11-18 |
-| 465 | [PyTorch-YOLOv3](https://github.com/eriklindernoren/PyTorch-YOLOv3) | Minimal PyTorch implementation of YOLOv3 | ⭐ 7,440 | 2025-11-19 |
-| 466 | [face-alignment](https://github.com/1adrianb/face-alignment) | :fire: 2D and 3D Face alignment library build using pytorch  | ⭐ 7,437 | 2025-11-19 |
-| 467 | [awesome-ai-apps](https://github.com/Arindam200/awesome-ai-apps) | A collection of projects showcasing RAG, agents, workflows, and other AI use cases | ⭐ 7,434 | 2025-11-19 |
-| 468 | [DeepLearning](https://github.com/MingchaoZhu/DeepLearning) | Python for《Deep Learning》，该书为《深度学习》(花书) 数学推导、原理剖析与源码级别代码实现 | ⭐ 7,429 | 2025-11-19 |
-| 469 | [lamda](https://github.com/firerpa/lamda) |  The most powerful Android RPA agent framework, next generation of mobile automation robots. | ⭐ 7,405 | 2025-11-19 |
-| 470 | [silero-vad](https://github.com/snakers4/silero-vad) | Silero VAD: pre-trained enterprise-grade Voice Activity Detector | ⭐ 7,389 | 2025-11-18 |
-| 471 | [PyQt-Fluent-Widgets](https://github.com/zhiyiYo/PyQt-Fluent-Widgets) | A fluent design widgets library based on C++ Qt/PyQt/PySide. Make Qt Great Again. | ⭐ 7,383 | 2025-11-19 |
-| 472 | [pipreqs](https://github.com/bndr/pipreqs) | pipreqs - Generate pip requirements.txt file based on imports of any project. Looking for maintainers to move this project forward. | ⭐ 7,382 | 2025-11-18 |
-| 473 | [TensorLayer](https://github.com/tensorlayer/TensorLayer) | Deep Learning and Reinforcement Learning Library for Scientists and Engineers  | ⭐ 7,377 | 2025-11-17 |
-| 474 | [deep-learning-models](https://github.com/fchollet/deep-learning-models) | Keras code and weights files for popular deep learning models. | ⭐ 7,355 | 2025-11-06 |
-| 475 | [gcn](https://github.com/tkipf/gcn) | Implementation of Graph Convolutional Networks in TensorFlow | ⭐ 7,334 | 2025-11-18 |
-| 476 | [dino](https://github.com/facebookresearch/dino) | PyTorch code for Vision Transformers training with the Self-Supervised learning method DINO | ⭐ 7,304 | 2025-11-19 |
-| 477 | [bup](https://github.com/bup/bup) | Very efficient backup system based on the git packfile format, providing fast incremental saves and global deduplication (among and within files, including virtual machine images). Please post problems or patches to the mailing list for discussion (see the end of the README below). | ⭐ 7,275 | 2025-11-19 |
-| 478 | [ipwndfu](https://github.com/axi0mX/ipwndfu) | open-source jailbreaking tool for many iOS devices | ⭐ 7,256 | 2025-11-17 |
-| 479 | [NarratoAI](https://github.com/linyqh/NarratoAI) | 利用AI大模型，一键解说并剪辑视频； Using AI models to automatically provide commentary and edit videos with a single click. | ⭐ 7,204 | 2025-11-19 |
-| 480 | [dumb-init](https://github.com/Yelp/dumb-init) | A minimal init system for Linux containers | ⭐ 7,198 | 2025-11-19 |
-| 481 | [crawlee-python](https://github.com/apify/crawlee-python) | Crawlee—A web scraping and browser automation library for Python to build reliable crawlers. Extract data for AI, LLMs, RAG, or GPTs. Download HTML, PDF, JPG, PNG, and other files from websites. Works with BeautifulSoup, Playwright, and raw HTTP. Both headful and headless mode. With proxy rotation. | ⭐ 7,185 | 2025-11-19 |
-| 482 | [Mastering-GitHub-Copilot-for-Paired-Programming](https://github.com/microsoft/Mastering-GitHub-Copilot-for-Paired-Programming) | A multi-module course teaching everything you need to know about using GitHub Copilot as an AI Peer Programming resource. | ⭐ 7,184 | 2025-11-19 |
-| 483 | [SlowFast](https://github.com/facebookresearch/SlowFast) | PySlowFast: video understanding codebase from FAIR for reproducing state-of-the-art video models. | ⭐ 7,178 | 2025-11-18 |
-| 484 | [BERTopic](https://github.com/MaartenGr/BERTopic) | Leveraging BERT and c-TF-IDF to create easily interpretable topics.  | ⭐ 7,174 | 2025-11-19 |
-| 485 | [timesfm](https://github.com/google-research/timesfm) | TimesFM (Time Series Foundation Model) is a pretrained time-series foundation model developed by Google Research for time-series forecasting. | ⭐ 7,152 | 2025-11-19 |
-| 486 | [keras-yolo3](https://github.com/qqwweee/keras-yolo3) | A Keras implementation of YOLOv3 (Tensorflow backend) | ⭐ 7,134 | 2025-11-16 |
-| 487 | [BackgroundMattingV2](https://github.com/PeterL1n/BackgroundMattingV2) | Real-Time High-Resolution Background Matting | ⭐ 7,115 | 2025-11-19 |
-| 488 | [Zonos](https://github.com/Zyphra/Zonos) | Zonos-v0.1 is a leading open-weight text-to-speech model trained on more than 200k hours of varied multilingual speech, delivering expressiveness and quality on par with—or even surpassing—top TTS providers. | ⭐ 7,103 | 2025-11-18 |
-| 489 | [pyWhat](https://github.com/bee-san/pyWhat) | 🐸   Identify anything. pyWhat easily lets you identify emails, IP addresses, and more. Feed it a .pcap file or some text and it'll tell you what it is! 🧙‍♀️ | ⭐ 7,088 | 2025-11-18 |
-| 490 | [agent-squad](https://github.com/awslabs/agent-squad) | Flexible and powerful framework for managing multiple AI agents and handling complex conversations | ⭐ 7,087 | 2025-11-19 |
-| 491 | [mmpose](https://github.com/open-mmlab/mmpose) | OpenMMLab Pose Estimation Toolbox and Benchmark. | ⭐ 7,068 | 2025-11-19 |
-| 492 | [imbalanced-learn](https://github.com/scikit-learn-contrib/imbalanced-learn) |  A Python Package to Tackle the Curse of Imbalanced Datasets in Machine Learning | ⭐ 7,064 | 2025-11-18 |
-| 493 | [3d-photo-inpainting](https://github.com/vt-vl-lab/3d-photo-inpainting) | [CVPR 2020] 3D Photography using Context-aware Layered Depth Inpainting | ⭐ 7,058 | 2025-11-13 |
-| 494 | [machine-learning-course](https://github.com/instillai/machine-learning-course) | :speech_balloon: Machine Learning Course with Python:  | ⭐ 7,056 | 2025-11-16 |
-| 495 | [wukong-robot](https://github.com/wzpan/wukong-robot) | 🤖 wukong-robot 是一个简单、灵活、优雅的中文语音对话机器人/智能音箱项目，支持ChatGPT多轮对话能力，还可能是首个支持脑机交互的开源智能音箱项目。 | ⭐ 7,032 | 2025-11-18 |
-| 496 | [autoscraper](https://github.com/alirezamika/autoscraper) | A Smart, Automatic, Fast and Lightweight Web Scraper for Python | ⭐ 7,030 | 2025-11-16 |
-| 497 | [X-AnyLabeling](https://github.com/CVHub520/X-AnyLabeling) | Effortless data labeling with AI support from Segment Anything and other awesome models. | ⭐ 7,010 | 2025-11-19 |
-| 498 | [samurai](https://github.com/yangchris11/samurai) | Official repository of "SAMURAI: Adapting Segment Anything Model for Zero-Shot Visual Tracking with Motion-Aware Memory" | ⭐ 7,002 | 2025-11-19 |
-| 499 | [tensorflow_practice](https://github.com/princewen/tensorflow_practice) | tensorflow实战练习，包括强化学习、推荐系统、nlp等 | ⭐ 6,971 | 2025-11-18 |
-| 500 | [OpenNMT-py](https://github.com/OpenNMT/OpenNMT-py) | Open Source Neural Machine Translation and (Large) Language Models in PyTorch | ⭐ 6,969 | 2025-11-18 |
-| 501 | [SenseVoice](https://github.com/FunAudioLLM/SenseVoice) | Multilingual Voice Understanding Model | ⭐ 6,966 | 2025-11-19 |
-| 502 | [MeloTTS](https://github.com/myshell-ai/MeloTTS) | High-quality multi-lingual text-to-speech library by MyShell.ai. Support English, Spanish, French, Chinese, Japanese and Korean. | ⭐ 6,961 | 2025-11-19 |
-| 503 | [DeepPavlov](https://github.com/deeppavlov/DeepPavlov) | An open source library for deep learning end-to-end dialog systems and chatbots. | ⭐ 6,950 | 2025-11-18 |
-| 504 | [SerpentAI](https://github.com/SerpentAI/SerpentAI) | Game Agent Framework. Helping you create AIs / Bots that learn to play any game you own! | ⭐ 6,944 | 2025-11-19 |
-| 505 | [models](https://github.com/PaddlePaddle/models) | Officially maintained, supported by PaddlePaddle, including CV, NLP, Speech, Rec, TS, big models and so on. | ⭐ 6,941 | 2025-11-08 |
-| 506 | [Mailu](https://github.com/Mailu/Mailu) | Insular email distribution - mail server as Docker images | ⭐ 6,916 | 2025-11-19 |
-| 507 | [ShortGPT](https://github.com/RayVentura/ShortGPT) | 🚀🎬 ShortGPT - Experimental AI framework for youtube shorts / tiktok channel automation | ⭐ 6,906 | 2025-11-19 |
-| 508 | [hug](https://github.com/hugapi/hug) | Embrace the APIs of the future. Hug aims to make developing APIs as simple as possible, but no simpler. | ⭐ 6,905 | 2025-11-08 |
-| 509 | [ml-fastvlm](https://github.com/apple/ml-fastvlm) | This repository contains the official implementation of "FastVLM: Efficient Vision Encoding for Vision Language Models" - CVPR 2025 | ⭐ 6,896 | 2025-11-19 |
-| 510 | [ai-toolkit](https://github.com/ostris/ai-toolkit) | The ultimate training toolkit for finetuning diffusion models | ⭐ 6,893 | 2025-11-19 |
-| 511 | [pix2pixHD](https://github.com/NVIDIA/pix2pixHD) | Synthesizing and manipulating 2048x1024 images with conditional GANs | ⭐ 6,889 | 2025-11-19 |
-| 512 | [Awesome-CoreML-Models](https://github.com/likedan/Awesome-CoreML-Models) | Largest list of models for Core ML (for iOS 11+) | ⭐ 6,865 | 2025-11-18 |
-| 513 | [stylegan3](https://github.com/NVlabs/stylegan3) | Official PyTorch implementation of StyleGAN3 | ⭐ 6,840 | 2025-11-18 |
-| 514 | [DeepLearningFlappyBird](https://github.com/yenchenlin/DeepLearningFlappyBird) | Flappy Bird hack using Deep Reinforcement Learning (Deep Q-learning). | ⭐ 6,791 | 2025-11-15 |
-| 515 | [pdfminer.six](https://github.com/pdfminer/pdfminer.six) | Community maintained fork of pdfminer - we fathom PDF | ⭐ 6,785 | 2025-11-19 |
-| 516 | [ai-goofish-monitor](https://github.com/Usagi-org/ai-goofish-monitor) | 基于 Playwright 和AI过滤的闲鱼多任务实时/定时监控与智能分析工具，配备了功能完善的后台管理界面。帮助用户节省闲鱼商品过滤，能及时找到心仪商品。 | ⭐ 6,745 | 2025-11-19 |
-| 517 | [sdnext](https://github.com/vladmandic/sdnext) | SD.Next: All-in-one WebUI for AI generative image and video creation | ⭐ 6,735 | 2025-11-18 |
-| 518 | [omniparse](https://github.com/adithya-s-k/omniparse) | Ingest, parse, and optimize any data format ➡️ from documents to multimedia ➡️ for enhanced compatibility with GenAI frameworks | ⭐ 6,733 | 2025-11-18 |
-| 519 | [Surprise](https://github.com/NicolasHug/Surprise) | A Python scikit for building and analyzing recommender systems | ⭐ 6,717 | 2025-11-19 |
-| 520 | [xiaogpt](https://github.com/yihong0618/xiaogpt) | Play ChatGPT and other LLM with Xiaomi AI Speaker | ⭐ 6,687 | 2025-11-18 |
-| 521 | [pkuseg-python](https://github.com/lancopku/pkuseg-python) | pkuseg多领域中文分词工具; The pkuseg toolkit for multi-domain Chinese word segmentation | ⭐ 6,667 | 2025-11-19 |
-| 522 | [free-llm-api-resources](https://github.com/cheahjs/free-llm-api-resources) | A list of free LLM inference resources accessible via API. | ⭐ 6,621 | 2025-11-19 |
-| 523 | [mycroft-core](https://github.com/MycroftAI/mycroft-core) | Mycroft Core, the Mycroft Artificial Intelligence platform.  | ⭐ 6,609 | 2025-11-18 |
-| 524 | [openllmetry](https://github.com/traceloop/openllmetry) | Open-source observability for your GenAI or LLM application, based on OpenTelemetry | ⭐ 6,598 | 2025-11-19 |
-| 525 | [Firefly](https://github.com/yangjianxin1/Firefly) | Firefly: 大模型训练工具，支持训练Qwen2.5、Qwen2、Yi1.5、Phi-3、Llama3、Gemma、MiniCPM、Yi、Deepseek、Orion、Xverse、Mixtral-8x7B、Zephyr、Mistral、Baichuan2、Llma2、Llama、Qwen、Baichuan、ChatGLM2、InternLM、Ziya2、Vicuna、Bloom等大模型 | ⭐ 6,591 | 2025-11-18 |
-| 526 | [RsaCtfTool](https://github.com/RsaCtfTool/RsaCtfTool) | RSA attack tool (mainly for ctf) - retrieve private key from weak public key and/or uncipher data | ⭐ 6,561 | 2025-11-19 |
-| 527 | [django-oscar](https://github.com/django-oscar/django-oscar) | Domain-driven e-commerce for Django | ⭐ 6,517 | 2025-11-19 |
-| 528 | [BERT-pytorch](https://github.com/codertimo/BERT-pytorch) | Google AI 2018 BERT pytorch implementation | ⭐ 6,500 | 2025-11-17 |
-| 529 | [street-fighter-ai](https://github.com/linyiLYi/street-fighter-ai) | This is an AI agent for Street Fighter II Champion Edition. | ⭐ 6,499 | 2025-11-18 |
-| 530 | [ESRGAN](https://github.com/xinntao/ESRGAN) | ECCV18 Workshops - Enhanced SRGAN. Champion PIRM Challenge on Perceptual Super-Resolution. The training codes are in BasicSR. | ⭐ 6,494 | 2025-11-19 |
-| 531 | [feast](https://github.com/feast-dev/feast) | The Open Source Feature Store for AI/ML | ⭐ 6,489 | 2025-11-18 |
-| 532 | [mesop](https://github.com/mesop-dev/mesop) | Rapidly build AI apps in Python | ⭐ 6,481 | 2025-11-19 |
-| 533 | [OOTDiffusion](https://github.com/levihsu/OOTDiffusion) | [AAAI 2025] Official implementation of "OOTDiffusion: Outfitting Fusion based Latent Diffusion for Controllable Virtual Try-on" | ⭐ 6,460 | 2025-11-16 |
-| 534 | [mergekit](https://github.com/arcee-ai/mergekit) | Tools for merging pretrained large language models. | ⭐ 6,460 | 2025-11-19 |
-| 535 | [fun-rec](https://github.com/datawhalechina/fun-rec) | 推荐系统入门教程，在线阅读地址：https://datawhalechina.github.io/fun-rec/ | ⭐ 6,458 | 2025-11-19 |
-| 536 | [intentkit](https://github.com/crestalnetwork/intentkit) | An open and fair framework for everyone to build AI agents equipped with powerful skills. Launch your agent, improve the world, your wallet, or both! | ⭐ 6,451 | 2025-11-18 |
-| 537 | [nmt](https://github.com/tensorflow/nmt) | TensorFlow Neural Machine Translation Tutorial | ⭐ 6,451 | 2025-11-18 |
-| 538 | [nlp-recipes](https://github.com/microsoft/nlp-recipes) | Natural Language Processing Best Practices & Examples | ⭐ 6,436 | 2025-11-17 |
-| 539 | [flower](https://github.com/adap/flower) | Flower: A Friendly Federated AI Framework | ⭐ 6,429 | 2025-11-18 |
-| 540 | [garak](https://github.com/NVIDIA/garak) | the LLM vulnerability scanner | ⭐ 6,397 | 2025-11-19 |
-| 541 | [data-science-blogs](https://github.com/rushter/data-science-blogs) | A curated list of data science blogs | ⭐ 6,379 | 2025-11-18 |
-| 542 | [Qwen-VL](https://github.com/QwenLM/Qwen-VL) | The official repo of Qwen-VL (通义千问-VL) chat & pretrained large vision language model proposed by Alibaba Cloud. | ⭐ 6,374 | 2025-11-19 |
-| 543 | [clearml](https://github.com/clearml/clearml) | ClearML - Auto-Magical CI/CD to streamline your AI workload. Experiment Management, Data Management, Pipeline, Orchestration, Scheduling & Serving in one MLOps/LLMOps solution | ⭐ 6,364 | 2025-11-19 |
-| 544 | [ProPainter](https://github.com/sczhou/ProPainter) | [ICCV 2023] ProPainter: Improving Propagation and Transformer for Video Inpainting | ⭐ 6,361 | 2025-11-18 |
-| 545 | [nupic-legacy](https://github.com/numenta/nupic-legacy) | Numenta Platform for Intelligent Computing is an implementation of Hierarchical Temporal Memory (HTM), a theory of intelligence based strictly on the neuroscience of the neocortex. | ⭐ 6,353 | 2025-11-17 |
-| 546 | [mesh-transformer-jax](https://github.com/kingoflolz/mesh-transformer-jax) | Model parallel transformers in JAX and Haiku | ⭐ 6,351 | 2025-11-17 |
-| 547 | [deepchem](https://github.com/deepchem/deepchem) | Democratizing Deep-Learning for Drug Discovery, Quantum Chemistry, Materials Science and Biology | ⭐ 6,339 | 2025-11-19 |
-| 548 | [maybe](https://github.com/p-e-w/maybe) |  :open_file_folder: :rabbit2: :tophat: See what a program does before deciding whether you really want it to happen (NO LONGER MAINTAINED) | ⭐ 6,337 | 2025-11-16 |
-| 549 | [valuecell](https://github.com/ValueCell-ai/valuecell) | ValueCell is a community-driven, multi-agent platform for financial applications. | ⭐ 6,326 | 2025-11-19 |
-| 550 | [pytext](https://github.com/facebookresearch/pytext) | A natural language modeling framework based on PyTorch | ⭐ 6,314 | 2025-11-16 |
-| 551 | [Informer2020](https://github.com/zhouhaoyi/Informer2020) | The GitHub repository for the paper "Informer" accepted by AAAI 2021. | ⭐ 6,308 | 2025-11-19 |
-| 552 | [tensorpack](https://github.com/tensorpack/tensorpack) | A Neural Net Training Interface on TensorFlow, with focus on speed + flexibility | ⭐ 6,302 | 2025-11-18 |
-| 553 | [pytorch-cifar](https://github.com/kuangliu/pytorch-cifar) | 95.47% on CIFAR10 with PyTorch | ⭐ 6,296 | 2025-11-19 |
-| 554 | [BossSensor](https://github.com/Hironsan/BossSensor) | Hide screen when boss is approaching. | ⭐ 6,286 | 2025-11-18 |
-| 555 | [deepo](https://github.com/ufoym/deepo) | Setup and customize deep learning environment in seconds. | ⭐ 6,284 | 2025-11-06 |
-| 556 | [pytorch-metric-learning](https://github.com/KevinMusgrave/pytorch-metric-learning) | The easiest way to use deep metric learning in your application. Modular, flexible, and extensible. Written in PyTorch. | ⭐ 6,252 | 2025-11-17 |
-| 557 | [Lihang](https://github.com/SmirkCao/Lihang) | Statistical learning methods, 统计学习方法(第2版)[李航]  [笔记, 代码, notebook, 参考文献, Errata, lihang] | ⭐ 6,244 | 2025-11-18 |
-| 558 | [scikit-opt](https://github.com/guofei9987/scikit-opt) | Genetic Algorithm, Particle Swarm Optimization, Simulated Annealing, Ant Colony Optimization Algorithm,Immune Algorithm, Artificial Fish Swarm Algorithm, Differential Evolution and TSP(Traveling salesman)  | ⭐ 6,231 | 2025-11-18 |
-| 559 | [courses](https://github.com/SkalskiP/courses) | This repository is a curated collection of links to various courses and resources about Artificial Intelligence (AI) | ⭐ 6,230 | 2025-11-17 |
-| 560 | [LaVague](https://github.com/lavague-ai/LaVague) | Large Action Model framework to develop AI Web Agents | ⭐ 6,203 | 2025-11-18 |
-| 561 | [xlnet](https://github.com/zihangdai/xlnet) | XLNet: Generalized Autoregressive Pretraining for Language Understanding | ⭐ 6,177 | 2025-11-16 |
-| 562 | [pyAudioAnalysis](https://github.com/tyiannak/pyAudioAnalysis) | Python Audio Analysis Library: Feature Extraction, Classification, Segmentation and Applications | ⭐ 6,170 | 2025-11-18 |
-| 563 | [darkflow](https://github.com/thtrieu/darkflow) | Translate darknet to tensorflow. Load trained weights, retrain/fine-tune using tensorflow, export constant graph def to mobile devices | ⭐ 6,155 | 2025-11-18 |
-| 564 | [gpt-fast](https://github.com/meta-pytorch/gpt-fast) | Simple and efficient pytorch-native transformer text generation in <1000 LOC of python. | ⭐ 6,151 | 2025-11-18 |
-| 565 | [UGATIT](https://github.com/taki0112/UGATIT) | Official Tensorflow implementation of U-GAT-IT: Unsupervised Generative Attentional Networks with Adaptive Layer-Instance Normalization for Image-to-Image Translation (ICLR 2020) | ⭐ 6,148 | 2025-11-16 |
-| 566 | [TecoGAN](https://github.com/thunil/TecoGAN) | This repo contains source code and materials for the TEmporally COherent GAN SIGGRAPH project. | ⭐ 6,140 | 2025-11-19 |
-| 567 | [mmdetection3d](https://github.com/open-mmlab/mmdetection3d) | OpenMMLab's next-generation platform for general 3D object detection. | ⭐ 6,132 | 2025-11-19 |
-| 568 | [OLMo](https://github.com/allenai/OLMo) | Modeling, training, eval, and inference code for OLMo | ⭐ 6,127 | 2025-11-18 |
-| 569 | [LMCache](https://github.com/LMCache/LMCache) | Supercharge Your LLM with the Fastest KV Cache Layer | ⭐ 6,115 | 2025-11-19 |
-| 570 | [vectorbt](https://github.com/polakowo/vectorbt) | Find your trading edge, using the fastest engine for backtesting, algorithmic trading, and research.  | ⭐ 6,107 | 2025-11-19 |
-| 571 | [nanodet](https://github.com/RangiLyu/nanodet) | NanoDet-Plus⚡Super fast and lightweight anchor-free object detection model. 🔥Only 980 KB(int8) / 1.8MB (fp16) and run 97FPS on cellphone🔥 | ⭐ 6,100 | 2025-11-18 |
-| 572 | [lit-llama](https://github.com/Lightning-AI/lit-llama) | Implementation of the LLaMA language model based on nanoGPT. Supports flash attention, Int8 and GPTQ 4bit quantization, LoRA and LLaMA-Adapter fine-tuning, pre-training. Apache 2.0-licensed. | ⭐ 6,086 | 2025-11-18 |
-| 573 | [TopDeepLearning](https://github.com/aymericdamien/TopDeepLearning) | A list of popular github projects related to deep learning | ⭐ 6,083 | 2025-11-19 |
-| 574 | [StyleTTS2](https://github.com/yl4579/StyleTTS2) | StyleTTS 2: Towards Human-Level Text-to-Speech through Style Diffusion and Adversarial Training with Large Speech Language Models | ⭐ 6,063 | 2025-11-19 |
-| 575 | [NLWeb](https://github.com/nlweb-ai/NLWeb) | The main repo for NLWeb, implemented in Python. | ⭐ 6,059 | 2025-11-19 |
-| 576 | [FinanceDatabase](https://github.com/JerBouma/FinanceDatabase) | This is a database of 300.000+ symbols containing Equities, ETFs, Funds, Indices, Currencies, Cryptocurrencies and Money Markets. | ⭐ 6,055 | 2025-11-18 |
-| 577 | [FATE](https://github.com/FederatedAI/FATE) | An Industrial Grade Federated Learning Framework | ⭐ 6,007 | 2025-11-19 |
-| 578 | [guardrails](https://github.com/guardrails-ai/guardrails) | Adding guardrails to large language models. | ⭐ 5,999 | 2025-11-19 |
-| 579 | [marvin](https://github.com/PrefectHQ/marvin) | an ambient intelligence library | ⭐ 5,993 | 2025-11-18 |
-| 580 | [deepagents](https://github.com/langchain-ai/deepagents) | Deepagents is an agent harness built on langchain and langgraph. Deep agents are equipped with a planning tool, a filesystem backend, and the ability to spawn subagents - making them well-equipped to handle complex agentic tasks. | ⭐ 5,975 | 2025-11-19 |
-| 581 | [awesome-open-gpt](https://github.com/EwingYangs/awesome-open-gpt) | Collection of Open Source Projects Related to GPT，GPT相关开源项目合集🚀、精选🔥🔥 | ⭐ 5,959 | 2025-11-18 |
-| 582 | [nerf-pytorch](https://github.com/yenchenlin/nerf-pytorch) | A PyTorch implementation of NeRF (Neural Radiance Fields) that reproduces the results. | ⭐ 5,957 | 2025-11-19 |
-| 583 | [snorkel](https://github.com/snorkel-team/snorkel) | A system for quickly generating training data with weak supervision | ⭐ 5,923 | 2025-11-17 |
-| 584 | [gluon-cv](https://github.com/dmlc/gluon-cv) | Gluon CV Toolkit | ⭐ 5,917 | 2025-11-18 |
-| 585 | [chainer](https://github.com/chainer/chainer) | A flexible framework of neural networks for deep learning | ⭐ 5,909 | 2025-11-17 |
-| 586 | [Deep-Reinforcement-Learning-Algorithms-with-PyTorch](https://github.com/p-christ/Deep-Reinforcement-Learning-Algorithms-with-PyTorch) | PyTorch implementations of deep reinforcement learning algorithms and environments | ⭐ 5,898 | 2025-11-18 |
-| 587 | [aim](https://github.com/aimhubio/aim) | Aim 💫 — An easy-to-use & supercharged open-source experiment tracker. | ⭐ 5,865 | 2025-11-18 |
-| 588 | [Liger-Kernel](https://github.com/linkedin/Liger-Kernel) | Efficient Triton Kernels for LLM Training | ⭐ 5,846 | 2025-11-19 |
-| 589 | [ell](https://github.com/MadcowD/ell) | A language model programming library. | ⭐ 5,845 | 2025-11-18 |
-| 590 | [MMdnn](https://github.com/microsoft/MMdnn) | MMdnn is a set of tools to help users inter-operate among different deep learning frameworks. E.g. model conversion and visualization. Convert models between Caffe, Keras, MXNet, Tensorflow, CNTK, PyTorch Onnx and CoreML. | ⭐ 5,815 | 2025-11-07 |
-| 591 | [ByteTrack](https://github.com/FoundationVision/ByteTrack) | [ECCV 2022] ByteTrack: Multi-Object Tracking by Associating Every Detection Box | ⭐ 5,814 | 2025-11-19 |
-| 592 | [ailab](https://github.com/bilibili/ailab) | No description provided | ⭐ 5,799 | 2025-11-18 |
-| 593 | [lora-scripts](https://github.com/Akegarasu/lora-scripts) | SD-Trainer. LoRA & Dreambooth training scripts & GUI use kohya-ss's trainer, for diffusion model. | ⭐ 5,796 | 2025-11-18 |
-| 594 | [AutoRecon](https://github.com/AutoRecon/AutoRecon) | AutoRecon is a multi-threaded network reconnaissance tool which performs automated enumeration of services. | ⭐ 5,794 | 2025-11-18 |
-| 595 | [openstack](https://github.com/openstack/openstack) | Repository tracking all OpenStack repositories as submodules. Mirror of code maintained at opendev.org. | ⭐ 5,737 | 2025-11-19 |
-| 596 | [AidLearning-FrameWork](https://github.com/aidlearning/AidLearning-FrameWork) | 🔥🔥🔥AidLearning is a powerful AIOT development platform, AidLearning builds a linux env supporting GUI, deep learning and visual IDE on Android...Now Aid supports CPU+GPU+NPU for inference with high performance acceleration...Linux on Android or HarmonyOS  | ⭐ 5,729 | 2025-11-18 |
-| 597 | [Claude-Code-Usage-Monitor](https://github.com/Maciek-roboblog/Claude-Code-Usage-Monitor) | Real-time Claude Code usage monitor with predictions and warnings | ⭐ 5,727 | 2025-11-19 |
-| 598 | [YuE](https://github.com/multimodal-art-projection/YuE) | YuE: Open Full-song Music Generation Foundation Model, something similar to Suno.ai but open | ⭐ 5,724 | 2025-11-18 |
-| 599 | [face_classification](https://github.com/oarriaga/face_classification) | Real-time face detection and emotion/gender classification using fer2013/imdb datasets with a keras CNN model and openCV. | ⭐ 5,703 | 2025-11-16 |
-| 600 | [x-transformers](https://github.com/lucidrains/x-transformers) | A concise but complete full-attention transformer with a set of promising experimental features from various papers | ⭐ 5,686 | 2025-11-18 |
-| 601 | [Baichuan-7B](https://github.com/baichuan-inc/Baichuan-7B) | A large-scale 7B pretraining language model developed by BaiChuan-Inc. | ⭐ 5,684 | 2025-11-16 |
-| 602 | [cnn-text-classification-tf](https://github.com/dennybritz/cnn-text-classification-tf) | Convolutional Neural Network for Text Classification in Tensorflow | ⭐ 5,679 | 2025-11-18 |
-| 603 | [Chinese-Text-Classification-Pytorch](https://github.com/649453932/Chinese-Text-Classification-Pytorch) | 中文文本分类，TextCNN，TextRNN，FastText，TextRCNN，BiLSTM_Attention，DPCNN，Transformer，基于pytorch，开箱即用。 | ⭐ 5,675 | 2025-11-15 |
-| 604 | [covid-19-data](https://github.com/owid/covid-19-data) | Data on COVID-19 (coronavirus) cases, deaths, hospitalizations, tests • All countries • Updated daily by Our World in Data | ⭐ 5,661 | 2025-11-13 |
-| 605 | [adversarial-robustness-toolbox](https://github.com/Trusted-AI/adversarial-robustness-toolbox) | Adversarial Robustness Toolbox (ART) - Python Library for Machine Learning Security - Evasion, Poisoning, Extraction, Inference - Red and Blue Teams | ⭐ 5,658 | 2025-11-19 |
-| 606 | [podcastfy](https://github.com/souzatharsis/podcastfy) | An Open Source Python alternative to NotebookLM's podcast feature: Transforming Multimodal Content into Captivating Multilingual Audio Conversations with GenAI | ⭐ 5,642 | 2025-11-19 |
-| 607 | [causalml](https://github.com/uber/causalml) | Uplift modeling and causal inference with machine learning algorithms | ⭐ 5,635 | 2025-11-19 |
-| 608 | [seq2seq](https://github.com/google/seq2seq) | A general-purpose encoder-decoder framework for Tensorflow | ⭐ 5,632 | 2025-11-18 |
-| 609 | [DALLE-pytorch](https://github.com/lucidrains/DALLE-pytorch) | Implementation / replication of DALL-E, OpenAI's Text to Image Transformer, in Pytorch | ⭐ 5,630 | 2025-11-07 |
-| 610 | [tensortrade](https://github.com/tensortrade-org/tensortrade) | An open source reinforcement learning framework for training, evaluating, and deploying robust trading agents. | ⭐ 5,623 | 2025-11-18 |
-| 611 | [doctr](https://github.com/mindee/doctr) | docTR (Document Text Recognition) - a seamless, high-performing & accessible library for OCR-related tasks powered by Deep Learning. | ⭐ 5,622 | 2025-11-19 |
-| 612 | [river](https://github.com/online-ml/river) | 🌊 Online machine learning in Python | ⭐ 5,606 | 2025-11-18 |
-| 613 | [mmf](https://github.com/facebookresearch/mmf) | A modular framework for vision & language multimodal research from Facebook AI Research (FAIR) | ⭐ 5,598 | 2025-11-16 |
-| 614 | [torchtune](https://github.com/meta-pytorch/torchtune) | PyTorch native post-training library | ⭐ 5,595 | 2025-11-19 |
-| 615 | [layout-parser](https://github.com/Layout-Parser/layout-parser) | A Unified Toolkit for Deep Learning Based Document Image Analysis | ⭐ 5,578 | 2025-11-19 |
-| 616 | [gemma_pytorch](https://github.com/google/gemma_pytorch) | The official PyTorch implementation of Google's Gemma models | ⭐ 5,572 | 2025-11-18 |
-| 617 | [keras-rl](https://github.com/keras-rl/keras-rl) | Deep Reinforcement Learning for Keras. | ⭐ 5,555 | 2025-11-19 |
-| 618 | [neural-style](https://github.com/anishathalye/neural-style) | Neural style in TensorFlow! 🎨 | ⭐ 5,550 | 2025-11-02 |
-| 619 | [haipproxy](https://github.com/SpiderClub/haipproxy) | :sparkling_heart: High available distributed ip proxy pool, powerd by Scrapy and Redis | ⭐ 5,542 | 2025-11-18 |
-| 620 | [imagededup](https://github.com/idealo/imagededup) | 😎 Finding duplicate images made easy! | ⭐ 5,533 | 2025-11-19 |
-| 621 | [Learning-to-See-in-the-Dark](https://github.com/cchen156/Learning-to-See-in-the-Dark) | Learning to See in the Dark. CVPR 2018 | ⭐ 5,528 | 2025-11-19 |
-| 622 | [seq2seq-couplet](https://github.com/wb14123/seq2seq-couplet) | Play couplet with seq2seq model. 用深度学习对对联。 | ⭐ 5,507 | 2025-11-14 |
-| 623 | [dnstwist](https://github.com/elceef/dnstwist) | Domain name permutation engine for detecting homograph phishing attacks, typo squatting, and brand impersonation | ⭐ 5,490 | 2025-11-18 |
-| 624 | [gitpitch](https://github.com/gitpitch/gitpitch) | Markdown Presentations for Tech Conferences, Training, Developer Advocates, and Educators. | ⭐ 5,485 | 2025-11-08 |
-| 625 | [parler-tts](https://github.com/huggingface/parler-tts) | Inference and training library for high-quality TTS models. | ⭐ 5,480 | 2025-11-19 |
-| 626 | [chatgpt_telegram_bot](https://github.com/father-bot/chatgpt_telegram_bot) | 💬 Telegram bot with ChatGPT, Python-based, using OpenAI's API. | ⭐ 5,480 | 2025-11-17 |
-| 627 | [PraisonAI](https://github.com/MervinPraison/PraisonAI) | PraisonAI is a production-ready Multi AI Agents framework, designed to create AI Agents to automate and solve problems ranging from simple tasks to complex challenges. It provides a low-code solution to streamline the building and management of multi-agent LLM systems, emphasising simplicity, customisation, and effective human-agent collaboration. | ⭐ 5,479 | 2025-11-19 |
-| 628 | [orange3](https://github.com/biolab/orange3) | 🍊 :bar_chart: :bulb: Orange: Interactive data analysis | ⭐ 5,469 | 2025-11-19 |
-| 629 | [captum](https://github.com/meta-pytorch/captum) | Model interpretability and understanding for PyTorch | ⭐ 5,467 | 2025-11-19 |
-| 630 | [klavis](https://github.com/Klavis-AI/klavis) | Klavis AI (YC X25):  MCP integration platforms that let AI agents use tools reliably at any scale | ⭐ 5,463 | 2025-11-18 |
-| 631 | [awesome-pretrained-chinese-nlp-models](https://github.com/lonePatient/awesome-pretrained-chinese-nlp-models) | Awesome Pretrained Chinese NLP Models，高质量中文预训练模型&大模型&多模态模型&大语言模型集合 | ⭐ 5,459 | 2025-11-19 |
-| 632 | [fawkes](https://github.com/Shawn-Shan/fawkes) | Fawkes, privacy preserving tool against facial recognition systems. More info at https://sandlab.cs.uchicago.edu/fawkes | ⭐ 5,453 | 2025-11-18 |
-| 633 | [can-i-take-over-xyz](https://github.com/EdOverflow/can-i-take-over-xyz) | "Can I take over XYZ?" — a list of services and how to claim (sub)domains with dangling DNS records. | ⭐ 5,450 | 2025-11-19 |
-| 634 | [composer](https://github.com/mosaicml/composer) | Supercharge Your Model Training | ⭐ 5,436 | 2025-11-18 |
-| 635 | [tensorflow-wavenet](https://github.com/ibab/tensorflow-wavenet) | A TensorFlow implementation of DeepMind's WaveNet paper | ⭐ 5,433 | 2025-11-10 |
-| 636 | [chaiNNer](https://github.com/chaiNNer-org/chaiNNer) | A node-based image processing GUI aimed at making chaining image processing tasks easy and customizable. Born as an AI upscaling application, chaiNNer has grown into an extremely flexible and powerful programmatic image processing application. | ⭐ 5,430 | 2025-11-18 |
-| 637 | [aiogram](https://github.com/aiogram/aiogram) | aiogram is a modern and fully asynchronous framework for Telegram Bot API written in Python using asyncio | ⭐ 5,429 | 2025-11-18 |
-| 638 | [web3.py](https://github.com/ethereum/web3.py) | A python interface for interacting with the Ethereum blockchain and ecosystem. | ⭐ 5,429 | 2025-11-17 |
-| 639 | [alignment-handbook](https://github.com/huggingface/alignment-handbook) | Robust recipes to align language models with human and AI preferences | ⭐ 5,422 | 2025-11-18 |
-| 640 | [bert4keras](https://github.com/bojone/bert4keras) | keras implement of transformers for humans | ⭐ 5,417 | 2025-11-16 |
-| 641 | [swarms](https://github.com/kyegomez/swarms) | The Enterprise-Grade Production-Ready Multi-Agent Orchestration Framework. Website: https://swarms.ai | ⭐ 5,415 | 2025-11-19 |
-| 642 | [minimind-v](https://github.com/jingyaogong/minimind-v) | 🚀 「大模型」1小时从0训练26M参数的视觉多模态VLM！🌏 Train a 26M-parameter VLM from scratch in just 1 hours!  | ⭐ 5,403 | 2025-11-19 |
-| 643 | [paperless-ng](https://github.com/jonaswinkler/paperless-ng) | A supercharged version of paperless: scan, index and archive all your physical documents | ⭐ 5,399 | 2025-11-13 |
-| 644 | [graph_nets](https://github.com/google-deepmind/graph_nets) | Build Graph Nets in Tensorflow | ⭐ 5,387 | 2025-11-11 |
-| 645 | [pygcn](https://github.com/tkipf/pygcn) | Graph Convolutional Networks in PyTorch | ⭐ 5,381 | 2025-11-16 |
-| 646 | [DeepLabCut](https://github.com/DeepLabCut/DeepLabCut) | Official implementation of DeepLabCut: Markerless pose estimation of user-defined features with deep learning for all animals incl. humans | ⭐ 5,356 | 2025-11-19 |
-| 647 | [TaskingAI](https://github.com/TaskingAI/TaskingAI) | The open source platform for AI-native application development. | ⭐ 5,349 | 2025-11-18 |
-| 648 | [ToolBench](https://github.com/OpenBMB/ToolBench) | [ICLR'24 spotlight] An open platform for training, serving, and evaluating large language model for tool learning. | ⭐ 5,341 | 2025-11-19 |
-| 649 | [SUPIR](https://github.com/Fanghua-Yu/SUPIR) | SUPIR aims at developing Practical Algorithms for Photo-Realistic Image Restoration In the Wild. Our new online demo is also released at suppixel.ai. | ⭐ 5,338 | 2025-11-19 |
-| 650 | [OpenPCDet](https://github.com/open-mmlab/OpenPCDet) | OpenPCDet Toolbox for LiDAR-based 3D Object Detection. | ⭐ 5,336 | 2025-11-18 |
-| 651 | [MoneyPrinterPlus](https://github.com/ddean2009/MoneyPrinterPlus) | AI一键批量生成各类短视频,自动批量混剪短视频,自动把视频发布到抖音,快手,小红书,视频号上,赚钱从来没有这么容易过! 支持本地语音模型chatTTS,fasterwhisper,GPTSoVITS,支持云语音：Azure,阿里云,腾讯云。支持Stable diffusion,comfyUI直接AI生图。Generate short videos with one click using AI LLM,print money together! support:chatTTS,faster-whisper,GPTSoVITS,Azure,tencent Cloud,Ali Cloud. | ⭐ 5,310 | 2025-11-19 |
-| 652 | [cai](https://github.com/aliasrobotics/cai) | Cybersecurity AI (CAI), the framework for AI Security | ⭐ 5,308 | 2025-11-19 |
-| 653 | [pdfminer](https://github.com/euske/pdfminer) | Python PDF Parser (Not actively maintained). Check out pdfminer.six. | ⭐ 5,302 | 2025-11-17 |
-| 654 | [Guardrails](https://github.com/NVIDIA-NeMo/Guardrails) | NeMo Guardrails is an open-source toolkit for easily adding programmable guardrails to LLM-based conversational systems. | ⭐ 5,293 | 2025-11-19 |
-| 655 | [stargan](https://github.com/yunjey/stargan) | StarGAN - Official PyTorch Implementation (CVPR 2018) | ⭐ 5,286 | 2025-11-17 |
-| 656 | [atomic-agents](https://github.com/BrainBlend-AI/atomic-agents) | Building AI agents, atomically | ⭐ 5,285 | 2025-11-19 |
-| 657 | [pointnet](https://github.com/charlesq34/pointnet) | PointNet: Deep Learning on Point Sets for 3D Classification and Segmentation | ⭐ 5,277 | 2025-11-18 |
-| 658 | [RapidOCR](https://github.com/RapidAI/RapidOCR) | 📄 Awesome OCR multiple programing languages toolkits based on ONNXRuntime, OpenVINO, PaddlePaddle and PyTorch. | ⭐ 5,275 | 2025-11-19 |
-| 659 | [DeepLearning.ai-Summary](https://github.com/mbadry1/DeepLearning.ai-Summary) | This repository contains my personal notes and summaries on DeepLearning.ai specialization courses. I've enjoyed every little bit of the course hope you enjoy my notes too. | ⭐ 5,273 | 2025-11-18 |
-| 660 | [Wonder3D](https://github.com/xxlong0/Wonder3D) | Single Image to 3D using Cross-Domain Diffusion for 3D Generation | ⭐ 5,266 | 2025-11-16 |
-| 661 | [superduper](https://github.com/superduper-io/superduper) | Superduper: End-to-end framework for building custom AI applications and agents. | ⭐ 5,227 | 2025-11-18 |
-| 662 | [ssd.pytorch](https://github.com/amdegroot/ssd.pytorch) | A PyTorch Implementation of Single Shot MultiBox Detector | ⭐ 5,225 | 2025-11-12 |
-| 663 | [airweave](https://github.com/airweave-ai/airweave) | Context retrieval for AI agents across apps and databases | ⭐ 5,217 | 2025-11-19 |
-| 664 | [qodo-cover](https://github.com/qodo-ai/qodo-cover) | Qodo-Cover: An AI-Powered Tool for Automated Test Generation and Code Coverage Enhancement! 💻🤖🧪🐞 | ⭐ 5,216 | 2025-11-18 |
-| 665 | [ltp](https://github.com/HIT-SCIR/ltp) | Language Technology Platform | ⭐ 5,204 | 2025-11-19 |
-| 666 | [yolact](https://github.com/dbolya/yolact) | A simple, fully convolutional model for real-time instance segmentation. | ⭐ 5,194 | 2025-11-19 |
-| 667 | [sd-webui-EasyPhoto](https://github.com/aigc-apps/sd-webui-EasyPhoto) | 📷 EasyPhoto \| Your Smart AI Photo Generator. | ⭐ 5,188 | 2025-11-19 |
-| 668 | [ECCV2022-RIFE](https://github.com/hzwer/ECCV2022-RIFE) | ECCV2022 - Real-Time Intermediate Flow Estimation for Video Frame Interpolation | ⭐ 5,187 | 2025-11-19 |
-| 669 | [recon-ng](https://github.com/lanmaster53/recon-ng) | Open Source Intelligence gathering tool aimed at reducing the time spent harvesting information from open sources. | ⭐ 5,168 | 2025-11-18 |
-| 670 | [sketch-code](https://github.com/ashnkumar/sketch-code) | Keras model to generate HTML code from hand-drawn website mockups. Implements an image captioning architecture to drawn source images. | ⭐ 5,150 | 2025-11-13 |
-| 671 | [CodeGen](https://github.com/salesforce/CodeGen) | CodeGen is a family of open-source model for program synthesis. Trained on TPU-v4. Competitive with OpenAI Codex. | ⭐ 5,149 | 2025-11-18 |
-| 672 | [FunClip](https://github.com/modelscope/FunClip) | Open-source, accurate and easy-to-use video speech recognition & clipping tool, LLM based AI clipping intergrated. | ⭐ 5,148 | 2025-11-19 |
-| 673 | [Augmentor](https://github.com/mdbloice/Augmentor) | Image augmentation library in Python for machine learning. | ⭐ 5,146 | 2025-11-18 |
-| 674 | [Memori](https://github.com/GibsonAI/Memori) | Open-Source Memory Engine for LLMs, AI Agents & Multi-Agent Systems | ⭐ 5,137 | 2025-11-19 |
-| 675 | [GLaDOS](https://github.com/dnhkng/GLaDOS) | This is the Personality Core for GLaDOS, the first steps towards a real-life implementation of the AI from the Portal series by Valve. | ⭐ 5,132 | 2025-11-19 |
-| 676 | [have-fun-with-machine-learning](https://github.com/humphd/have-fun-with-machine-learning) | An absolute beginner's guide to Machine Learning and Image Classification with Neural Networks | ⭐ 5,118 | 2025-11-09 |
-| 677 | [LSTM-Neural-Network-for-Time-Series-Prediction](https://github.com/jaungiers/LSTM-Neural-Network-for-Time-Series-Prediction) | LSTM built using Keras Python package to predict time series steps and sequences. Includes sin wave and stock market data | ⭐ 5,116 | 2025-11-18 |
-| 678 | [Synonyms](https://github.com/chatopera/Synonyms) | :herb: 中文近义词：聊天机器人，智能问答工具包 | ⭐ 5,098 | 2025-11-18 |
-| 679 | [moco](https://github.com/facebookresearch/moco) | PyTorch implementation of MoCo: https://arxiv.org/abs/1911.05722 | ⭐ 5,093 | 2025-11-17 |
-| 680 | [SimSwap](https://github.com/neuralchen/SimSwap) | An arbitrary face-swapping framework on images and videos with one single trained model! | ⭐ 5,088 | 2025-11-18 |
-| 681 | [opencv-python](https://github.com/opencv/opencv-python) | Automated CI toolchain to produce precompiled opencv-python, opencv-python-headless, opencv-contrib-python and opencv-contrib-python-headless packages. | ⭐ 5,087 | 2025-11-19 |
-| 682 | [mlxtend](https://github.com/rasbt/mlxtend) | A library of extension and helper modules for Python's data analysis and machine learning libraries. | ⭐ 5,085 | 2025-11-18 |
-| 683 | [genai-stack](https://github.com/docker/genai-stack) | Langchain + Docker + Neo4j + Ollama | ⭐ 5,083 | 2025-11-19 |
-| 684 | [iScript](https://github.com/PeterDing/iScript) | 各种脚本 -- 关于 虾米 xiami.com, 百度网盘 pan.baidu.com, 115网盘 115.com, 网易音乐 music.163.com, 百度音乐 music.baidu.com, 360网盘/云盘 yunpan.cn, 视频解析 flvxz.com, bt torrent ↔ magnet, ed2k 搜索, tumblr 图片下载, unzip | ⭐ 5,081 | 2025-11-17 |
-| 685 | [Awesome-Prompt-Engineering](https://github.com/promptslab/Awesome-Prompt-Engineering) | This repository contains a hand-curated resources for Prompt Engineering with a focus on Generative Pre-trained Transformer (GPT), ChatGPT, PaLM etc  | ⭐ 5,080 | 2025-11-18 |
-| 686 | [agentops](https://github.com/AgentOps-AI/agentops) | Python SDK for AI agent monitoring, LLM cost tracking, benchmarking, and more. Integrates with most LLMs and agent frameworks including CrewAI, Agno, OpenAI Agents SDK, Langchain, Autogen, AG2, and CamelAI | ⭐ 5,070 | 2025-11-19 |
-| 687 | [gluonts](https://github.com/awslabs/gluonts) | Probabilistic time series modeling in Python | ⭐ 5,060 | 2025-11-18 |
-| 688 | [pytorch-OpCounter](https://github.com/Lyken17/pytorch-OpCounter) | Count the MACs / FLOPs of your PyTorch model. | ⭐ 5,058 | 2025-11-17 |
-| 689 | [facenet-pytorch](https://github.com/timesler/facenet-pytorch) | Pretrained Pytorch face detection (MTCNN) and facial recognition (InceptionResnet) models | ⭐ 5,057 | 2025-11-17 |
-| 690 | [semantic-segmentation-pytorch](https://github.com/CSAILVision/semantic-segmentation-pytorch) | Pytorch implementation for Semantic Segmentation/Scene Parsing on MIT ADE20K dataset | ⭐ 5,057 | 2025-11-19 |
-| 691 | [tf-quant-finance](https://github.com/google/tf-quant-finance) | High-performance TensorFlow library for quantitative finance. | ⭐ 5,052 | 2025-11-18 |
-| 692 | [pytorch-template](https://github.com/victoresque/pytorch-template) | PyTorch deep learning projects made easy. | ⭐ 5,043 | 2025-11-19 |
-| 693 | [Open-LLM-VTuber](https://github.com/Open-LLM-VTuber/Open-LLM-VTuber) | Talk to any LLM with hands-free voice interaction, voice interruption, and Live2D taking face running locally across platforms | ⭐ 5,037 | 2025-11-19 |
-| 694 | [lightfm](https://github.com/lyst/lightfm) | A Python implementation of LightFM, a hybrid recommendation algorithm. | ⭐ 5,031 | 2025-11-18 |
-| 695 | [coremltools](https://github.com/apple/coremltools) | Core ML tools contain supporting tools for Core ML model conversion, editing, and validation. | ⭐ 5,027 | 2025-11-18 |
-| 696 | [zenml](https://github.com/zenml-io/zenml) | ZenML 🙏: One AI Platform from Pipelines to Agents. https://zenml.io. | ⭐ 5,020 | 2025-11-19 |
-| 697 | [AniPortrait](https://github.com/Zejun-Yang/AniPortrait) | AniPortrait: Audio-Driven Synthesis of Photorealistic Portrait Animation | ⭐ 5,014 | 2025-11-18 |
-| 698 | [potpie](https://github.com/potpie-ai/potpie) | Prompt-To-Agent : Create custom engineering agents for your codebase | ⭐ 5,010 | 2025-11-19 |
-| 699 | [blackbird](https://github.com/p1ngul1n0/blackbird) | An OSINT tool to search for accounts by username and email in social networks. | ⭐ 5,010 | 2025-11-19 |
-| 700 | [lightning-hydra-template](https://github.com/ashleve/lightning-hydra-template) | PyTorch Lightning + Hydra. A very user-friendly template for ML experimentation.  ⚡🔥⚡ | ⭐ 5,001 | 2025-11-19 |
-| 701 | [marqo](https://github.com/marqo-ai/marqo) | Unified embedding generation and search engine. Also available on cloud - cloud.marqo.ai | ⭐ 4,990 | 2025-11-17 |
-| 702 | [AutoGPTQ](https://github.com/AutoGPTQ/AutoGPTQ) | An easy-to-use LLMs quantization package with user-friendly apis, based on GPTQ algorithm. | ⭐ 4,989 | 2025-11-16 |
-| 703 | [xtuner](https://github.com/InternLM/xtuner) | A Next-Generation Training Engine Built for Ultra-Large MoE Models | ⭐ 4,988 | 2025-11-19 |
-| 704 | [gdown](https://github.com/wkentaro/gdown) | Google Drive Public File Downloader when Curl/Wget Fails | ⭐ 4,966 | 2025-11-18 |
-| 705 | [kaolin](https://github.com/NVIDIAGameWorks/kaolin) | A PyTorch Library for Accelerating 3D Deep Learning Research | ⭐ 4,958 | 2025-11-18 |
-| 706 | [MuseTalk](https://github.com/TMElyralab/MuseTalk) | MuseTalk: Real-Time High Quality Lip Synchorization with Latent Space Inpainting | ⭐ 4,952 | 2025-11-19 |
-| 707 | [EagleEye](https://github.com/ThoughtfulDev/EagleEye) | Stalk your Friends. Find their Instagram, FB and Twitter Profiles using Image Recognition and Reverse Image Search. | ⭐ 4,945 | 2025-11-18 |
-| 708 | [sahi](https://github.com/obss/sahi) | Framework agnostic sliced/tiled inference + interactive ui + error analysis plots | ⭐ 4,941 | 2025-11-18 |
-| 709 | [textgenrnn](https://github.com/minimaxir/textgenrnn) | Easily train your own text-generating neural network of any size and complexity on any text dataset with a few lines of code. | ⭐ 4,932 | 2025-11-04 |
-| 710 | [Flask-AppBuilder](https://github.com/dpgaspar/Flask-AppBuilder) | Simple and rapid application development framework, built on top of Flask. includes detailed security, auto CRUD generation for your models, google charts and much more. Demo (login with guest/welcome) - http://flaskappbuilder.pythonanywhere.com/ | ⭐ 4,924 | 2025-11-19 |
-| 711 | [ottomator-agents](https://github.com/coleam00/ottomator-agents) | All the open source AI Agents hosted on the oTTomator Live Agent Studio platform! | ⭐ 4,915 | 2025-11-19 |
-| 712 | [aiortc](https://github.com/aiortc/aiortc) | WebRTC and ORTC implementation for Python using asyncio | ⭐ 4,911 | 2025-11-18 |
-| 713 | [wenet](https://github.com/wenet-e2e/wenet) | Production First and Production Ready End-to-End Speech Recognition Toolkit | ⭐ 4,905 | 2025-11-18 |
-| 714 | [segmentation_models](https://github.com/qubvel/segmentation_models) | Segmentation models with pretrained backbones. Keras and TensorFlow Keras. | ⭐ 4,895 | 2025-11-17 |
-| 715 | [BlenderGPT](https://github.com/gd3kr/BlenderGPT) | Use commands in English to control Blender with OpenAI's GPT-4 | ⭐ 4,884 | 2025-11-18 |
-| 716 | [clarity-upscaler](https://github.com/philz1337x/clarity-upscaler) | Clarity AI \| AI Image Upscaler & Enhancer - free and open-source Magnific Alternative | ⭐ 4,873 | 2025-11-18 |
-| 717 | [muzic](https://github.com/microsoft/muzic) | Muzic: Music Understanding and Generation with Artificial Intelligence | ⭐ 4,872 | 2025-11-18 |
-| 718 | [vaderSentiment](https://github.com/cjhutto/vaderSentiment) | VADER Sentiment Analysis. VADER (Valence Aware Dictionary and sEntiment Reasoner) is a lexicon and rule-based sentiment analysis tool that is specifically attuned to sentiments expressed in social media, and works well on texts from other domains.  | ⭐ 4,871 | 2025-11-18 |
-| 719 | [CoDeF](https://github.com/ant-research/CoDeF) | [CVPR'24 Highlight] Official PyTorch implementation of CoDeF: Content Deformation Fields for Temporally Consistent Video Processing | ⭐ 4,867 | 2025-11-18 |
-| 720 | [BERT-BiLSTM-CRF-NER](https://github.com/macanv/BERT-BiLSTM-CRF-NER) | Tensorflow solution of NER task Using BiLSTM-CRF model with Google BERT Fine-tuning And private Server services | ⭐ 4,867 | 2025-11-17 |
-| 721 | [awesome-mlops](https://github.com/kelvins/awesome-mlops) | :sunglasses: A curated list of awesome MLOps tools | ⭐ 4,853 | 2025-11-18 |
-| 722 | [RedPajama-Data](https://github.com/togethercomputer/RedPajama-Data) | The RedPajama-Data repository contains code for preparing large datasets for training large language models. | ⭐ 4,851 | 2025-11-18 |
-| 723 | [pytorch-examples](https://github.com/jcjohnson/pytorch-examples) | Simple examples to introduce PyTorch | ⭐ 4,844 | 2025-11-19 |
-| 724 | [torch2trt](https://github.com/NVIDIA-AI-IOT/torch2trt) | An easy to use PyTorch to TensorRT converter | ⭐ 4,829 | 2025-11-17 |
-| 725 | [mmaction2](https://github.com/open-mmlab/mmaction2) | OpenMMLab's Next Generation Video Understanding Toolbox and Benchmark | ⭐ 4,814 | 2025-11-19 |
-| 726 | [image-super-resolution](https://github.com/idealo/image-super-resolution) | 🔎 Super-scale your images and run experiments with Residual Dense and Adversarial Networks. | ⭐ 4,796 | 2025-11-19 |
-| 727 | [AIOS](https://github.com/agiresearch/AIOS) | AIOS: AI Agent Operating System | ⭐ 4,793 | 2025-11-18 |
-| 728 | [genshin_auto_fish](https://github.com/IrisRainbowNeko/genshin_auto_fish) | 基于深度强化学习的原神自动钓鱼AI | ⭐ 4,787 | 2025-11-18 |
-| 729 | [OpenPrompt](https://github.com/thunlp/OpenPrompt) | An Open-Source Framework for Prompt-Learning. | ⭐ 4,767 | 2025-11-19 |
-| 730 | [argilla](https://github.com/argilla-io/argilla) | Argilla is a collaboration tool for AI engineers and domain experts to build high-quality datasets | ⭐ 4,750 | 2025-11-19 |
-| 731 | [h8mail](https://github.com/khast3x/h8mail) | Email OSINT & Password breach hunting tool, locally or using premium services. Supports chasing down related email | ⭐ 4,727 | 2025-11-18 |
-| 732 | [trlx](https://github.com/CarperAI/trlx) | A repo for distributed training of language models with Reinforcement Learning via Human Feedback (RLHF) | ⭐ 4,726 | 2025-11-18 |
-| 733 | [torchtitan](https://github.com/pytorch/torchtitan) | A PyTorch native platform for training generative AI models | ⭐ 4,724 | 2025-11-19 |
-| 734 | [Sana](https://github.com/NVlabs/Sana) | SANA: Efficient High-Resolution Image Synthesis with Linear Diffusion Transformer | ⭐ 4,719 | 2025-11-18 |
-| 735 | [h2o-llmstudio](https://github.com/h2oai/h2o-llmstudio) | H2O LLM Studio - a framework and no-code GUI for fine-tuning LLMs. Documentation: https://docs.h2o.ai/h2o-llmstudio/ | ⭐ 4,718 | 2025-11-18 |
-| 736 | [ignite](https://github.com/pytorch/ignite) | High-level library to help with training and evaluating neural networks in PyTorch flexibly and transparently. | ⭐ 4,714 | 2025-11-19 |
-| 737 | [sports](https://github.com/roboflow/sports) | computer vision and sports | ⭐ 4,704 | 2025-11-19 |
-| 738 | [pytorch-cifar100](https://github.com/weiaicunzai/pytorch-cifar100) | Practice on cifar100(ResNet, DenseNet, VGG, GoogleNet, InceptionV3, InceptionV4, Inception-ResNetv2, Xception, Resnet In Resnet, ResNext,ShuffleNet, ShuffleNetv2, MobileNet, MobileNetv2, SqueezeNet, NasNet, Residual Attention Network, SENet, WideResNet) | ⭐ 4,695 | 2025-11-18 |
-| 739 | [AITemplate](https://github.com/facebookincubator/AITemplate) | AITemplate is a Python framework which renders neural network into high performance CUDA/HIP C++ code. Specialized for FP16 TensorCore (NVIDIA GPU) and MatrixCore (AMD GPU) inference. | ⭐ 4,693 | 2025-11-18 |
-| 740 | [cube-studio](https://github.com/tencentmusic/cube-studio) | cube studio开源云原生一站式机器学习/深度学习/大模型AI平台，mlops算法链路全流程，算力租赁平台，notebook在线开发，拖拉拽任务流pipeline编排，多机多卡分布式训练，超参搜索，推理服务VGPU虚拟化，边缘计算，标注平台自动化标注，deepseek等大模型sft微调/奖励模型/强化学习训练，vllm/ollama/mindie大模型多机推理，私有知识库，AI模型市场，支持国产cpu/gpu/npu 昇腾生态，支持RDMA，支持pytorch/tf/mxnet/deepspeed/paddle/colossalai/horovod/ray/volcano等分布式 | ⭐ 4,687 | 2025-11-18 |
-| 741 | [mmocr](https://github.com/open-mmlab/mmocr) | OpenMMLab Text Detection, Recognition and Understanding Toolbox | ⭐ 4,682 | 2025-11-19 |
-| 742 | [aci](https://github.com/aipotheosis-labs/aci) | ACI.dev is the open source tool-calling platform that hooks up 600+ tools into any agentic IDE or custom AI agent through direct function calling or a unified MCP server. The birthplace of VibeOps. | ⭐ 4,673 | 2025-11-18 |
-| 743 | [deep-person-reid](https://github.com/KaiyangZhou/deep-person-reid) | Torchreid: Deep learning person re-identification in PyTorch. | ⭐ 4,669 | 2025-11-17 |
-| 744 | [pytorch-forecasting](https://github.com/sktime/pytorch-forecasting) | Time series forecasting with PyTorch | ⭐ 4,659 | 2025-11-18 |
-| 745 | [handwriting-synthesis](https://github.com/sjvasquez/handwriting-synthesis) | Handwriting Synthesis with RNNs ✏️ | ⭐ 4,656 | 2025-11-18 |
-| 746 | [DiffSinger](https://github.com/MoonInTheRiver/DiffSinger) | DiffSinger: Singing Voice Synthesis via Shallow Diffusion Mechanism (SVS & TTS); AAAI 2022; Official code | ⭐ 4,655 | 2025-11-18 |
-| 747 | [Deep-Learning-21-Examples](https://github.com/hzy46/Deep-Learning-21-Examples) | 《21个项目玩转深度学习———基于TensorFlow的实践详解》配套代码 | ⭐ 4,640 | 2025-11-19 |
-| 748 | [deep-learning-roadmap](https://github.com/instillai/deep-learning-roadmap) | :satellite: All You Need to Know About Deep Learning - A kick-starter | ⭐ 4,639 | 2025-11-18 |
-| 749 | [Awesome-PyTorch-Chinese](https://github.com/INTERMT/Awesome-PyTorch-Chinese) | 【干货】史上最全的PyTorch学习资源汇总 | ⭐ 4,633 | 2025-11-19 |
-| 750 | [stable-diffusion-videos](https://github.com/nateraw/stable-diffusion-videos) | Create 🔥 videos with Stable Diffusion by exploring the latent space and morphing between text prompts | ⭐ 4,630 | 2025-11-19 |
-| 751 | [adetailer](https://github.com/Bing-su/adetailer) | Auto detecting, masking and inpainting with detection model. | ⭐ 4,615 | 2025-11-19 |
-| 752 | [AnimeGAN](https://github.com/TachibanaYoshino/AnimeGAN) | A Tensorflow implementation of AnimeGAN for fast photo animation  ! This is the Open source of the paper 「AnimeGAN: a novel lightweight GAN for photo animation」, which uses the GAN framwork to transform real-world photos into anime images. | ⭐ 4,592 | 2025-11-18 |
-| 753 | [statsforecast](https://github.com/Nixtla/statsforecast) | Lightning ⚡️ fast forecasting with statistical and econometric models. | ⭐ 4,591 | 2025-11-18 |
-| 754 | [align-anything](https://github.com/PKU-Alignment/align-anything) | Align Anything: Training All-modality Model with Feedback | ⭐ 4,591 | 2025-11-19 |
-| 755 | [Pointnet_Pointnet2_pytorch](https://github.com/yanx27/Pointnet_Pointnet2_pytorch) | PointNet and PointNet++ implemented by pytorch (pure python) and on ModelNet, ShapeNet and S3DIS. | ⭐ 4,563 | 2025-11-19 |
-| 756 | [usbkill](https://github.com/hephaest0s/usbkill) | « usbkill » is an anti-forensic kill-switch that waits for a change on your USB ports and then immediately shuts down your computer. | ⭐ 4,563 | 2025-11-17 |
-| 757 | [hexstrike-ai](https://github.com/0x4m4/hexstrike-ai) | HexStrike AI MCP Agents is an advanced MCP server that lets AI agents (Claude, GPT, Copilot, etc.) autonomously run 150+ cybersecurity tools for automated pentesting, vulnerability discovery, bug bounty automation, and security research. Seamlessly bridge LLMs with real-world offensive security capabilities. | ⭐ 4,558 | 2025-11-19 |
-| 758 | [TAICHI-flet](https://github.com/moshstudio/TAICHI-flet) | 基于flet的一款windows桌面应用，实现了浏览图片、音乐、小说、漫画、各种资源的功能。 | ⭐ 4,555 | 2025-11-19 |
-| 759 | [tree-of-thoughts](https://github.com/kyegomez/tree-of-thoughts) | Plug in and Play Implementation of Tree of Thoughts: Deliberate Problem Solving with Large Language Models that Elevates Model Reasoning by atleast 70%  | ⭐ 4,553 | 2025-11-18 |
-| 760 | [serenata-de-amor](https://github.com/okfn-brasil/serenata-de-amor) | 🕵 Artificial Intelligence for social control of public administration \| **This repository does not receive frequent updates. Check out the README** | ⭐ 4,549 | 2025-11-19 |
-| 761 | [disposable-email-domains](https://github.com/disposable-email-domains/disposable-email-domains) | a list of disposable email domains | ⭐ 4,545 | 2025-11-19 |
-| 762 | [transformerlab-app](https://github.com/transformerlab/transformerlab-app) | Open Source Application for Advanced LLM + Diffusion Engineering: interact, train, fine-tune, and evaluate large language models on your own computer. | ⭐ 4,530 | 2025-11-19 |
-| 763 | [pytorch-YOLOv4](https://github.com/Tianxiaomo/pytorch-YOLOv4) | PyTorch ,ONNX and TensorRT implementation of YOLOv4 | ⭐ 4,527 | 2025-11-16 |
-| 764 | [self-instruct](https://github.com/yizhongw/self-instruct) | Aligning pretrained language models with instruction data generated by themselves. | ⭐ 4,524 | 2025-11-19 |
-| 765 | [ml-road](https://github.com/yanshengjia/ml-road) | Machine Learning and Agentic AI Resources, Practice and Research | ⭐ 4,523 | 2025-11-18 |
-| 766 | [autotrain-advanced](https://github.com/huggingface/autotrain-advanced) | 🤗 AutoTrain Advanced | ⭐ 4,521 | 2025-11-16 |
-| 767 | [efficient-kan](https://github.com/Blealtan/efficient-kan) | An efficient pure-PyTorch implementation of Kolmogorov-Arnold Network (KAN). | ⭐ 4,513 | 2025-11-19 |
-| 768 | [TensorFlow-World](https://github.com/astorfi/TensorFlow-World) | :earth_americas: Simple and ready-to-use tutorials for TensorFlow | ⭐ 4,509 | 2025-11-10 |
-| 769 | [Deep-reinforcement-learning-with-pytorch](https://github.com/sweetice/Deep-reinforcement-learning-with-pytorch) | PyTorch implementation of DQN, AC,  ACER, A2C, A3C, PG,  DDPG, TRPO, PPO, SAC, TD3 and .... | ⭐ 4,503 | 2025-11-18 |
-| 770 | [datasets](https://github.com/tensorflow/datasets) | TFDS is a collection of datasets ready to use with TensorFlow, Jax, ... | ⭐ 4,499 | 2025-11-18 |
-| 771 | [Integuru](https://github.com/Integuru-AI/Integuru) | The first AI agent that builds permissionless integrations through reverse engineering platforms' internal APIs. | ⭐ 4,497 | 2025-11-17 |
-| 772 | [pyinfra](https://github.com/pyinfra-dev/pyinfra) | 🔧 pyinfra turns Python code into shell commands and runs them on your servers. Execute ad-hoc commands and write declarative operations. Target SSH servers, local machine and Docker containers. Fast and scales from one server to thousands. | ⭐ 4,484 | 2025-11-18 |
-| 773 | [DrQA](https://github.com/facebookresearch/DrQA) | Reading Wikipedia to Answer Open-Domain Questions | ⭐ 4,483 | 2025-11-14 |
-| 774 | [Merlion](https://github.com/salesforce/Merlion) | Merlion: A Machine Learning Framework for Time Series Intelligence | ⭐ 4,448 | 2025-11-17 |
-| 775 | [myGPTReader](https://github.com/myreader-io/myGPTReader) | A community-driven way to read and chat with AI bots - powered by chatGPT. | ⭐ 4,440 | 2025-11-17 |
-| 776 | [transformer](https://github.com/Kyubyong/transformer) | A TensorFlow Implementation of the Transformer: Attention Is All You Need | ⭐ 4,438 | 2025-11-17 |
-| 777 | [DouZero](https://github.com/kwai/DouZero) | [ICML 2021] DouZero: Mastering DouDizhu with Self-Play Deep Reinforcement Learning \| 斗地主AI | ⭐ 4,438 | 2025-11-19 |
-| 778 | [mlfinlab](https://github.com/hudson-and-thames/mlfinlab) | MlFinLab helps portfolio managers and traders who want to leverage the power of machine learning by providing reproducible, interpretable, and easy to use tools.  | ⭐ 4,431 | 2025-11-19 |
-| 779 | [basic-pitch](https://github.com/spotify/basic-pitch) | A lightweight yet powerful audio-to-MIDI converter with pitch bend detection | ⭐ 4,430 | 2025-11-18 |
-| 780 | [RT-DETR](https://github.com/lyuwenyu/RT-DETR) | [CVPR 2024] Official RT-DETR (RTDETR paddle pytorch), Real-Time DEtection TRansformer, DETRs Beat YOLOs on Real-time Object Detection. 🔥 🔥 🔥  | ⭐ 4,429 | 2025-11-19 |
-| 781 | [AiNiee](https://github.com/NEKOparapa/AiNiee) | 一款专注于Ai翻译的工具，一键自动翻译RPG SLG游戏，Epub TXT小说，Srt Vtt Lrc字幕，Word MD文档等等复杂长文本。 | ⭐ 4,429 | 2025-11-19 |
-| 782 | [LEANN](https://github.com/yichuan-w/LEANN) | RAG on Everything with LEANN. Enjoy 97% storage savings while running a fast, accurate, and 100% private RAG application on your personal device. | ⭐ 4,424 | 2025-11-19 |
-| 783 | [Kiln](https://github.com/Kiln-AI/Kiln) | Easily build AI systems with Evals, RAG, Agents, fine-tuning, synthetic data, and more. | ⭐ 4,404 | 2025-11-18 |
-| 784 | [keras-retinanet](https://github.com/fizyr/keras-retinanet) | Keras implementation of RetinaNet object detection. | ⭐ 4,394 | 2025-11-14 |
-| 785 | [stylegan2-ada-pytorch](https://github.com/NVlabs/stylegan2-ada-pytorch) | StyleGAN2-ADA - Official PyTorch implementation | ⭐ 4,391 | 2025-11-19 |
-| 786 | [yellowbrick](https://github.com/DistrictDataLabs/yellowbrick) | Visual analysis and diagnostic tools to facilitate machine learning model selection. | ⭐ 4,382 | 2025-11-18 |
-| 787 | [rf-detr](https://github.com/roboflow/rf-detr) | RF-DETR is a real-time object detection and segmentation model architecture developed by Roboflow, SOTA on COCO and designed for fine-tuning. | ⭐ 4,374 | 2025-11-19 |
-| 788 | [picard](https://github.com/metabrainz/picard) | Picard is a cross-platform music tagger powered by the MusicBrainz database | ⭐ 4,374 | 2025-11-18 |
-| 789 | [Person_reID_baseline_pytorch](https://github.com/layumi/Person_reID_baseline_pytorch) | :bouncing_ball_person: Pytorch ReID: A tiny, friendly, strong pytorch implement of person re-id / vehicle re-id baseline. Tutorial 👉https://github.com/layumi/Person_reID_baseline_pytorch/tree/master/tutorial | ⭐ 4,361 | 2025-11-18 |
-| 790 | [Ad-papers](https://github.com/wzhe06/Ad-papers) | Papers on Computational Advertising | ⭐ 4,359 | 2025-11-18 |
-| 791 | [llm-foundry](https://github.com/mosaicml/llm-foundry) | LLM training code for Databricks foundation models | ⭐ 4,355 | 2025-11-16 |
-| 792 | [whitelist](https://github.com/anudeepND/whitelist) | A simple tool to add commonly white listed domains to your Pi-Hole setup.  | ⭐ 4,352 | 2025-11-16 |
-| 793 | [Tensorflow-Tutorial](https://github.com/MorvanZhou/Tensorflow-Tutorial) | Tensorflow tutorial from basic to hard, 莫烦Python 中文AI教学 | ⭐ 4,350 | 2025-11-08 |
-| 794 | [Bert-Chinese-Text-Classification-Pytorch](https://github.com/649453932/Bert-Chinese-Text-Classification-Pytorch) | 使用Bert，ERNIE，进行中文文本分类 | ⭐ 4,349 | 2025-11-18 |
-| 795 | [sacred](https://github.com/IDSIA/sacred) | Sacred is a tool to help you configure, organize, log and reproduce experiments developed at IDSIA. | ⭐ 4,343 | 2025-11-15 |
-| 796 | [deep-daze](https://github.com/lucidrains/deep-daze) | Simple command line tool for text to image generation using OpenAI's CLIP and Siren (Implicit neural representation network). Technique was originally created by https://twitter.com/advadnoun | ⭐ 4,341 | 2025-11-17 |
-| 797 | [chronos-forecasting](https://github.com/amazon-science/chronos-forecasting) | Chronos: Pretrained Models for Time Series Forecasting | ⭐ 4,337 | 2025-11-19 |
-
-</details>
-
 
 ## Utilities & Tools
 
@@ -873,7 +62,7 @@ This repository contains a carefully curated list of the most popular and influe
 | 10 | [sherlock](https://github.com/sherlock-project/sherlock) | Hunt down social media accounts by username across social networks | ⭐ 70,388 | 2025-11-19 |
 
 <details>
-<summary>Show 778 more Utilities & Tools repositories...</summary>
+<summary>Show 1220 more Utilities & Tools repositories...</summary>
 
 | # | Repository | Description | Stars | Last Update |
 |---|------------|-------------|-------|-------------|
@@ -1095,7 +284,7 @@ This repository contains a carefully curated list of the most popular and influe
 | 226 | [chinese-xinhua](https://github.com/pwxcoo/chinese-xinhua) | :orange_book: 中华新华字典数据库。包括歇后语，成语，词语，汉字。 | ⭐ 11,386 | 2025-11-17 |
 | 227 | [spinningup](https://github.com/openai/spinningup) | An educational resource to help anyone learn deep reinforcement learning. | ⭐ 11,370 | 2025-11-19 |
 | 228 | [jinja](https://github.com/pallets/jinja) | A very fast and expressive template engine. | ⭐ 11,281 | 2025-11-18 |
-| 229 | [claude-engineer](https://github.com/Doriandarko/claude-engineer) | Claude Engineer is an interactive command-line interface (CLI) that leverages the power of Anthropic's Claude-3.5-Sonnet model to assist with software development tasks.This framework enables Claude to generate and manage its own tools, continuously expanding its capabilities through conversation. Available both as a CLI and a modern web interface | ⭐ 11,140 | 2025-11-19 |
+| 229 | [claude-engineer](https://github.com/Doriandarko/claude-engineer) | Claude Engineer is an interactive command-line interface (CLI) that leverages the power of Anthropic's Claude-3.5-Sonnet model to assist with software development tasks.This framework enables Claude to generate and manage its own tools, continuously expanding its capabilities through conversation... | ⭐ 11,140 | 2025-11-19 |
 | 230 | [git-filter-repo](https://github.com/newren/git-filter-repo) | Quickly rewrite git repository history (filter-branch replacement) | ⭐ 11,121 | 2025-11-19 |
 | 231 | [cleanlab](https://github.com/cleanlab/cleanlab) | Cleanlab's open-source library is the standard data-centric AI package for data quality and machine learning with messy, real-world data and labels. | ⭐ 11,091 | 2025-11-18 |
 | 232 | [fastapi_mcp](https://github.com/tadata-org/fastapi_mcp) | Expose your FastAPI endpoints as Model Context Protocol (MCP) tools, with Auth! | ⭐ 11,085 | 2025-11-19 |
@@ -1194,7 +383,7 @@ This repository contains a carefully curated list of the most popular and influe
 | 325 | [ImageAI](https://github.com/OlafenwaMoses/ImageAI) | A python library built to empower developers to build applications and systems  with self-contained Computer Vision capabilities | ⭐ 8,841 | 2025-11-17 |
 | 326 | [shuyuan](https://github.com/shidahuilang/shuyuan) | 阅读书源-香色闺阁+用心读书+源阅+阅读3.0书源+源阅读+爱阅书香+千阅+花火阅读+读不舍手+番茄+喜马拉雅+漫画+听书+书源+IPTV源+IPA巨魔应用=自动更新 | ⭐ 8,838 | 2025-11-19 |
 | 327 | [OctoPrint](https://github.com/OctoPrint/OctoPrint) | OctoPrint is the snappy web interface for your 3D printer! | ⭐ 8,762 | 2025-11-18 |
-| 328 | [FreeAskInternet](https://github.com/nashsu/FreeAskInternet) | FreeAskInternet is a completely free, PRIVATE and LOCALLY running search aggregator & answer generate using MULTI LLMs, without GPU needed. The user can ask a question and the system will  make a multi engine search and combine the search result to LLM and generate the answer based on search results. It's all FREE to use.  | ⭐ 8,722 | 2025-11-18 |
+| 328 | [FreeAskInternet](https://github.com/nashsu/FreeAskInternet) | FreeAskInternet is a completely free, PRIVATE and LOCALLY running search aggregator & answer generate using MULTI LLMs, without GPU needed. The user can ask a question and the system will  make a multi engine search and combine the search result to LLM and generate the answer based on search resu... | ⭐ 8,722 | 2025-11-18 |
 | 329 | [android-foss](https://github.com/offa/android-foss) | A list of Free and Open Source Software (FOSS) for Android – saving Freedom and Privacy. | ⭐ 8,691 | 2025-11-19 |
 | 330 | [CodeGeeX](https://github.com/zai-org/CodeGeeX) | CodeGeeX: An Open Multilingual Code Generation Model (KDD 2023) | ⭐ 8,687 | 2025-11-19 |
 | 331 | [DouyinLiveRecorder](https://github.com/ihmily/DouyinLiveRecorder) | 可循环值守和多人录制的直播录制软件，支持抖音、TikTok、Youtube、快手、虎牙、斗鱼、B站、小红书、pandatv、sooplive、flextv、popkontv、twitcasting、winktv、百度、微博、酷狗、17Live、Twitch、Acfun、CHZZK、shopee等40+平台直播录制 | ⭐ 8,685 | 2025-11-19 |
@@ -1380,7 +569,7 @@ This repository contains a carefully curated list of the most popular and influe
 | 511 | [pytesseract](https://github.com/madmaze/pytesseract) | A Python wrapper for Google Tesseract | ⭐ 6,261 | 2025-11-18 |
 | 512 | [pycorrector](https://github.com/shibing624/pycorrector) | pycorrector is a toolkit for text error correction. 文本纠错，实现了Kenlm，T5，MacBERT，ChatGLM3，Qwen2.5等模型应用在纠错场景，开箱即用。 | ⭐ 6,255 | 2025-11-19 |
 | 513 | [awesome-systematic-trading](https://github.com/paperswithbacktest/awesome-systematic-trading) | A curated list of awesome libraries, packages, strategies, books, blogs, tutorials for systematic trading. | ⭐ 6,244 | 2025-11-19 |
-| 514 | [dev-setup](https://github.com/donnemartin/dev-setup) | macOS development environment setup:  Easy-to-understand instructions with automated setup scripts for developer tools like Vim, Sublime Text, Bash, iTerm, Python data analysis, Spark, Hadoop MapReduce, AWS, Heroku, JavaScript web development, Android development, common data stores, and dev-based OS X defaults. | ⭐ 6,241 | 2025-11-17 |
+| 514 | [dev-setup](https://github.com/donnemartin/dev-setup) | macOS development environment setup:  Easy-to-understand instructions with automated setup scripts for developer tools like Vim, Sublime Text, Bash, iTerm, Python data analysis, Spark, Hadoop MapReduce, AWS, Heroku, JavaScript web development, Android development, common data stores, and dev-base... | ⭐ 6,241 | 2025-11-17 |
 | 515 | [MonkeyOCR](https://github.com/Yuliang-Liu/MonkeyOCR) | A lightweight LMM-based Document Parsing Model | ⭐ 6,239 | 2025-11-19 |
 | 516 | [torchdiffeq](https://github.com/rtqichen/torchdiffeq) | Differentiable ODE solvers with full GPU support and O(1)-memory backpropagation. | ⭐ 6,231 | 2025-11-19 |
 | 517 | [AppAgent](https://github.com/TencentQQGYLab/AppAgent) | AppAgent: Multimodal Agents as Smartphone Users, an LLM-based multimodal agent framework designed to operate smartphone apps. | ⭐ 6,219 | 2025-11-19 |
@@ -1492,7 +681,7 @@ This repository contains a carefully curated list of the most popular and influe
 | 623 | [sampleproject](https://github.com/pypa/sampleproject) | A sample project that exists for PyPUG's "Tutorial on Packaging and Distributing Projects" | ⭐ 5,243 | 2025-11-18 |
 | 624 | [Blasting_dictionary](https://github.com/rootphantomer/Blasting_dictionary) | 爆破字典 | ⭐ 5,210 | 2025-11-18 |
 | 625 | [MiDaS](https://github.com/isl-org/MiDaS) | Code for robust monocular depth estimation described in "Ranftl et. al., Towards Robust Monocular Depth Estimation: Mixing Datasets for Zero-shot Cross-dataset Transfer, TPAMI 2022" | ⭐ 5,209 | 2025-11-18 |
-| 626 | [PathPicker](https://github.com/facebook/PathPicker) | PathPicker accepts a wide range of input -- output from git commands, grep results, searches -- pretty much anything. After parsing the input, PathPicker presents you with a nice UI to select which files you're interested in. After that you can open them in your favorite editor or execute arbitrary commands. | ⭐ 5,207 | 2025-11-18 |
+| 626 | [PathPicker](https://github.com/facebook/PathPicker) | PathPicker accepts a wide range of input -- output from git commands, grep results, searches -- pretty much anything. After parsing the input, PathPicker presents you with a nice UI to select which files you're interested in. After that you can open them in your favorite editor or execute arbitra... | ⭐ 5,207 | 2025-11-18 |
 | 627 | [isso](https://github.com/isso-comments/isso) | a Disqus alternative | ⭐ 5,204 | 2025-11-18 |
 | 628 | [python-pinyin](https://github.com/mozillazg/python-pinyin) | 汉字转拼音(pypinyin) | ⭐ 5,198 | 2025-11-18 |
 | 629 | [redis-rdb-tools](https://github.com/sripathikrishnan/redis-rdb-tools) | Parse Redis dump.rdb files, Analyze Memory, and Export Data to JSON | ⭐ 5,190 | 2025-11-16 |
@@ -1617,7 +806,7 @@ This repository contains a carefully curated list of the most popular and influe
 | 748 | [grequests](https://github.com/spyoungtech/grequests) | Requests + Gevent = <3 | ⭐ 4,579 | 2025-11-08 |
 | 749 | [openevolve](https://github.com/algorithmicsuperintelligence/openevolve) | Open-source implementation of AlphaEvolve | ⭐ 4,579 | 2025-11-19 |
 | 750 | [Kolors](https://github.com/Kwai-Kolors/Kolors) | Kolors Team | ⭐ 4,572 | 2025-11-16 |
-| 751 | [hexstrike-ai](https://github.com/0x4m4/hexstrike-ai) | HexStrike AI MCP Agents is an advanced MCP server that lets AI agents (Claude, GPT, Copilot, etc.) autonomously run 150+ cybersecurity tools for automated pentesting, vulnerability discovery, bug bounty automation, and security research. Seamlessly bridge LLMs with real-world offensive security capabilities. | ⭐ 4,558 | 2025-11-19 |
+| 751 | [hexstrike-ai](https://github.com/0x4m4/hexstrike-ai) | HexStrike AI MCP Agents is an advanced MCP server that lets AI agents (Claude, GPT, Copilot, etc.) autonomously run 150+ cybersecurity tools for automated pentesting, vulnerability discovery, bug bounty automation, and security research. Seamlessly bridge LLMs with real-world offensive security c... | ⭐ 4,558 | 2025-11-19 |
 | 752 | [dlt](https://github.com/dlt-hub/dlt) | data load tool (dlt) is an open source Python library that makes data loading easy 🛠️  | ⭐ 4,555 | 2025-11-18 |
 | 753 | [interactive-tutorials](https://github.com/ronreiter/interactive-tutorials) | Interactive Tutorials | ⭐ 4,547 | 2025-11-18 |
 | 754 | [memory_profiler](https://github.com/pythonprofilers/memory_profiler) | Monitor Memory usage of Python code | ⭐ 4,540 | 2025-11-13 |
@@ -1638,7 +827,7 @@ This repository contains a carefully curated list of the most popular and influe
 | 769 | [logicanalyzer](https://github.com/gusmanb/logicanalyzer) | 24 channel, 100Msps logic analyzer hardware and software | ⭐ 4,417 | 2025-11-19 |
 | 770 | [RouteLLM](https://github.com/lm-sys/RouteLLM) | A framework for serving and evaluating LLM routers - save LLM costs without compromising quality | ⭐ 4,413 | 2025-11-18 |
 | 771 | [motioneye](https://github.com/motioneye-project/motioneye) | A web frontend for the motion daemon. | ⭐ 4,412 | 2025-11-19 |
-| 772 | [linux-kernel-module-cheat](https://github.com/cirosantilli/linux-kernel-module-cheat) | The perfect emulation setup to study and develop the Linux kernel, kernel modules, QEMU, gem5 and x86_64, ARMv7 and ARMv8 userland and baremetal assembly, ANSI C, C++ and POSIX. GDB step debug and KGDB just work. Powered by Buildroot and crosstool-NG. Highly automated. Thoroughly documented. Automated tests. "Tested" in an Ubuntu 24.04 host. | ⭐ 4,411 | 2025-11-19 |
+| 772 | [linux-kernel-module-cheat](https://github.com/cirosantilli/linux-kernel-module-cheat) | The perfect emulation setup to study and develop the Linux kernel, kernel modules, QEMU, gem5 and x86_64, ARMv7 and ARMv8 userland and baremetal assembly, ANSI C, C++ and POSIX. GDB step debug and KGDB just work. Powered by Buildroot and crosstool-NG. Highly automated. Thoroughly documented. Auto... | ⭐ 4,411 | 2025-11-19 |
 | 773 | [kcc](https://github.com/ciromattia/kcc) | KCC (a.k.a. Kindle Comic Converter) is a comic and manga converter for ebook readers. | ⭐ 4,411 | 2025-11-18 |
 | 774 | [narrator](https://github.com/cbh123/narrator) | David Attenborough narrates your life | ⭐ 4,410 | 2025-11-17 |
 | 775 | [noto-emoji](https://github.com/googlefonts/noto-emoji) | Noto Emoji fonts | ⭐ 4,408 | 2025-11-18 |
@@ -1655,6 +844,1591 @@ This repository contains a carefully curated list of the most popular and influe
 | 786 | [dataset](https://github.com/openimages/dataset) | The Open Images dataset | ⭐ 4,345 | 2025-11-18 |
 | 787 | [llm-attacks](https://github.com/llm-attacks/llm-attacks) | Universal and Transferable Attacks on Aligned Language Models | ⭐ 4,338 | 2025-11-18 |
 | 788 | [EasyMocap](https://github.com/zju3dv/EasyMocap) | Make human motion capture easier.  | ⭐ 4,337 | 2025-11-19 |
+| 789 | [PySceneDetect](https://github.com/Breakthrough/PySceneDetect) | :movie_camera: Python and OpenCV-based scene cut/transition detection program & library. | ⭐ 4,323 | 2025-11-18 |
+| 790 | [tqsdk-python](https://github.com/shinnytech/tqsdk-python) | 天勤量化开发包, 期货量化, 实时行情/历史数据/实盘交易 | ⭐ 4,319 | 2025-11-19 |
+| 791 | [UniAD](https://github.com/OpenDriveLab/UniAD) | [CVPR 2023 Best Paper Award] Planning-oriented Autonomous Driving | ⭐ 4,315 | 2025-11-18 |
+| 792 | [icdiff](https://github.com/jeffkaufman/icdiff) | improved colored diff | ⭐ 4,309 | 2025-11-18 |
+| 793 | [detect-secrets](https://github.com/Yelp/detect-secrets) | An enterprise friendly way of detecting and preventing secrets in code. | ⭐ 4,309 | 2025-11-19 |
+| 794 | [responses](https://github.com/getsentry/responses) | A utility for mocking out the Python Requests library. | ⭐ 4,303 | 2025-11-13 |
+| 795 | [shapely](https://github.com/shapely/shapely) | Manipulation and analysis of geometric objects | ⭐ 4,302 | 2025-11-19 |
+| 796 | [gpustat](https://github.com/wookayin/gpustat) | 📊 A simple command-line utility for querying and monitoring GPU status | ⭐ 4,290 | 2025-11-18 |
+| 797 | [deit](https://github.com/facebookresearch/deit) | Official DeiT repository | ⭐ 4,284 | 2025-11-18 |
+| 798 | [maestro](https://github.com/Doriandarko/maestro) | A framework for Claude Opus to intelligently orchestrate subagents. | ⭐ 4,283 | 2025-11-19 |
+| 799 | [coconut](https://github.com/evhub/coconut) | Simple, elegant, Pythonic functional programming. | ⭐ 4,276 | 2025-11-18 |
+| 800 | [Agriculture_KnowledgeGraph](https://github.com/qq547276542/Agriculture_KnowledgeGraph) | 农业知识图谱(AgriKG)：农业领域的信息检索，命名实体识别，关系抽取，智能问答，辅助决策 | ⭐ 4,275 | 2025-11-15 |
+| 801 | [Nugget](https://github.com/leminlimez/Nugget) | Unlock the fullest potential of your device | ⭐ 4,273 | 2025-11-19 |
+| 802 | [joblib](https://github.com/joblib/joblib) | Computing with Python functions. | ⭐ 4,273 | 2025-11-18 |
+| 803 | [client_python](https://github.com/prometheus/client_python) | Prometheus instrumentation library for Python applications | ⭐ 4,259 | 2025-11-18 |
+| 804 | [exphub](https://github.com/zhzyker/exphub) | Exphub[漏洞利用脚本库] 包括Webloigc、Struts2、Tomcat、Nexus、Solr、Jboss、Drupal的漏洞利用脚本，最新添加CVE-2020-14882、CVE-2020-11444、CVE-2020-10204、CVE-2020-10199、CVE-2020-1938、CVE-2020-2551、CVE-2020-2555、CVE-2020-2883、CVE-2019-17558、CVE-2019-6340 | ⭐ 4,258 | 2025-11-18 |
+| 805 | [Ulauncher](https://github.com/Ulauncher/Ulauncher) | Feature rich application Launcher for Linux | ⭐ 4,249 | 2025-11-18 |
+| 806 | [dreamgaussian](https://github.com/dreamgaussian/dreamgaussian) | [ICLR 2024 Oral] Generative Gaussian Splatting for Efficient 3D Content Creation | ⭐ 4,248 | 2025-11-17 |
+| 807 | [plugins-quickstart](https://github.com/openai/plugins-quickstart) | Get a ChatGPT plugin up and running in under 5 minutes! | ⭐ 4,240 | 2025-11-18 |
+| 808 | [trilha-python-dio](https://github.com/digitalinnovationone/trilha-python-dio) | No description provided | ⭐ 4,240 | 2025-11-19 |
+| 809 | [IPProxyPool](https://github.com/qiyeboy/IPProxyPool) | IPProxyPool代理池项目，提供代理ip | ⭐ 4,238 | 2025-11-15 |
+| 810 | [hello-agents](https://github.com/datawhalechina/hello-agents) | 📚 《从零开始构建智能体》——从零开始的智能体原理与实践教程 | ⭐ 4,238 | 2025-11-19 |
+| 811 | [pywonderland](https://github.com/neozhaoliang/pywonderland) | A tour in the wonderland of math with python. | ⭐ 4,235 | 2025-11-17 |
+| 812 | [czsc](https://github.com/waditu/czsc) | 缠中说禅技术分析工具；缠论；股票；期货；Quant；量化交易 | ⭐ 4,234 | 2025-11-19 |
+| 813 | [pyqtgraph](https://github.com/pyqtgraph/pyqtgraph) | Fast data visualization and GUI tools for scientific / engineering applications | ⭐ 4,232 | 2025-11-18 |
+| 814 | [TrollStore-IPAs](https://github.com/swaggyP36000/TrollStore-IPAs) | A collection of IPA files from many different sources, for TrollStore! | ⭐ 4,226 | 2025-11-18 |
+| 815 | [automatic-ripping-machine](https://github.com/automatic-ripping-machine/automatic-ripping-machine) | Automatic Ripping Machine (ARM) Scripts | ⭐ 4,213 | 2025-11-19 |
+| 816 | [wechatpy](https://github.com/wechatpy/wechatpy) | WeChat SDK for Python | ⭐ 4,213 | 2025-11-14 |
+| 817 | [wave](https://github.com/h2oai/wave) | Realtime Web Apps and Dashboards for Python and R | ⭐ 4,208 | 2025-11-12 |
+| 818 | [InteractiveHtmlBom](https://github.com/openscopeproject/InteractiveHtmlBom) | Interactive HTML BOM generation plugin for KiCad, EasyEDA, Eagle, Fusion360 and Allegro PCB designer | ⭐ 4,203 | 2025-11-18 |
+| 819 | [Awesome-ML-SYS-Tutorial](https://github.com/zhaochenyang20/Awesome-ML-SYS-Tutorial) | My learning notes/codes for ML SYS. | ⭐ 4,201 | 2025-11-18 |
+| 820 | [rockstar](https://github.com/avinassh/rockstar) | Makes you a Rockstar C++ Programmer in 2 minutes | ⭐ 4,200 | 2025-11-14 |
+| 821 | [autosub](https://github.com/agermanidis/autosub) | [NO LONGER MAINTAINED] Command-line utility for auto-generating subtitles for any video file | ⭐ 4,199 | 2025-11-03 |
+| 822 | [minegrub-theme](https://github.com/Lxtharia/minegrub-theme) | A Grub Theme in the style of Minecraft! | ⭐ 4,194 | 2025-11-17 |
+| 823 | [grok](https://github.com/openai/grok) | No description provided | ⭐ 4,193 | 2025-11-19 |
+| 824 | [my_first_calculator.py](https://github.com/AceLewis/my_first_calculator.py) | my_first_calculator.py | ⭐ 4,191 | 2025-11-17 |
+| 825 | [AnyDoor](https://github.com/ali-vilab/AnyDoor) | Official implementations for paper: Anydoor: zero-shot object-level image customization | ⭐ 4,191 | 2025-11-19 |
+| 826 | [UltimaScraper](https://github.com/UltimaHoarder/UltimaScraper) | Scrape all the media from an OnlyFans account - Updated regularly | ⭐ 4,190 | 2025-11-18 |
+| 827 | [simple-evals](https://github.com/openai/simple-evals) | No description provided | ⭐ 4,176 | 2025-11-19 |
+| 828 | [cadquery](https://github.com/CadQuery/cadquery) | A python parametric CAD scripting framework based on OCCT | ⭐ 4,176 | 2025-11-18 |
+| 829 | [LinkFinder](https://github.com/GerbenJavado/LinkFinder) | A python script that finds endpoints in JavaScript files | ⭐ 4,176 | 2025-11-17 |
+| 830 | [PRET](https://github.com/RUB-NDS/PRET) | Printer Exploitation Toolkit - The tool that made dumpster diving obsolete. | ⭐ 4,174 | 2025-11-19 |
+| 831 | [Veil](https://github.com/Veil-Framework/Veil) | Veil 3.1.X (Check version info in Veil at runtime) | ⭐ 4,174 | 2025-11-18 |
+| 832 | [VisualGLM-6B](https://github.com/zai-org/VisualGLM-6B) | Chinese and English multimodal conversational language model \| 多模态中英双语对话语言模型 | ⭐ 4,173 | 2025-11-17 |
+| 833 | [vulture](https://github.com/jendrikseipp/vulture) | Find dead Python code | ⭐ 4,170 | 2025-11-18 |
+| 834 | [FinanceToolkit](https://github.com/JerBouma/FinanceToolkit) | Transparent and Efficient Financial Analysis | ⭐ 4,164 | 2025-11-19 |
+| 835 | [llama3-Chinese-chat](https://github.com/CrazyBoyM/llama3-Chinese-chat) | Llama3、Llama3.1 中文后训练版仓库 - 微调、魔改版本有趣权重 & 训练、推理、评测、部署教程视频 & 文档。 | ⭐ 4,163 | 2025-11-15 |
+| 836 | [chinese-chatbot-corpus](https://github.com/codemayq/chinese-chatbot-corpus) | 中文公开聊天语料库 | ⭐ 4,162 | 2025-11-17 |
+| 837 | [python-uncompyle6](https://github.com/rocky/python-uncompyle6) | A cross-version Python bytecode decompiler | ⭐ 4,156 | 2025-11-18 |
+| 838 | [returns](https://github.com/dry-python/returns) | Make your functions return something meaningful, typed, and safe! | ⭐ 4,152 | 2025-11-18 |
+| 839 | [DeepLearningTutorials](https://github.com/lisa-lab/DeepLearningTutorials) | Deep Learning Tutorial notes and code. See the wiki for more info. | ⭐ 4,146 | 2025-11-18 |
+| 840 | [flan](https://github.com/cloudflare/flan) | A pretty sweet vulnerability scanner | ⭐ 4,144 | 2025-11-18 |
+| 841 | [InstantMesh](https://github.com/TencentARC/InstantMesh) | InstantMesh: Efficient 3D Mesh Generation from a Single Image with Sparse-view Large Reconstruction Models | ⭐ 4,141 | 2025-11-19 |
+| 842 | [python-miio](https://github.com/rytilahti/python-miio) | Python library & console tool for controlling Xiaomi smart appliances | ⭐ 4,136 | 2025-11-18 |
+| 843 | [rebound](https://github.com/shobrook/rebound) | Instant Stack Overflow results whenever an exception is thrown | ⭐ 4,134 | 2025-11-09 |
+| 844 | [codemod](https://github.com/facebookarchive/codemod) | Codemod is a tool/library to assist you with large-scale codebase refactors that can be partially automated but still require human oversight and occasional intervention. Codemod was developed at Facebook and released as open source. | ⭐ 4,128 | 2025-11-13 |
+| 845 | [XLeRobot](https://github.com/Vector-Wangel/XLeRobot) | XLeRobot: Practical Dual-Arm Mobile Home Robot for $660 | ⭐ 4,127 | 2025-11-19 |
+| 846 | [research](https://github.com/commaai/research) | dataset and code for 2016 paper "Learning a Driving Simulator" | ⭐ 4,125 | 2025-11-14 |
+| 847 | [curio](https://github.com/dabeaz/curio) | Good Curio! | ⭐ 4,125 | 2025-11-16 |
+| 848 | [Radicale](https://github.com/Kozea/Radicale) | A simple CalDAV (calendar) and CardDAV (contact) server. | ⭐ 4,122 | 2025-11-18 |
+| 849 | [pex](https://github.com/pex-tool/pex) | A tool for generating .pex (Python EXecutable) files, lock files and venvs. | ⭐ 4,122 | 2025-11-18 |
+| 850 | [markdown](https://github.com/Python-Markdown/markdown) | A Python implementation of John Gruber’s Markdown with Extension support. | ⭐ 4,115 | 2025-11-17 |
+| 851 | [kiauh](https://github.com/dw-0/kiauh) | Klipper Installation And Update Helper | ⭐ 4,107 | 2025-11-18 |
+| 852 | [diaphora](https://github.com/joxeankoret/diaphora) | Diaphora, the most advanced Free and Open Source program diffing tool. | ⭐ 4,105 | 2025-11-16 |
+| 853 | [sd-forge-layerdiffuse](https://github.com/lllyasviel/sd-forge-layerdiffuse) | [WIP] Layer Diffusion for WebUI (via Forge) | ⭐ 4,097 | 2025-11-19 |
+| 854 | [pandera](https://github.com/unionai-oss/pandera) | A light-weight, flexible, and expressive statistical data testing library | ⭐ 4,090 | 2025-11-19 |
+| 855 | [RecBole](https://github.com/RUCAIBox/RecBole) | A unified, comprehensive and efficient recommendation library | ⭐ 4,088 | 2025-11-19 |
+| 856 | [libinput-gestures](https://github.com/bulletmark/libinput-gestures) | Actions gestures on your touchpad using libinput | ⭐ 4,076 | 2025-11-18 |
+| 857 | [tplmap](https://github.com/epinna/tplmap) | Server-Side Template Injection and Code Injection Detection and Exploitation Tool | ⭐ 4,074 | 2025-11-19 |
+| 858 | [haxor-news](https://github.com/donnemartin/haxor-news) | Browse Hacker News like a haxor: A Hacker News command line interface (CLI). | ⭐ 4,073 | 2025-11-18 |
+| 859 | [imaginaire](https://github.com/NVlabs/imaginaire) | NVIDIA's Deep Imagination Team's PyTorch Library | ⭐ 4,069 | 2025-11-18 |
+| 860 | [gptme](https://github.com/gptme/gptme) | Your agent in your terminal, equipped with local tools: writes code, uses the terminal, browses the web, vision. | ⭐ 4,066 | 2025-11-18 |
+| 861 | [deep-visualization-toolbox](https://github.com/yosinski/deep-visualization-toolbox) | DeepVis Toolbox | ⭐ 4,055 | 2025-11-13 |
+| 862 | [KeyBERT](https://github.com/MaartenGr/KeyBERT) | Minimal keyword extraction with BERT | ⭐ 4,049 | 2025-11-18 |
+| 863 | [AlgorithmsByPython](https://github.com/Jack-Lee-Hiter/AlgorithmsByPython) | 算法/数据结构/Python/剑指offer/机器学习/leetcode | ⭐ 4,041 | 2025-11-18 |
+| 864 | [ffhq-dataset](https://github.com/NVlabs/ffhq-dataset) | Flickr-Faces-HQ Dataset (FFHQ) | ⭐ 4,039 | 2025-11-19 |
+| 865 | [tmall-miao](https://github.com/MonsterNone/tmall-miao) | 喵币助手：618天猫（淘宝）、京东任务一键完成。HarmonyOS Next（鸿蒙5）版本开发中。 | ⭐ 4,035 | 2025-11-18 |
+| 866 | [Ryven](https://github.com/leon-thomm/Ryven) | Flow-based visual scripting for Python | ⭐ 4,032 | 2025-11-17 |
+| 867 | [blinker-py](https://github.com/blinker-iot/blinker-py) | Blinker python library for hardware. Works with Raspberry Pi, Banan Pi, Linux devices | ⭐ 4,032 | 2025-11-19 |
+| 868 | [pyzmq](https://github.com/zeromq/pyzmq) | PyZMQ:  Python bindings for zeromq | ⭐ 4,031 | 2025-11-19 |
+| 869 | [stumpy](https://github.com/stumpy-dev/stumpy) | STUMPY is a powerful and scalable Python library for modern time series analysis | ⭐ 4,020 | 2025-11-18 |
+| 870 | [python-cookbook](https://github.com/dabeaz/python-cookbook) | Code samples from the "Python Cookbook, 3rd Edition", published by O'Reilly & Associates, May, 2013.  | ⭐ 4,016 | 2025-11-14 |
+| 871 | [stt](https://github.com/jianchang512/stt) | Voice Recognition to Text Tool / 一个离线运行的本地音视频转字幕工具，输出json、srt字幕、纯文字格式 | ⭐ 4,016 | 2025-11-19 |
+| 872 | [awesome-claude-skills](https://github.com/ComposioHQ/awesome-claude-skills) | A curated list of awesome Claude Skills, resources, and tools for customizing Claude AI workflows | ⭐ 4,012 | 2025-11-19 |
+| 873 | [evo](https://github.com/MichaelGrupp/evo) | Python package for the evaluation of odometry and SLAM | ⭐ 4,009 | 2025-11-18 |
+| 874 | [more-itertools](https://github.com/more-itertools/more-itertools) | More routines for operating on iterables, beyond itertools | ⭐ 4,007 | 2025-11-18 |
+| 875 | [DeepSeek-VL](https://github.com/deepseek-ai/DeepSeek-VL) | DeepSeek-VL: Towards Real-World Vision-Language Understanding | ⭐ 4,006 | 2025-11-18 |
+| 876 | [OpenKE](https://github.com/thunlp/OpenKE) | An Open-Source Package for Knowledge Embedding (KE) | ⭐ 3,998 | 2025-11-16 |
+| 877 | [netmiko](https://github.com/ktbyers/netmiko) | Multi-vendor library to simplify Paramiko SSH connections to network devices | ⭐ 3,991 | 2025-11-16 |
+| 878 | [dlrm](https://github.com/facebookresearch/dlrm) | An implementation of a deep learning recommendation model (DLRM) | ⭐ 3,991 | 2025-11-18 |
+| 879 | [R1-V](https://github.com/StarsfieldAI/R1-V) | Witness the aha moment of VLM with less than $3. | ⭐ 3,986 | 2025-11-18 |
+| 880 | [python-ftfy](https://github.com/rspeer/python-ftfy) | Fixes mojibake and other glitches in Unicode text, after the fact. | ⭐ 3,985 | 2025-11-17 |
+| 881 | [ShuiZe_0x727](https://github.com/0x727/ShuiZe_0x727) | 信息收集自动化工具 | ⭐ 3,975 | 2025-11-18 |
+| 882 | [SegLossOdyssey](https://github.com/JunMa11/SegLossOdyssey) | A collection of loss functions for medical image segmentation | ⭐ 3,975 | 2025-11-17 |
+| 883 | [FedML](https://github.com/FedML-AI/FedML) | FEDML - The unified and scalable ML library for large-scale distributed training, model serving, and federated learning. FEDML Launch, a cross-cloud scheduler, further enables running any AI jobs on any GPU cloud or on-premise cluster. Built on this library, TensorOpera AI (https://TensorOpera.ai... | ⭐ 3,974 | 2025-11-17 |
+| 884 | [vprof](https://github.com/nvdv/vprof) | Visual profiler for Python | ⭐ 3,971 | 2025-10-17 |
+| 885 | [urllib3](https://github.com/urllib3/urllib3) | urllib3 is a user-friendly HTTP client library for Python | ⭐ 3,963 | 2025-11-14 |
+| 886 | [pyupgrade](https://github.com/asottile/pyupgrade) | A tool (and pre-commit hook) to automatically upgrade syntax for newer versions of the language. | ⭐ 3,956 | 2025-11-19 |
+| 887 | [mirror-leech-telegram-bot](https://github.com/anasty17/mirror-leech-telegram-bot) | Official Repository: Telegram bot which can download direct links, torrents, nzb, google drive, telegram document, any file/folder from rclone supported clouds, all yt-dlp supported sites and jdownloader supported sites, then upload them to google drive, telegram cloud or to one of  rclone suppor... | ⭐ 3,950 | 2025-11-19 |
+| 888 | [nexent](https://github.com/ModelEngine-Group/nexent) | Nexent is a zero-code platform for auto-generating agents — no orchestration, no complex drag-and-drop required. Nexent also offers powerful capabilities for agent running control, data processing and MCP tools. | ⭐ 3,948 | 2025-11-19 |
+| 889 | [snips-nlu](https://github.com/snipsco/snips-nlu) | Snips Python library to extract meaning from text | ⭐ 3,946 | 2025-11-18 |
+| 890 | [DiffBIR](https://github.com/XPixelGroup/DiffBIR) | [ECCV 2024] codes of DiffBIR: Towards Blind Image Restoration with Generative Diffusion Prior | ⭐ 3,945 | 2025-11-19 |
+| 891 | [keyboard](https://github.com/boppreh/keyboard) | Hook and simulate global keyboard events on Windows and Linux. | ⭐ 3,944 | 2025-11-18 |
+| 892 | [freemocap](https://github.com/freemocap/freemocap) | Free Motion Capture for Everyone 💀✨ | ⭐ 3,942 | 2025-11-19 |
+| 893 | [social_mapper](https://github.com/Greenwolf/social_mapper) | A Social Media Enumeration & Correlation Tool by Jacob Wilkin(Greenwolf) | ⭐ 3,934 | 2025-11-18 |
+| 894 | [som-tsp](https://github.com/diego-vicente/som-tsp) | Solving the Traveling Salesman Problem using Self-Organizing Maps | ⭐ 3,934 | 2025-11-18 |
+| 895 | [13ft](https://github.com/wasi-master/13ft) | My own custom 12ft.io replacement | ⭐ 3,934 | 2025-11-18 |
+| 896 | [GAM](https://github.com/GAM-team/GAM) | command line management for Google Workspace | ⭐ 3,928 | 2025-11-18 |
+| 897 | [CS-Notes](https://github.com/huangrt01/CS-Notes) | 我的自学笔记，终身更新 | ⭐ 3,922 | 2025-11-18 |
+| 898 | [pyppeteer](https://github.com/pyppeteer/pyppeteer) | Headless chrome/chromium automation library (unofficial port of puppeteer) | ⭐ 3,920 | 2025-11-18 |
+| 899 | [pygta5](https://github.com/Sentdex/pygta5) | Explorations of Using Python to play Grand Theft Auto 5. | ⭐ 3,919 | 2025-11-08 |
+| 900 | [Complete-Placement-Preparation](https://github.com/anushka23g/Complete-Placement-Preparation) | This repository consists of all the material required for cracking the coding rounds and technical interviews during placements. | ⭐ 3,911 | 2025-11-17 |
+| 901 | [m1n1](https://github.com/AsahiLinux/m1n1) | A bootloader and experimentation playground for Apple Silicon | ⭐ 3,906 | 2025-11-15 |
+| 902 | [lektor](https://github.com/lektor/lektor) | The lektor static file content management system | ⭐ 3,905 | 2025-11-11 |
+| 903 | [AlphaCodium](https://github.com/Codium-ai/AlphaCodium) | Official implementation for the paper: "Code Generation with AlphaCodium: From Prompt Engineering to Flow Engineering"" | ⭐ 3,902 | 2025-11-18 |
+| 904 | [ml-mgie](https://github.com/apple/ml-mgie) | No description provided | ⭐ 3,892 | 2025-11-18 |
+| 905 | [statuspage](https://github.com/jayfk/statuspage) | A statuspage generator that lets you host your statuspage for free on Github. | ⭐ 3,891 | 2025-11-17 |
+| 906 | [intermediatePython](https://github.com/yasoob/intermediatePython) | No description provided | ⭐ 3,889 | 2025-11-18 |
+| 907 | [pyinstxtractor](https://github.com/extremecoders-re/pyinstxtractor) | PyInstaller Extractor | ⭐ 3,883 | 2025-11-19 |
+| 908 | [warehouse](https://github.com/pypi/warehouse) | The Python Package Index | ⭐ 3,881 | 2025-11-19 |
+| 909 | [agency-swarm](https://github.com/VRSEN/agency-swarm) | Reliable Multi-Agent Orchestration Framework (Extension of Agents SDK) | ⭐ 3,881 | 2025-11-19 |
+| 910 | [CouchPotatoServer](https://github.com/CouchPotato/CouchPotatoServer) | Automatic Movie Downloading via NZBs & Torrents | ⭐ 3,878 | 2025-11-12 |
+| 911 | [PurpleLlama](https://github.com/meta-llama/PurpleLlama) | Set of tools to assess and improve LLM security. | ⭐ 3,876 | 2025-11-18 |
+| 912 | [AdalFlow](https://github.com/SylphAI-Inc/AdalFlow) | AdalFlow: The library to build & auto-optimize LLM applications. | ⭐ 3,875 | 2025-11-19 |
+| 913 | [Nominatim](https://github.com/osm-search/Nominatim) | Open Source search based on OpenStreetMap data | ⭐ 3,874 | 2025-11-19 |
+| 914 | [livestreamer](https://github.com/chrippa/livestreamer) | Command-line utility that extracts streams from various services and pipes them into a video player of choice. No longer maintained, use streamlink or youtube-dl instead. | ⭐ 3,873 | 2025-11-16 |
+| 915 | [GitGutter](https://github.com/jisaacks/GitGutter) | A Sublime Text 2/3 plugin to see git diff in gutter | ⭐ 3,872 | 2025-10-14 |
+| 916 | [Auto-GPT-Plugins](https://github.com/Significant-Gravitas/Auto-GPT-Plugins) | Plugins for Auto-GPT | ⭐ 3,868 | 2025-11-17 |
+| 917 | [Lasagne](https://github.com/Lasagne/Lasagne) | Lightweight library to build and train neural networks in Theano | ⭐ 3,865 | 2025-11-01 |
+| 918 | [cats-blender-plugin](https://github.com/absolute-quantum/cats-blender-plugin) | :smiley_cat: A tool designed to shorten steps needed to import and optimize models into VRChat. Compatible models are: MMD, XNALara, Mixamo, DAZ/Poser, Blender Rigify, Sims 2, Motion Builder, 3DS Max and potentially more | ⭐ 3,860 | 2025-11-18 |
+| 919 | [modded-nanogpt](https://github.com/KellerJordan/modded-nanogpt) | NanoGPT (124M) in 3 minutes | ⭐ 3,857 | 2025-11-19 |
+| 920 | [tchMaterial-parser](https://github.com/happycola233/tchMaterial-parser) | 国家中小学智慧教育平台 电子课本下载工具，帮助您从智慧教育平台中获取电子课本的 PDF 文件网址并进行下载，让您更方便地获取课本内容。 | ⭐ 3,850 | 2025-11-19 |
+| 921 | [youtu-agent](https://github.com/TencentCloudADP/youtu-agent) | A simple yet powerful agent framework that delivers with open-source models | ⭐ 3,849 | 2025-11-19 |
+| 922 | [ivre](https://github.com/ivre/ivre) | Network recon framework. Build your own, self-hosted and fully-controlled alternatives to Shodan / ZoomEye / Censys and GreyNoise, run your Passive DNS service, build your taylor-made EASM tool, collect and analyse network intelligence from your sensors, and much more! Uses Nmap, Masscan, Zeek, p... | ⭐ 3,847 | 2025-11-19 |
+| 923 | [WeChatOpenDevTools-Python](https://github.com/JaveleyQAQ/WeChatOpenDevTools-Python) | WeChatOpenDevTool 微信小程序强制开启开发者工具 | ⭐ 3,844 | 2025-11-19 |
+| 924 | [acme](https://github.com/google-deepmind/acme) | A library of reinforcement learning components and agents | ⭐ 3,844 | 2025-11-18 |
+| 925 | [oncall](https://github.com/grafana/oncall) | Developer-friendly incident response with brilliant Slack integration | ⭐ 3,841 | 2025-11-15 |
+| 926 | [consensus-specs](https://github.com/ethereum/consensus-specs) | Ethereum Proof-of-Stake Consensus Specifications | ⭐ 3,840 | 2025-11-18 |
+| 927 | [roboto-2](https://github.com/googlefonts/roboto-2) | The Roboto family of fonts | ⭐ 3,837 | 2025-10-29 |
+| 928 | [pika](https://github.com/pika/pika) | Pure Python RabbitMQ/AMQP 0-9-1 client library | ⭐ 3,836 | 2025-11-18 |
+| 929 | [discoart](https://github.com/jina-ai/discoart) | 🪩 Create Disco Diffusion artworks in one line | ⭐ 3,833 | 2025-10-26 |
+| 930 | [example-code-2e](https://github.com/fluentpython/example-code-2e) | Example code for Fluent Python, 2nd edition (O'Reilly 2022)  | ⭐ 3,830 | 2025-11-18 |
+| 931 | [NonSteamLaunchers-On-Steam-Deck](https://github.com/moraroy/NonSteamLaunchers-On-Steam-Deck) | Installs the latest UMU/GE-Proton and Non Steam Launchers under 1 Proton prefix folder and adds them to your steam library. Installs... Battle.net, Epic Games, Ubisoft, GOG, EA App, Amazon Games, itch.io , Legacy Games, The Humble Games Collection, IndieGala, Rockstar Games Launcher,PS Plus, Glyp... | ⭐ 3,829 | 2025-11-19 |
+| 932 | [RAFT](https://github.com/princeton-vl/RAFT) | No description provided | ⭐ 3,824 | 2025-11-19 |
+| 933 | [GraphEmbedding](https://github.com/shenweichen/GraphEmbedding) | Implementation and experiments  of graph embedding algorithms. | ⭐ 3,824 | 2025-11-14 |
+| 934 | [gemma](https://github.com/google-deepmind/gemma) | Gemma open-weight LLM library, from Google DeepMind | ⭐ 3,817 | 2025-11-18 |
+| 935 | [patator](https://github.com/lanjelot/patator) | Patator is a multi-purpose brute-forcer, with a modular design and a flexible usage. | ⭐ 3,810 | 2025-11-18 |
+| 936 | [Transfer-Learning-Library](https://github.com/thuml/Transfer-Learning-Library) | Transfer Learning Library for Domain Adaptation, Task Adaptation, and Domain Generalization | ⭐ 3,808 | 2025-11-17 |
+| 937 | [V2RayAggregator](https://github.com/mahdibland/V2RayAggregator) | Collect Lots of Shadowsocks, ShadowsocksR, Trojan, Vmess from Public Sources & Filter Best Nodes By Speed | ⭐ 3,790 | 2025-11-19 |
+| 938 | [flare-floss](https://github.com/mandiant/flare-floss) | FLARE Obfuscated String Solver - Automatically extract obfuscated strings from malware. | ⭐ 3,785 | 2025-11-19 |
+| 939 | [multinerf](https://github.com/google-research/multinerf) | A Code Release for Mip-NeRF 360, Ref-NeRF, and RawNeRF | ⭐ 3,777 | 2025-11-18 |
+| 940 | [waka-readme-stats](https://github.com/anmol098/waka-readme-stats) | This GitHub action helps to add cool dev metrics to your github profile Readme | ⭐ 3,775 | 2025-11-19 |
+| 941 | [workflow-use](https://github.com/browser-use/workflow-use) | ⚙️ Create and run workflows (RPA 2.0) | ⭐ 3,774 | 2025-11-18 |
+| 942 | [ChatGLM-Tuning](https://github.com/mymusise/ChatGLM-Tuning) | 基于ChatGLM-6B + LoRA的Fintune方案 | ⭐ 3,768 | 2025-11-14 |
+| 943 | [T2I-Adapter](https://github.com/TencentARC/T2I-Adapter) | T2I-Adapter | ⭐ 3,762 | 2025-11-18 |
+| 944 | [GeneralNewsExtractor](https://github.com/GeneralNewsExtractor/GeneralNewsExtractor) |  新闻网页正文通用抽取器 Beta 版. | ⭐ 3,758 | 2025-11-10 |
+| 945 | [miasm](https://github.com/cea-sec/miasm) | Reverse engineering framework in Python | ⭐ 3,756 | 2025-11-16 |
+| 946 | [so-vits-svc](https://github.com/innnky/so-vits-svc) | 基于vits与softvc的歌声音色转换模型 | ⭐ 3,754 | 2025-11-19 |
+| 947 | [autokey](https://github.com/autokey/autokey) | AutoKey, a desktop automation utility for Linux and X11. | ⭐ 3,750 | 2025-11-18 |
+| 948 | [mimic](https://github.com/reinderien/mimic) | [ab]using Unicode to create tragedy | ⭐ 3,748 | 2025-10-30 |
+| 949 | [flow_matching](https://github.com/facebookresearch/flow_matching) | A PyTorch library for implementing flow matching algorithms, featuring continuous and discrete flow matching implementations. It includes practical examples for both text and image modalities. | ⭐ 3,736 | 2025-11-19 |
+| 950 | [stack-overflow-import](https://github.com/drathier/stack-overflow-import) | Import arbitrary code from Stack Overflow as Python modules. | ⭐ 3,732 | 2025-11-17 |
+| 951 | [improved-diffusion](https://github.com/openai/improved-diffusion) | Release for Improved Denoising Diffusion Probabilistic Models | ⭐ 3,726 | 2025-11-19 |
+| 952 | [zhenxun_bot](https://github.com/zhenxun-org/zhenxun_bot) | 基于 Nonebot2 开发，实现多平台适配和多Bot管理的，非常可爱的绪山真寻Bot | ⭐ 3,723 | 2025-11-18 |
+| 953 | [flake8](https://github.com/PyCQA/flake8) | flake8 is a python tool that glues together pycodestyle, pyflakes, mccabe, and third-party plugins to check the style and quality of some python code. | ⭐ 3,722 | 2025-11-18 |
+| 954 | [OpenDeepSearch](https://github.com/sentient-agi/OpenDeepSearch) | SOTA search powered LLM | ⭐ 3,720 | 2025-11-19 |
+| 955 | [filterpy](https://github.com/rlabbe/filterpy) | Python Kalman filtering and optimal estimation library. Implements Kalman filter, particle filter, Extended Kalman filter, Unscented Kalman filter, g-h (alpha-beta), least squares, H Infinity, smoothers, and more. Has companion book 'Kalman and Bayesian Filters in Python'. | ⭐ 3,709 | 2025-11-19 |
+| 956 | [scenic](https://github.com/google-research/scenic) | Scenic: A Jax Library for Computer Vision Research and Beyond | ⭐ 3,707 | 2025-11-17 |
+| 957 | [camelot](https://github.com/atlanhq/camelot) | Camelot: PDF Table Extraction for Humans | ⭐ 3,706 | 2025-11-05 |
+| 958 | [robobrowser](https://github.com/jmcarp/robobrowser) | No description provided | ⭐ 3,705 | 2025-10-28 |
+| 959 | [paper-tips-and-tricks](https://github.com/Wookai/paper-tips-and-tricks) | Best practice and tips & tricks to write scientific papers in LaTeX, with figures generated in Python or Matlab. | ⭐ 3,702 | 2025-11-14 |
+| 960 | [ggpy](https://github.com/yhat/ggpy) | ggplot port for python | ⭐ 3,700 | 2025-11-06 |
+| 961 | [Windrecorder](https://github.com/yuka-friends/Windrecorder) | Windrecorder is a memory search app by records everything on your screen in small size, to let you rewind what you have seen, query through OCR text or image description, and get activity statistics, like Microsoft's Windows Recall or Rewind. | ⭐ 3,697 | 2025-11-18 |
+| 962 | [terminaltexteffects](https://github.com/ChrisBuilds/terminaltexteffects) | TerminalTextEffects (TTE) is a terminal visual effects engine, application, and Python library. | ⭐ 3,695 | 2025-11-19 |
+| 963 | [light-show](https://github.com/teslamotors/light-show) | Tesla Light Show | ⭐ 3,694 | 2025-11-18 |
+| 964 | [sslyze](https://github.com/nabla-c0d3/sslyze) | Fast and powerful SSL/TLS scanning library. | ⭐ 3,689 | 2025-11-17 |
+| 965 | [qqbot](https://github.com/pandolia/qqbot) | QQBot: A conversation robot base on Tencent's SmartQQ | ⭐ 3,687 | 2025-10-29 |
+| 966 | [PromptWizard](https://github.com/microsoft/PromptWizard) | Task-Aware Agent-driven Prompt Optimization Framework | ⭐ 3,684 | 2025-11-19 |
+| 967 | [Loki](https://github.com/Neo23x0/Loki) | Loki - Simple IOC and YARA Scanner | ⭐ 3,680 | 2025-11-19 |
+| 968 | [volatility3](https://github.com/volatilityfoundation/volatility3) | Volatility 3.0 development | ⭐ 3,677 | 2025-11-19 |
+| 969 | [python-phonenumbers](https://github.com/daviddrysdale/python-phonenumbers) | Python port of Google's libphonenumber | ⭐ 3,677 | 2025-11-19 |
+| 970 | [tensorflow-windows-wheel](https://github.com/fo40225/tensorflow-windows-wheel) | Tensorflow prebuilt binary for Windows | ⭐ 3,674 | 2025-11-06 |
+| 971 | [finmarketpy](https://github.com/cuemacro/finmarketpy) | Python library for backtesting trading strategies & analyzing financial markets (formerly pythalesians) | ⭐ 3,673 | 2025-11-18 |
+| 972 | [Vim](https://github.com/hustvl/Vim) | [ICML 2024] Vision Mamba: Efficient Visual Representation Learning with Bidirectional State Space Model | ⭐ 3,672 | 2025-11-19 |
+| 973 | [glide-text2im](https://github.com/openai/glide-text2im) | GLIDE: a diffusion-based text-conditional image synthesis model | ⭐ 3,669 | 2025-11-17 |
+| 974 | [IMSI-catcher](https://github.com/Oros42/IMSI-catcher) | This program show you IMSI numbers of cellphones around you. | ⭐ 3,659 | 2025-11-18 |
+| 975 | [pentest-wiki](https://github.com/nixawk/pentest-wiki) | PENTEST-WIKI is a free online security knowledge library for pentesters / researchers. If you have a good idea, please share it with others. | ⭐ 3,659 | 2025-11-13 |
+| 976 | [JMComic-APK](https://github.com/hect0x7/JMComic-APK) | 防迷路 \| 禁漫天堂APK \| 禁漫APP安卓安装包 \| jm天堂 \| GitHub Actions \| JMComic3 \| JMComic2 | ⭐ 3,658 | 2025-11-19 |
+| 977 | [wifi-crack-tool](https://github.com/baihengaead/wifi-crack-tool) | WiFi密码暴力破解工具-图形界面，支持WPA/WPA2/WPA3、多开并发、自动破解、自定义密码本、自动生成密码字典 | ⭐ 3,654 | 2025-11-18 |
+| 978 | [book](https://github.com/cosmicpython/book) | A Book about Pythonic Application Architecture Patterns for Managing Complexity.  Cosmos is the Opposite of Chaos you see. O'R. wouldn't actually let us call it "Cosmic Python" tho. | ⭐ 3,650 | 2025-11-18 |
+| 979 | [Paper2Code](https://github.com/going-doer/Paper2Code) | Paper2Code: Automating Code Generation from Scientific Papers in Machine Learning | ⭐ 3,650 | 2025-11-19 |
+| 980 | [recursive](https://github.com/arrowtype/recursive) | Recursive Mono & Sans is a variable font family for code & UI | ⭐ 3,643 | 2025-11-19 |
+| 981 | [remi](https://github.com/rawpython/remi) | Python REMote Interface library. Platform independent. In about 100 Kbytes, perfect for your diet. | ⭐ 3,638 | 2025-11-16 |
+| 982 | [MagicQuill](https://github.com/ant-research/MagicQuill) | [CVPR'25] Official Implementations for Paper - MagicQuill: An Intelligent Interactive Image Editing System | ⭐ 3,637 | 2025-11-18 |
+| 983 | [thonny](https://github.com/thonny/thonny) | Python IDE for beginners | ⭐ 3,632 | 2025-11-18 |
+| 984 | [ChatDoctor](https://github.com/Kent0n-Li/ChatDoctor) | No description provided | ⭐ 3,631 | 2025-11-14 |
+| 985 | [MITMf](https://github.com/byt3bl33d3r/MITMf) | Framework for Man-In-The-Middle attacks | ⭐ 3,629 | 2025-11-14 |
+| 986 | [RealtimeTTS](https://github.com/KoljaB/RealtimeTTS) | Converts text to speech in realtime | ⭐ 3,627 | 2025-11-18 |
+| 987 | [deepxde](https://github.com/lululxvi/deepxde) | A library for scientific machine learning and physics-informed learning | ⭐ 3,627 | 2025-11-19 |
+| 988 | [GraphSAGE](https://github.com/williamleif/GraphSAGE) | Representation learning on large graphs using stochastic graph convolutions. | ⭐ 3,627 | 2025-11-16 |
+| 989 | [pyload](https://github.com/pyload/pyload) | The free and open-source Download Manager written in pure Python | ⭐ 3,625 | 2025-11-18 |
+| 990 | [vocode-core](https://github.com/vocodedev/vocode-core) | 🤖 Build voice-based LLM agents. Modular + open source. | ⭐ 3,625 | 2025-11-18 |
+| 991 | [chartify](https://github.com/spotify/chartify) | Python library that makes it easy for data scientists to create charts. | ⭐ 3,624 | 2025-11-18 |
+| 992 | [bullet](https://github.com/bchao1/bullet) | 🚅 Interactive prompts made simple. Build a prompt like stacking blocks. | ⭐ 3,623 | 2025-11-18 |
+| 993 | [mcp-atlassian](https://github.com/sooperset/mcp-atlassian) | MCP server for Atlassian tools (Confluence, Jira) | ⭐ 3,618 | 2025-11-18 |
+| 994 | [lightly](https://github.com/lightly-ai/lightly) | A python library for self-supervised learning on images. | ⭐ 3,617 | 2025-11-19 |
+| 995 | [how-to-write-makefile](https://github.com/seisman/how-to-write-makefile) | 跟我一起写Makefile重制版 | ⭐ 3,616 | 2025-11-17 |
+| 996 | [OpenManus-RL](https://github.com/OpenManus/OpenManus-RL) | A live stream development of RL tunning for LLM agents | ⭐ 3,613 | 2025-11-19 |
+| 997 | [arsenal](https://github.com/Orange-Cyberdefense/arsenal) | Arsenal is just a quick inventory and launcher for hacking programs | ⭐ 3,611 | 2025-11-17 |
+| 998 | [line_profiler](https://github.com/rkern/line_profiler) | (OLD REPO) Line-by-line profiling for Python - Current repo -> | ⭐ 3,608 | 2025-09-28 |
+| 999 | [ms-agent](https://github.com/modelscope/ms-agent) | MS-Agent: Lightweight Framework for Empowering Agents with Autonomous Exploration in Complex Task Scenarios | ⭐ 3,603 | 2025-11-19 |
+| 1000 | [TextRecognitionDataGenerator](https://github.com/Belval/TextRecognitionDataGenerator) | A synthetic data generator for text recognition | ⭐ 3,596 | 2025-11-17 |
+| 1001 | [fast-graphrag](https://github.com/circlemind-ai/fast-graphrag) | RAG that intelligently adapts to your use case, data, and queries | ⭐ 3,590 | 2025-11-18 |
+| 1002 | [NExT-GPT](https://github.com/NExT-GPT/NExT-GPT) | Code and models for ICML 2024 paper, NExT-GPT: Any-to-Any Multimodal Large Language Model | ⭐ 3,587 | 2025-11-18 |
+| 1003 | [noto-cjk](https://github.com/notofonts/noto-cjk) | Noto CJK fonts | ⭐ 3,578 | 2025-11-18 |
+| 1004 | [face.evoLVe](https://github.com/ZhaoJ9014/face.evoLVe) | 🔥🔥High-Performance Face Recognition Library on PaddlePaddle & PyTorch🔥🔥 | ⭐ 3,566 | 2025-11-16 |
+| 1005 | [pyppeteer](https://github.com/miyakogi/pyppeteer) | Headless chrome/chromium automation library (unofficial port of puppeteer) | ⭐ 3,565 | 2025-11-18 |
+| 1006 | [comfyui_controlnet_aux](https://github.com/Fannovel16/comfyui_controlnet_aux) | ComfyUI's ControlNet Auxiliary Preprocessors | ⭐ 3,562 | 2025-11-19 |
+| 1007 | [wifite](https://github.com/derv82/wifite) | No description provided | ⭐ 3,559 | 2025-11-18 |
+| 1008 | [pydictor](https://github.com/LandGrey/pydictor) | A powerful and useful hacker dictionary builder for a brute-force attack | ⭐ 3,549 | 2025-11-18 |
+| 1009 | [gptpdf](https://github.com/CosmosShadow/gptpdf) | Using GPT to parse PDF | ⭐ 3,547 | 2025-11-18 |
+| 1010 | [fanhaodaquan](https://github.com/imfht/fanhaodaquan) |  番号大全。 | ⭐ 3,547 | 2025-11-13 |
+| 1011 | [borb](https://github.com/borb-pdf/borb) | borb is a library for reading, creating and manipulating PDF files in python. | ⭐ 3,543 | 2025-11-17 |
+| 1012 | [researchgpt](https://github.com/mukulpatnaik/researchgpt) | A LLM based research assistant that allows you to have a conversation with a research paper | ⭐ 3,541 | 2025-11-17 |
+| 1013 | [instagraph](https://github.com/yoheinakajima/instagraph) | Converts text input or URL into knowledge graph and displays | ⭐ 3,538 | 2025-11-18 |
+| 1014 | [bazarr](https://github.com/morpheus65535/bazarr) | Bazarr is a companion application to Sonarr and Radarr. It manages and downloads subtitles based on your requirements. You define your preferences by TV show or movie and Bazarr takes care of everything for you. | ⭐ 3,534 | 2025-11-19 |
+| 1015 | [awesome-devops](https://github.com/wmariuss/awesome-devops) | A curated list of awesome DevOps platforms, tools, practices and resources | ⭐ 3,529 | 2025-11-19 |
+| 1016 | [pampy](https://github.com/santinic/pampy) | Pampy: The Pattern Matching for Python you always dreamed of. | ⭐ 3,528 | 2025-11-13 |
+| 1017 | [astron-rpa](https://github.com/iflytek/astron-rpa) | Agent-ready RPA suite with out-of-the-box automation tools. Built for individuals and enterprises. | ⭐ 3,528 | 2025-11-19 |
+| 1018 | [hub](https://github.com/tensorflow/hub) | A library for transfer learning by reusing parts of TensorFlow models. | ⭐ 3,521 | 2025-11-15 |
+| 1019 | [github-activity-generator](https://github.com/Shpota/github-activity-generator) | A script that helps generate a rich GitHub Contribution Graph for your account 🤖 | ⭐ 3,521 | 2025-11-19 |
+| 1020 | [sd-webui-segment-anything](https://github.com/continue-revolution/sd-webui-segment-anything) | Segment Anything for Stable Diffusion WebUI | ⭐ 3,520 | 2025-11-18 |
+| 1021 | [safetensors](https://github.com/huggingface/safetensors) | Simple, safe way to store and distribute tensors | ⭐ 3,518 | 2025-11-17 |
+| 1022 | [image-analogies](https://github.com/awentzonline/image-analogies) | Generate image analogies using neural matching and blending. | ⭐ 3,517 | 2025-10-10 |
+| 1023 | [camelot](https://github.com/camelot-dev/camelot) | A Python library to extract tabular data from PDFs | ⭐ 3,516 | 2025-11-18 |
+| 1024 | [octodns](https://github.com/octodns/octodns) | Tools for managing DNS across multiple providers | ⭐ 3,507 | 2025-11-19 |
+| 1025 | [sd-webui-roop](https://github.com/s0md3v/sd-webui-roop) | roop extension for StableDiffusion web-ui | ⭐ 3,507 | 2025-11-14 |
+| 1026 | [textdistance](https://github.com/life4/textdistance) | 📐 Compute distance between sequences. 30+ algorithms, pure python implementation, common interface, optional external libs usage. | ⭐ 3,505 | 2025-11-18 |
+| 1027 | [100-Days-of-ML-Code-Chinese-Version](https://github.com/Avik-Jain/100-Days-of-ML-Code-Chinese-Version) | Chinese Translation for Machine Learning Infographics | ⭐ 3,504 | 2025-11-07 |
+| 1028 | [stable-audio-tools](https://github.com/Stability-AI/stable-audio-tools) | Generative models for conditional audio generation | ⭐ 3,504 | 2025-11-18 |
+| 1029 | [pytorchvideo](https://github.com/facebookresearch/pytorchvideo) | A deep learning library for video understanding research. | ⭐ 3,503 | 2025-11-19 |
+| 1030 | [yasb](https://github.com/amnweb/yasb) | A highly configurable Windows status bar written in Python.  | ⭐ 3,500 | 2025-11-19 |
+| 1031 | [cloud-init](https://github.com/canonical/cloud-init) | Official upstream for the cloud-init: cloud instance initialization | ⭐ 3,499 | 2025-11-18 |
+| 1032 | [verifiers](https://github.com/PrimeIntellect-ai/verifiers) | Environments for LLM Reinforcement Learning | ⭐ 3,498 | 2025-11-18 |
+| 1033 | [Unique3D](https://github.com/AiuniAI/Unique3D) | [NeurIPS 2024] Unique3D: High-Quality and Efficient 3D Mesh Generation from a Single Image | ⭐ 3,496 | 2025-11-18 |
+| 1034 | [linkedin_scraper](https://github.com/joeyism/linkedin_scraper) | A library that scrapes Linkedin for user data | ⭐ 3,492 | 2025-11-18 |
+| 1035 | [nano-graphrag](https://github.com/gusye1234/nano-graphrag) | A simple, easy-to-hack GraphRAG implementation | ⭐ 3,490 | 2025-11-19 |
+| 1036 | [PuLID](https://github.com/ToTheBeginning/PuLID) | [NeurIPS 2024] Official code for PuLID: Pure and Lightning ID Customization via Contrastive Alignment | ⭐ 3,490 | 2025-11-16 |
+| 1037 | [thefuzz](https://github.com/seatgeek/thefuzz) | Fuzzy String Matching in Python | ⭐ 3,490 | 2025-11-18 |
+| 1038 | [cloudflare-scrape](https://github.com/Anorov/cloudflare-scrape) | A Python module to bypass Cloudflare's anti-bot page. | ⭐ 3,488 | 2025-11-14 |
+| 1039 | [hassio-google-drive-backup](https://github.com/sabeechen/hassio-google-drive-backup) | Automatically create and sync Home Assistant backups into Google Drive | ⭐ 3,487 | 2025-11-18 |
+| 1040 | [datashader](https://github.com/holoviz/datashader) | Quickly and accurately render even the largest data. | ⭐ 3,482 | 2025-11-19 |
+| 1041 | [algorithm-exercise](https://github.com/billryan/algorithm-exercise) | Data Structure and Algorithm notes. 数据结构与算法/leetcode/lintcode题解/ | ⭐ 3,479 | 2025-11-13 |
+| 1042 | [PyTorch-StudioGAN](https://github.com/POSTECH-CVLab/PyTorch-StudioGAN) | StudioGAN is a Pytorch library providing implementations of representative Generative Adversarial Networks (GANs) for conditional/unconditional image generation. | ⭐ 3,479 | 2025-11-17 |
+| 1043 | [LSTM](https://github.com/yangwohenmai/LSTM) | 基于LSTM的时间序列预测研究 | ⭐ 3,472 | 2025-11-19 |
+| 1044 | [funcy](https://github.com/Suor/funcy) | A fancy and practical functional tools | ⭐ 3,471 | 2025-11-19 |
+| 1045 | [GitHack](https://github.com/lijiejie/GitHack) | A `.git` folder disclosure exploit | ⭐ 3,471 | 2025-11-17 |
+| 1046 | [awesome-hacking](https://github.com/jekil/awesome-hacking) | Awesome hacking is an awesome collection of hacking tools. | ⭐ 3,470 | 2025-11-19 |
+| 1047 | [AppInfoScanner](https://github.com/kelvinBen/AppInfoScanner) | 一款适用于以HW行动/红队/渗透测试团队为场景的移动端(Android、iOS、WEB、H5、静态网站)信息收集扫描工具，可以帮助渗透测试工程师、攻击队成员、红队成员快速收集到移动端或者静态WEB站点中关键的资产信息并提供基本的信息输出,如：Title、Domain、CDN、指纹信息、状态信息等。 | ⭐ 3,469 | 2025-11-18 |
+| 1048 | [Stitch](https://github.com/nathanlopez/Stitch) | Python Remote Administration Tool (RAT) | ⭐ 3,461 | 2025-11-18 |
+| 1049 | [boltz](https://github.com/jwohlwend/boltz) | Official repository for the Boltz biomolecular interaction models | ⭐ 3,458 | 2025-11-19 |
+| 1050 | [pyserial](https://github.com/pyserial/pyserial) | Python serial port access library | ⭐ 3,457 | 2025-11-18 |
+| 1051 | [fast-agent](https://github.com/evalstate/fast-agent) | Define, Prompt and Test MCP enabled Agents and Workflows | ⭐ 3,456 | 2025-11-19 |
+| 1052 | [emsdk](https://github.com/emscripten-core/emsdk) | Emscripten SDK | ⭐ 3,455 | 2025-11-18 |
+| 1053 | [pytracking](https://github.com/visionml/pytracking) | Visual tracking library based on PyTorch. | ⭐ 3,455 | 2025-11-19 |
+| 1054 | [Hunyuan3D-1](https://github.com/Tencent-Hunyuan/Hunyuan3D-1) | Tencent Hunyuan3D-1.0: A Unified Framework for Text-to-3D and Image-to-3D Generation | ⭐ 3,453 | 2025-11-19 |
+| 1055 | [Windows-MCP](https://github.com/CursorTouch/Windows-MCP) | MCP Server for Computer Use in Windows | ⭐ 3,452 | 2025-11-19 |
+| 1056 | [WebODM](https://github.com/OpenDroneMap/WebODM) | User-friendly, commercial-grade software for processing aerial imagery. ✈️ | ⭐ 3,452 | 2025-11-18 |
+| 1057 | [awesome-reactnative-ui](https://github.com/madhavanmalolan/awesome-reactnative-ui) | Awesome React Native UI components updated weekly | ⭐ 3,452 | 2025-11-17 |
+| 1058 | [Moore-AnimateAnyone](https://github.com/MooreThreads/Moore-AnimateAnyone) | Character Animation (AnimateAnyone, Face Reenactment) | ⭐ 3,451 | 2025-11-17 |
+| 1059 | [JMComic-qt](https://github.com/tonquer/JMComic-qt) | 禁漫天堂，18comic，使用qt实现的PC客户端，支持Windows，Linux，MacOS | ⭐ 3,446 | 2025-11-19 |
+| 1060 | [Minecraft-Overviewer](https://github.com/overviewer/Minecraft-Overviewer) | Render high-resolution maps of a Minecraft world with a Leaflet powered interface | ⭐ 3,442 | 2025-11-19 |
+| 1061 | [whisper_streaming](https://github.com/ufal/whisper_streaming) | Whisper realtime streaming for long speech-to-text transcription and translation | ⭐ 3,442 | 2025-11-19 |
+| 1062 | [fast-rcnn](https://github.com/rbgirshick/fast-rcnn) | Fast R-CNN | ⭐ 3,440 | 2025-11-17 |
+| 1063 | [pycparser](https://github.com/eliben/pycparser) | :snake: Complete C99 parser in pure Python | ⭐ 3,440 | 2025-11-18 |
+| 1064 | [log4j-scan](https://github.com/fullhunt/log4j-scan) | A fully automated, accurate, and extensive scanner for finding log4j RCE CVE-2021-44228  | ⭐ 3,433 | 2025-11-17 |
+| 1065 | [agentic-design-patterns-cn](https://github.com/ginobefun/agentic-design-patterns-cn) | 《Agentic Design Patterns》中文翻译版 | ⭐ 3,426 | 2025-11-19 |
+| 1066 | [entropix](https://github.com/xjdr-alt/entropix) | Entropy Based Sampling and Parallel CoT Decoding  | ⭐ 3,423 | 2025-11-18 |
+| 1067 | [seed-vc](https://github.com/Plachtaa/seed-vc) | zero-shot voice conversion & singing voice conversion, with real-time support | ⭐ 3,421 | 2025-11-19 |
+| 1068 | [makemore](https://github.com/karpathy/makemore) | An autoregressive character-level language model for making more things | ⭐ 3,417 | 2025-11-17 |
+| 1069 | [EditAnything](https://github.com/sail-sg/EditAnything) | Edit anything in images  powered by segment-anything, ControlNet, StableDiffusion, etc. (ACM MM) | ⭐ 3,417 | 2025-11-17 |
+| 1070 | [weevely3](https://github.com/epinna/weevely3) | Weaponized web shell | ⭐ 3,414 | 2025-11-19 |
+| 1071 | [maya](https://github.com/kennethreitz/maya) | Datetimes for Humans™ | ⭐ 3,413 | 2025-11-14 |
+| 1072 | [tiny-llm](https://github.com/skyzh/tiny-llm) | A course of learning LLM inference serving on Apple Silicon for systems engineers: build a tiny vLLM + Qwen. | ⭐ 3,410 | 2025-11-18 |
+| 1073 | [smollm](https://github.com/huggingface/smollm) | Everything about the SmolLM and SmolVLM family of models  | ⭐ 3,406 | 2025-11-18 |
+| 1074 | [smart_open](https://github.com/piskvorky/smart_open) | Utils for streaming large files (S3, HDFS, gzip, bz2...) | ⭐ 3,405 | 2025-11-18 |
+| 1075 | [trimesh](https://github.com/mikedh/trimesh) | Python library for loading and using triangular meshes. | ⭐ 3,404 | 2025-11-19 |
+| 1076 | [SSRFmap](https://github.com/swisskyrepo/SSRFmap) | Automatic SSRF fuzzer and exploitation tool | ⭐ 3,404 | 2025-11-18 |
+| 1077 | [behave](https://github.com/behave/behave) | BDD, Python style. | ⭐ 3,403 | 2025-11-19 |
+| 1078 | [gprof2dot](https://github.com/jrfonseca/gprof2dot) | Converts profiling output to a dot graph. | ⭐ 3,402 | 2025-11-17 |
+| 1079 | [magic-python](https://github.com/iswbm/magic-python) | Python 黑魔法手册 | ⭐ 3,392 | 2025-11-19 |
+| 1080 | [TextRank4ZH](https://github.com/letiantian/TextRank4ZH) | :deciduous_tree:从中文文本中自动提取关键词和摘要 | ⭐ 3,391 | 2025-11-14 |
+| 1081 | [localpilot](https://github.com/danielgross/localpilot) | No description provided | ⭐ 3,382 | 2025-11-10 |
+| 1082 | [weread2notion-pro](https://github.com/malinkang/weread2notion-pro) | No description provided | ⭐ 3,381 | 2025-11-19 |
+| 1083 | [fn.py](https://github.com/kachayev/fn.py) | Functional programming in Python: implementation of missing features to enjoy FP | ⭐ 3,381 | 2025-11-04 |
+| 1084 | [skulpt](https://github.com/skulpt/skulpt) | Skulpt is a Javascript implementation of the Python programming language | ⭐ 3,379 | 2025-11-19 |
+| 1085 | [wpa-dictionary](https://github.com/conwnet/wpa-dictionary) | WPA/WPA2 密码字典，用于 wifi 密码暴力破解 | ⭐ 3,376 | 2025-11-19 |
+| 1086 | [FlipperAmiibo](https://github.com/Gioman101/FlipperAmiibo) | Made to be used with Flipper just drag the folder into NFC | ⭐ 3,374 | 2025-11-18 |
+| 1087 | [sd-webui-animatediff](https://github.com/continue-revolution/sd-webui-animatediff) | AnimateDiff for AUTOMATIC1111 Stable Diffusion WebUI | ⭐ 3,374 | 2025-11-19 |
+| 1088 | [low_cost_robot](https://github.com/AlexanderKoch-Koch/low_cost_robot) | No description provided | ⭐ 3,366 | 2025-11-17 |
+| 1089 | [pyvista](https://github.com/pyvista/pyvista) | 3D plotting and mesh analysis through a streamlined interface for the Visualization Toolkit (VTK) | ⭐ 3,365 | 2025-11-18 |
+| 1090 | [Metric3D](https://github.com/YvanYin/Metric3D) | The repo for "Metric3D: Towards Zero-shot Metric 3D Prediction from A Single Image" and "Metric3Dv2: A Versatile Monocular Geometric Foundation Model..." | ⭐ 1,997 | 2025-11-19 |
+| 1091 | [DIG](https://github.com/divelab/DIG) | A library for graph deep learning research | ⭐ 1,996 | 2025-11-09 |
+| 1092 | [bloodyAD](https://github.com/CravateRouge/bloodyAD) | BloodyAD is an Active Directory Privilege Escalation Framework | ⭐ 1,994 | 2025-11-18 |
+| 1093 | [pipsi](https://github.com/mitsuhiko/pipsi) | pip script installer | ⭐ 1,993 | 2025-11-06 |
+| 1094 | [privacy](https://github.com/tensorflow/privacy) | Library for training machine learning models with privacy for training data | ⭐ 1,993 | 2025-11-10 |
+| 1095 | [ofrak](https://github.com/redballoonsecurity/ofrak) | OFRAK: unpack, modify, and repack binaries. | ⭐ 1,993 | 2025-11-17 |
+| 1096 | [RecSysPapers](https://github.com/tangxyw/RecSysPapers) | 推荐/广告/搜索领域工业界经典以及最前沿论文集合。A collection of industry classics and cutting-edge papers in the field of recommendation/advertising/search. | ⭐ 1,993 | 2025-11-17 |
+| 1097 | [retext](https://github.com/retext-project/retext) | ReText: Simple but powerful editor for Markdown and reStructuredText | ⭐ 1,992 | 2025-11-11 |
+| 1098 | [genai-processors](https://github.com/google-gemini/genai-processors) | GenAI Processors is a lightweight Python library that enables efficient, parallel content processing. | ⭐ 1,992 | 2025-11-18 |
+| 1099 | [RSSAggregatorforWeb3](https://github.com/chainfeeds/RSSAggregatorforWeb3) | Bootstrapping your personal Web3 info hub from more than 600 RSS Feeds. | ⭐ 1,991 | 2025-11-08 |
+| 1100 | [spatial-media](https://github.com/google/spatial-media) | Specifications and tools for 360º video and spatial audio. | ⭐ 1,991 | 2025-11-18 |
+| 1101 | [NeuroKit](https://github.com/neuropsychology/NeuroKit) | NeuroKit2: The Python Toolbox for Neurophysiological Signal Processing | ⭐ 1,991 | 2025-11-19 |
+| 1102 | [stash](https://github.com/ywangd/stash) | StaSh - Shell for Pythonista | ⭐ 1,990 | 2025-11-17 |
+| 1103 | [pefile](https://github.com/erocarrera/pefile) | pefile is a Python module to read and work with PE (Portable Executable) files | ⭐ 1,990 | 2025-11-18 |
+| 1104 | [Stable-Diffusion-WebUI-TensorRT](https://github.com/NVIDIA/Stable-Diffusion-WebUI-TensorRT) | TensorRT Extension for Stable Diffusion Web UI | ⭐ 1,989 | 2025-11-08 |
+| 1105 | [blinker](https://github.com/pallets-eco/blinker) | A fast Python in-process signal/event dispatching system. | ⭐ 1,989 | 2025-11-17 |
+| 1106 | [cipherscan](https://github.com/mozilla/cipherscan) | A very simple way to find out which SSL ciphersuites are supported by a target. | ⭐ 1,989 | 2025-11-18 |
+| 1107 | [recommenders](https://github.com/tensorflow/recommenders) | TensorFlow Recommenders is a library for building recommender system models using TensorFlow. | ⭐ 1,989 | 2025-11-18 |
+| 1108 | [starcoder2](https://github.com/bigcode-project/starcoder2) | Home of StarCoder2! | ⭐ 1,988 | 2025-11-17 |
+| 1109 | [Detic](https://github.com/facebookresearch/Detic) | Code release for "Detecting Twenty-thousand Classes using Image-level Supervision". | ⭐ 1,987 | 2025-11-11 |
+| 1110 | [rekall](https://github.com/google/rekall) | Rekall Memory Forensic Framework | ⭐ 1,986 | 2025-11-18 |
+| 1111 | [avalanche](https://github.com/ContinualAI/avalanche) | Avalanche: an End-to-End Library for Continual Learning based on PyTorch. | ⭐ 1,981 | 2025-11-16 |
+| 1112 | [data_hacks](https://github.com/bitly/data_hacks) | Command line utilities for data analysis | ⭐ 1,981 | 2025-11-18 |
+| 1113 | [nsz](https://github.com/nicoboss/nsz) | NSZ - Homebrew compatible NSP/XCI compressor/decompressor | ⭐ 1,981 | 2025-11-19 |
+| 1114 | [open-oasis](https://github.com/etched-ai/open-oasis) | Inference script for Oasis 500M | ⭐ 1,980 | 2025-11-19 |
+| 1115 | [MB-Lab](https://github.com/animate1978/MB-Lab) | MB-Lab is a character creation tool for Blender 4.0 and above, based off ManuelBastioniLAB | ⭐ 1,980 | 2025-11-16 |
+| 1116 | [pypiserver](https://github.com/pypiserver/pypiserver) | Minimal PyPI server for uploading & downloading packages with pip/easy_install | ⭐ 1,980 | 2025-11-18 |
+| 1117 | [vulnerability-paper](https://github.com/MrWQ/vulnerability-paper) | 收集的文章 https://mrwq.github.io/tools/paper/ | ⭐ 1,979 | 2025-11-13 |
+| 1118 | [ITArticles](https://github.com/qiwsir/ITArticles) | No description provided | ⭐ 1,977 | 2025-11-10 |
+| 1119 | [xunlei-lixian](https://github.com/iambus/xunlei-lixian) | 迅雷离线下载脚本 | ⭐ 1,977 | 2025-11-05 |
+| 1120 | [smbmap](https://github.com/ShawnDEvans/smbmap) | SMBMap is a handy SMB enumeration tool | ⭐ 1,977 | 2025-11-18 |
+| 1121 | [ObjectDetection-OneStageDet](https://github.com/Tencent/ObjectDetection-OneStageDet) | 单阶段通用目标检测器 | ⭐ 1,976 | 2025-11-19 |
+| 1122 | [CloakQuest3r](https://github.com/spyboy-productions/CloakQuest3r) | Uncover the true IP address of websites safeguarded by Cloudflare & Others | ⭐ 1,972 | 2025-11-19 |
+| 1123 | [zero123plus](https://github.com/SUDO-AI-3D/zero123plus) | Code repository for Zero123++: a Single Image to Consistent Multi-view Diffusion Base Model. | ⭐ 1,972 | 2025-11-17 |
+| 1124 | [dacite](https://github.com/konradhalas/dacite) | Simple creation of data classes from dictionaries. | ⭐ 1,971 | 2025-11-18 |
+| 1125 | [LGM](https://github.com/3DTopia/LGM) | [ECCV 2024 Oral] LGM: Large Multi-View Gaussian Model for High-Resolution 3D Content Creation. | ⭐ 1,971 | 2025-11-18 |
+| 1126 | [bangla-programming-resources](https://github.com/me-shaon/bangla-programming-resources) | Bangla tutorial, reference and resource list on programming topics | ⭐ 1,971 | 2025-11-19 |
+| 1127 | [ungoogled-chromium-windows](https://github.com/ungoogled-software/ungoogled-chromium-windows) | Windows packaging for ungoogled-chromium | ⭐ 1,970 | 2025-11-18 |
+| 1128 | [PlexTraktSync](https://github.com/Taxel/PlexTraktSync) | A python script that syncs the movies, shows and ratings between trakt and Plex (without needing a PlexPass or Trakt VIP subscription) | ⭐ 1,970 | 2025-11-18 |
+| 1129 | [syncserver](https://github.com/mozilla-services/syncserver) | Run-Your-Own Firefox Sync Server | ⭐ 1,968 | 2025-11-17 |
+| 1130 | [theseus](https://github.com/facebookresearch/theseus) | A library for differentiable nonlinear optimization | ⭐ 1,967 | 2025-11-18 |
+| 1131 | [logster](https://github.com/etsy/logster) | Parse log files, generate metrics for Graphite and Ganglia | ⭐ 1,967 | 2025-11-13 |
+| 1132 | [TemporalKit](https://github.com/CiaraStrawberry/TemporalKit) | An all in one solution for adding Temporal Stability to a Stable Diffusion Render via an automatic1111 extension | ⭐ 1,966 | 2025-11-05 |
+| 1133 | [robin_stocks](https://github.com/jmfernandes/robin_stocks) | This is a library to use with Robinhood Financial App. It currently supports trading crypto-currencies, options, and stocks. In addition, it can be used to get real time ticker information, assess the performance of your portfolio, and can also get tax documents, total dividends paid, and more. M... | ⭐ 1,964 | 2025-11-19 |
+| 1134 | [cellpose](https://github.com/MouseLand/cellpose) | a generalist algorithm for cellular segmentation with human-in-the-loop capabilities | ⭐ 1,964 | 2025-11-18 |
+| 1135 | [EQGRP_Lost_in_Translation](https://github.com/x0rz/EQGRP_Lost_in_Translation) | Decrypted content of odd.tar.xz.gpg, swift.tar.xz.gpg and windows.tar.xz.gpg | ⭐ 1,962 | 2025-11-13 |
+| 1136 | [One-KVM](https://github.com/mofeng-git/One-KVM) | One-KVM 是基于廉价计算机硬件和 PiKVM 软件二次开发的 BIOS 级远程控制项目。 | ⭐ 1,962 | 2025-11-19 |
+| 1137 | [eg](https://github.com/srsudar/eg) | Useful examples at the command line. | ⭐ 1,962 | 2025-11-18 |
+| 1138 | [DeepSea](https://github.com/Team-Neptune/DeepSea) | The new All-in-One CFW package for the Nintendo Switch. | ⭐ 1,961 | 2025-11-17 |
+| 1139 | [anime-downloader](https://github.com/anime-dl/anime-downloader) | A simple but powerful anime downloader and streamer. | ⭐ 1,960 | 2025-11-09 |
+| 1140 | [tinfoleak](https://github.com/vaguileradiaz/tinfoleak) | The most complete open-source tool for Twitter intelligence analysis | ⭐ 1,959 | 2025-11-10 |
+| 1141 | [zotero-pdf2zh](https://github.com/guaguastandup/zotero-pdf2zh) | PDF2zh for Zotero \| Zotero PDF中文翻译插件 | ⭐ 1,959 | 2025-11-19 |
+| 1142 | [MikroTikPatch](https://github.com/elseif/MikroTikPatch) | MikroTik RouterOS Patch Public Key and Generate License | ⭐ 1,958 | 2025-11-18 |
+| 1143 | [code](https://github.com/ActiveState/code) | ActiveState Code Recipes | ⭐ 1,958 | 2025-11-12 |
+| 1144 | [spotify-github-profile](https://github.com/kittinan/spotify-github-profile) | Show your Spotify playing on your Github profile | ⭐ 1,958 | 2025-11-18 |
+| 1145 | [RAG-Challenge-2](https://github.com/IlyaRice/RAG-Challenge-2) | Implementation of my RAG system that won all categories in Enterprise RAG Challenge 2 | ⭐ 1,958 | 2025-11-19 |
+| 1146 | [plaso](https://github.com/log2timeline/plaso) | Super timeline all the things | ⭐ 1,958 | 2025-11-18 |
+| 1147 | [pcc_3e](https://github.com/ehmatthes/pcc_3e) | Online resources for Python Crash Course, 3rd edition, from No Starch Press. | ⭐ 1,957 | 2025-11-18 |
+| 1148 | [PanoHead](https://github.com/SizheAn/PanoHead) | Code Repository for CVPR 2023 Paper "PanoHead: Geometry-Aware 3D Full-Head Synthesis in 360 degree" | ⭐ 1,957 | 2025-11-11 |
+| 1149 | [PCV](https://github.com/jesolem/PCV) | Open source Python module for computer vision | ⭐ 1,957 | 2025-11-13 |
+| 1150 | [ComfyUI-KJNodes](https://github.com/kijai/ComfyUI-KJNodes) | Various custom nodes for ComfyUI | ⭐ 1,956 | 2025-11-19 |
+| 1151 | [POC-T](https://github.com/Xyntax/POC-T) | 渗透测试插件化并发框架 / Open-sourced remote vulnerability PoC/EXP framework | ⭐ 1,955 | 2025-11-07 |
+| 1152 | [pytrader](https://github.com/owocki/pytrader) | cryptocurrency trading robot | ⭐ 1,955 | 2025-11-19 |
+| 1153 | [python-beginner-projects](https://github.com/Mrinank-Bhowmick/python-beginner-projects) | Explore a collection of beginner-friendly Python projects that can be completed with minimal code. Perfect for learning the basics and improving your coding skills. | ⭐ 1,952 | 2025-11-18 |
+| 1154 | [pixel-cnn](https://github.com/openai/pixel-cnn) | Code for the paper "PixelCNN++: A PixelCNN Implementation with Discretized Logistic Mixture Likelihood and Other Modifications" | ⭐ 1,952 | 2025-11-16 |
+| 1155 | [OpenCoder-llm](https://github.com/OpenCoder-llm/OpenCoder-llm) | The Open Cookbook for Top-Tier Code Large Language Model | ⭐ 1,952 | 2025-11-19 |
+| 1156 | [clang_complete](https://github.com/xavierd/clang_complete) | Vim plugin that use clang for completing C/C++ code. | ⭐ 1,951 | 2025-10-13 |
+| 1157 | [Anonymous](https://github.com/H1R0GH057/Anonymous) | No description provided | ⭐ 1,950 | 2025-11-19 |
+| 1158 | [ipdb](https://github.com/gotcha/ipdb) | Integration of IPython pdb | ⭐ 1,948 | 2025-11-14 |
+| 1159 | [rime-cloverpinyin](https://github.com/fkxxyz/rime-cloverpinyin) | 🍀️四叶草拼音输入方案，做最好用的基于rime开源的简体拼音输入方案！ | ⭐ 1,947 | 2025-11-19 |
+| 1160 | [ddgs](https://github.com/deedy5/ddgs) | DDGS \| Dux Distributed Global Search. A metasearch library that aggregates results from diverse web search services | ⭐ 1,946 | 2025-11-19 |
+| 1161 | [stock-rnn](https://github.com/lilianweng/stock-rnn) | Predict stock market prices using RNN model with multilayer LSTM cells + optional multi-stock embeddings. | ⭐ 1,946 | 2025-11-18 |
+| 1162 | [grafanalib](https://github.com/weaveworks/grafanalib) | Python library for building Grafana dashboards | ⭐ 1,944 | 2025-11-18 |
+| 1163 | [AdGuardHomeRules](https://github.com/BlueSkyXN/AdGuardHomeRules) | 高达百万级规则！由我原创&整理的 AdGuardHomeRules ADH广告拦截过滤规则！打造全网最强最全规则集 | ⭐ 1,943 | 2025-11-18 |
+| 1164 | [Object-Detection-and-Tracking](https://github.com/yehengchen/Object-Detection-and-Tracking) | Multi-Object Tracking via DeepSORT | ⭐ 1,939 | 2025-11-18 |
+| 1165 | [findatapy](https://github.com/cuemacro/findatapy) | Python library to download market data via Bloomberg, Eikon, Quandl, Yahoo etc. | ⭐ 1,939 | 2025-11-13 |
+| 1166 | [pylance-release](https://github.com/microsoft/pylance-release) | Documentation and issues for Pylance | ⭐ 1,939 | 2025-11-19 |
+| 1167 | [homeassistant-config](https://github.com/arsaboo/homeassistant-config) | 🏡 My Home Assistant Configs. Be sure to :star2: my repo to follow the updates! | ⭐ 1,938 | 2025-11-19 |
+| 1168 | [drgn](https://github.com/osandov/drgn) | Programmable debugger | ⭐ 1,938 | 2025-11-17 |
+| 1169 | [KitHack](https://github.com/AdrMXR/KitHack) | Hacking tools pack & backdoors generator. | ⭐ 1,934 | 2025-11-18 |
+| 1170 | [natbot](https://github.com/nat/natbot) | Drive a browser with GPT-3 | ⭐ 1,933 | 2025-11-12 |
+| 1171 | [python-bitcoinlib](https://github.com/petertodd/python-bitcoinlib) | Python3 library providing an easy interface to the Bitcoin data structures and protocol. | ⭐ 1,933 | 2025-11-17 |
+| 1172 | [buildozer](https://github.com/kivy/buildozer) | Generic Python packager for Android and iOS | ⭐ 1,933 | 2025-11-19 |
+| 1173 | [yeti](https://github.com/yeti-platform/yeti) | Your Everyday Threat Intelligence | ⭐ 1,932 | 2025-11-18 |
+| 1174 | [sd-webui-oldsix-prompt](https://github.com/thisjam/sd-webui-oldsix-prompt) | sd-webui中文提示词插件、老手新手炼丹必备 | ⭐ 1,931 | 2025-11-17 |
+| 1175 | [Monkey](https://github.com/Yuliang-Liu/Monkey) | Monkey (LMM): Image Resolution and Text Label Are Important Things for Large Multi-modal Models (CVPR 2024 Highlight) | ⭐ 1,930 | 2025-11-18 |
+| 1176 | [GitSavvy](https://github.com/timbrel/GitSavvy) | Full git and GitHub integration with Sublime Text | ⭐ 1,929 | 2025-10-30 |
+| 1177 | [ml-cvnets](https://github.com/apple/ml-cvnets) | CVNets: A library for training computer vision networks | ⭐ 1,929 | 2025-11-19 |
+| 1178 | [retrying](https://github.com/rholder/retrying) | Retrying is an Apache 2.0 licensed general-purpose retrying library, written in Python, to simplify the task of adding retry behavior to just about anything. | ⭐ 1,928 | 2025-10-13 |
+| 1179 | [mentalist](https://github.com/sc0tfree/mentalist) | Mentalist is a graphical tool for custom wordlist generation. It utilizes common human paradigms for constructing passwords and can output the full wordlist as well as rules compatible with Hashcat and John the Ripper. | ⭐ 1,928 | 2025-11-17 |
+| 1180 | [mtools](https://github.com/rueckstiess/mtools) | A collection of scripts to set up MongoDB test environments and parse and visualize MongoDB log files. | ⭐ 1,927 | 2025-11-11 |
+| 1181 | [sqlite-utils](https://github.com/simonw/sqlite-utils) | Python CLI utility and library for manipulating SQLite databases | ⭐ 1,921 | 2025-11-19 |
+| 1182 | [yolov5_obb](https://github.com/hukaixuan19970627/yolov5_obb) | yolov5 + csl_label.(Oriented Object Detection)（Rotation Detection）（Rotated BBox）基于yolov5的旋转目标检测 | ⭐ 1,920 | 2025-11-18 |
+| 1183 | [whisper-plus](https://github.com/kadirnar/whisper-plus) | WhisperPlus: Faster, Smarter, and More Capable 🚀 | ⭐ 1,919 | 2025-11-16 |
+| 1184 | [python-control](https://github.com/python-control/python-control) |  The Python Control Systems Library is a Python module that implements basic operations for analysis and design of feedback control systems. | ⭐ 1,918 | 2025-11-19 |
+| 1185 | [kuma](https://github.com/mdn/kuma) | The project that powers MDN. | ⭐ 1,918 | 2025-10-19 |
+| 1186 | [qutip](https://github.com/qutip/qutip) | QuTiP: Quantum Toolbox in Python | ⭐ 1,917 | 2025-11-17 |
+| 1187 | [wat](https://github.com/igrek51/wat) | Deep inspection of Python objects | ⭐ 1,917 | 2025-11-15 |
+| 1188 | [psychopy](https://github.com/psychopy/psychopy) | For running psychology and neuroscience experiments | ⭐ 1,916 | 2025-11-19 |
+| 1189 | [ChatGLM-webui](https://github.com/Akegarasu/ChatGLM-webui) | A WebUI for ChatGLM-6B | ⭐ 1,916 | 2025-10-30 |
+| 1190 | [questionary](https://github.com/tmbo/questionary) | Python library to build pretty command line user prompts ✨Easy to use multi-select lists, confirmations, free text prompts ... | ⭐ 1,916 | 2025-11-18 |
+| 1191 | [pykeen](https://github.com/pykeen/pykeen) | 🤖 A Python library for learning and evaluating knowledge graph embeddings  | ⭐ 1,915 | 2025-11-18 |
+| 1192 | [ml-hypersim](https://github.com/apple/ml-hypersim) | Hypersim: A Photorealistic Synthetic Dataset for Holistic Indoor Scene Understanding | ⭐ 1,914 | 2025-11-18 |
+| 1193 | [msticpy](https://github.com/microsoft/msticpy) | Microsoft Threat Intelligence Security Tools | ⭐ 1,914 | 2025-11-14 |
+| 1194 | [pdfrw](https://github.com/pmaupin/pdfrw) | pdfrw is a pure Python library that reads and writes PDFs | ⭐ 1,912 | 2025-11-12 |
+| 1195 | [PixelFlasher](https://github.com/badabing2005/PixelFlasher) | Pixel™ phone flashing GUI utility with features. | ⭐ 1,912 | 2025-11-18 |
+| 1196 | [fast-bert](https://github.com/appvision-ai/fast-bert) | Super easy library for BERT based NLP models | ⭐ 1,910 | 2025-11-16 |
+| 1197 | [siren](https://github.com/vsitzmann/siren) | Official implementation of "Implicit Neural Representations with Periodic Activation Functions" | ⭐ 1,909 | 2025-11-19 |
+| 1198 | [PlexConnect](https://github.com/iBaa/PlexConnect) | Plex @ aTV - think different... | ⭐ 1,908 | 2025-11-02 |
+| 1199 | [bcloud](https://github.com/XuShaohua/bcloud) | 百度网盘的linux桌面客户端 | ⭐ 1,908 | 2025-10-29 |
+| 1200 | [Medusa](https://github.com/pymedusa/Medusa) | Automatic Video Library Manager for TV Shows. It watches for new episodes of your favorite shows, and when they are posted it does its magic. | ⭐ 1,906 | 2025-11-17 |
+| 1201 | [arcade](https://github.com/pythonarcade/arcade) | Easy to use Python library for creating 2D arcade games. | ⭐ 1,905 | 2025-11-18 |
+| 1202 | [spotify-dl](https://github.com/SathyaBhat/spotify-dl) | Downloads songs from your Spotify Playlist | ⭐ 1,905 | 2025-11-18 |
+| 1203 | [maskscoring_rcnn](https://github.com/zjhuang22/maskscoring_rcnn) | Codes for paper "Mask Scoring R-CNN". | ⭐ 1,905 | 2025-11-17 |
+| 1204 | [pdf2image](https://github.com/Belval/pdf2image) | A python module that wraps the pdftoppm utility to convert PDF to PIL Image object | ⭐ 1,905 | 2025-11-15 |
+| 1205 | [WoeUSB-ng](https://github.com/WoeUSB/WoeUSB-ng) | WoeUSB-ng is a simple tool that enable you to create your own usb stick windows installer from an iso image or a real DVD. This is a rewrite of original WoeUSB. | ⭐ 1,905 | 2025-11-18 |
+| 1206 | [owtf](https://github.com/owtf/owtf) | Offensive Web Testing Framework (OWTF), is a framework which tries to unite great tools and make pen testing more efficient http://owtf.org https://twitter.com/owtfp | ⭐ 1,904 | 2025-11-19 |
+| 1207 | [Tutorial](https://github.com/InternLM/Tutorial) | LLM&VLM Tutorial | ⭐ 1,903 | 2025-11-18 |
+| 1208 | [stripe-python](https://github.com/stripe/stripe-python) | Python library for the Stripe API.     | ⭐ 1,903 | 2025-11-18 |
+| 1209 | [huptime](https://github.com/amscanne/huptime) | Utility for zero downtime restarts of unmodified programs. | ⭐ 1,903 | 2025-11-18 |
+| 1210 | [iansui](https://github.com/ButTaiwan/iansui) | 芫荽，基於 Klee One 改造的學習用台灣繁體字型 | ⭐ 1,901 | 2025-11-19 |
+| 1211 | [maddpg](https://github.com/openai/maddpg) | Code for the MADDPG algorithm from the paper "Multi-Agent Actor-Critic for Mixed Cooperative-Competitive Environments" | ⭐ 1,900 | 2025-11-19 |
+| 1212 | [parsimonious](https://github.com/erikrose/parsimonious) | The fastest pure-Python PEG parser I can muster | ⭐ 1,900 | 2025-11-15 |
+| 1213 | [yoloe](https://github.com/THU-MIG/yoloe) | YOLOE: Real-Time Seeing Anything [ICCV 2025] | ⭐ 1,900 | 2025-11-19 |
+| 1214 | [reverse-geocoder](https://github.com/thampiman/reverse-geocoder) | A fast, offline reverse geocoder in Python | ⭐ 1,896 | 2025-11-08 |
+| 1215 | [sd_dreambooth_extension](https://github.com/d8ahazard/sd_dreambooth_extension) | No description provided | ⭐ 1,896 | 2025-11-05 |
+| 1216 | [LlamaGen](https://github.com/FoundationVision/LlamaGen) | Autoregressive Model Beats Diffusion: 🦙 Llama for Scalable Image Generation | ⭐ 1,894 | 2025-11-18 |
+| 1217 | [shiv](https://github.com/linkedin/shiv) | shiv is a command line utility for building fully self contained Python zipapps as outlined in PEP 441, but with all their dependencies included. | ⭐ 1,893 | 2025-11-18 |
+| 1218 | [LFISuite](https://github.com/D35m0nd142/LFISuite) | Totally Automatic LFI Exploiter (+ Reverse Shell) and Scanner  | ⭐ 1,892 | 2025-11-18 |
+| 1219 | [log4shell](https://github.com/NCSC-NL/log4shell) | Operational information regarding the log4shell vulnerabilities in the Log4j logging library. | ⭐ 1,892 | 2025-11-13 |
+| 1220 | [cookiecutter-hypermodern-python](https://github.com/cjolowicz/cookiecutter-hypermodern-python) | Hypermodern Python Cookiecutter | ⭐ 1,891 | 2025-11-18 |
+| 1221 | [ipdrone](https://github.com/noob-hackers/ipdrone) | Track Location With Live Address And Accuracy In Termux | ⭐ 1,890 | 2025-11-17 |
+| 1222 | [fridaUiTools](https://github.com/dqzg12300/fridaUiTools) | frida工具的缝合怪 | ⭐ 1,890 | 2025-11-18 |
+| 1223 | [osxcollector](https://github.com/Yelp/osxcollector) | A forensic evidence collection & analysis toolkit for OS X | ⭐ 1,889 | 2025-10-29 |
+| 1224 | [tunix](https://github.com/google/tunix) | A JAX-native LLM Post-Training Library | ⭐ 1,889 | 2025-11-19 |
+| 1225 | [piano_transcription](https://github.com/bytedance/piano_transcription) | No description provided | ⭐ 1,888 | 2025-11-19 |
+| 1226 | [rendergit](https://github.com/karpathy/rendergit) | Render any git repo into a single static HTML page for humans or LLMs | ⭐ 1,887 | 2025-11-19 |
+| 1227 | [ConvNeXt-V2](https://github.com/facebookresearch/ConvNeXt-V2) | Code release for ConvNeXt V2 model | ⭐ 1,887 | 2025-11-19 |
+| 1228 | [CenterNet](https://github.com/Duankaiwen/CenterNet) | Codes for our paper "CenterNet: Keypoint Triplets for Object Detection" .  | ⭐ 1,886 | 2025-11-13 |
+| 1229 | [deep-translator](https://github.com/nidhaloff/deep-translator) | A flexible free and unlimited python tool to translate between different languages in a simple way using multiple translators. | ⭐ 1,884 | 2025-11-18 |
+| 1230 | [Memento](https://github.com/Agent-on-the-Fly/Memento) | Official Code of Memento: Fine-tuning LLM Agents without Fine-tuning LLMs | ⭐ 1,884 | 2025-11-19 |
+
+</details>
+
+
+## Machine Learning & AI
+
+| # | Repository | Description | Stars | Last Update |
+|---|------------|-------------|-------|-------------|
+| 1 | [free-programming-books](https://github.com/EbookFoundation/free-programming-books) | :books: Freely available programming books | ⭐ 377,099 | 2025-11-19 |
+| 2 | [AutoGPT](https://github.com/Significant-Gravitas/AutoGPT) | AutoGPT is the vision of accessible AI for everyone, to use and to build on. Our mission is to pr... | ⭐ 179,786 | 2025-11-19 |
+| 3 | [stable-diffusion-webui](https://github.com/AUTOMATIC1111/stable-diffusion-webui) | Stable Diffusion web UI | ⭐ 158,329 | 2025-11-19 |
+| 4 | [transformers](https://github.com/huggingface/transformers) | 🤗 Transformers: the model-definition framework for state-of-the-art machine learning models in te... | ⭐ 152,696 | 2025-11-19 |
+| 5 | [langflow](https://github.com/langflow-ai/langflow) | Langflow is a powerful tool for building and deploying AI-powered agents and workflows. | ⭐ 138,672 | 2025-11-19 |
+| 6 | [langchain](https://github.com/langchain-ai/langchain) | 🦜🔗 The platform for reliable agents. | ⭐ 119,998 | 2025-11-19 |
+| 7 | [pytorch](https://github.com/pytorch/pytorch) | Tensors and Dynamic neural networks in Python with strong GPU acceleration | ⭐ 95,200 | 2025-11-19 |
+| 8 | [ComfyUI](https://github.com/comfyanonymous/ComfyUI) | The most powerful and modular diffusion model GUI, api and backend with a graph/nodes interface. | ⭐ 93,958 | 2025-11-19 |
+| 9 | [awesome-llm-apps](https://github.com/Shubhamsaboo/awesome-llm-apps) | Collection of awesome LLM apps with AI Agents and RAG using OpenAI, Anthropic, Gemini and opensou... | ⭐ 78,903 | 2025-11-19 |
+| 10 | [models](https://github.com/tensorflow/models) | Models and examples built with TensorFlow | ⭐ 77,670 | 2025-11-19 |
+
+<details>
+<summary>Show 1119 more Machine Learning & AI repositories...</summary>
+
+| # | Repository | Description | Stars | Last Update |
+|---|------------|-------------|-------|-------------|
+| 11 | [funNLP](https://github.com/fighting41love/funNLP) | 中英文敏感词、语言检测、中外手机/电话归属地/运营商查询、名字推断性别、手机号抽取、身份证抽取、邮箱抽取、中日文人名库、中文缩写库、拆字词典、词汇情感值、停用词、反动词表、暴恐词表、繁简体转换、英文模拟中文发音、汪峰歌词生成器、职业名称词库、同义词库、反义词库、否定词库、汽车品牌词库、汽车零件词库、连续英文切割、各种中文词向量、公司名字大全、古诗词库、IT词库、财经词库、成语词库、地名词库、历史名人词库、诗词词库、医学词库、饮食词库、法律词库、汽车词库、动物词库、中文聊天语料、中文谣言数据、百度中文问答数据集、句子相似度匹配算法集合、bert资源、文本生成&摘要相关工具、cocoNLP信... | ⭐ 77,313 | 2025-11-19 |
+| 12 | [Deep-Live-Cam](https://github.com/hacksider/Deep-Live-Cam) | real time face swap and one-click video deepfake with only a single image | ⭐ 75,828 | 2025-11-19 |
+| 13 | [d2l-zh](https://github.com/d2l-ai/d2l-zh) | 《动手学深度学习》：面向中文读者、能运行、可讨论。中英文版被70多个国家的500多所大学用于教学。 | ⭐ 73,927 | 2025-11-19 |
+| 14 | [browser-use](https://github.com/browser-use/browser-use) | 🌐 Make websites accessible for AI agents. Automate tasks online with ease. | ⭐ 72,712 | 2025-11-19 |
+| 15 | [screenshot-to-code](https://github.com/abi/screenshot-to-code) | Drop in a screenshot and convert it to clean code (HTML/Tailwind/React/Vue) | ⭐ 71,197 | 2025-11-19 |
+| 16 | [awesome-machine-learning](https://github.com/josephmisiti/awesome-machine-learning) | A curated list of awesome Machine Learning frameworks, libraries and software. | ⭐ 70,640 | 2025-11-19 |
+| 17 | [ragflow](https://github.com/infiniflow/ragflow) | RAGFlow is a leading open-source Retrieval-Augmented Generation (RAG) engine that fuses cutting-edge RAG with Agent capabilities to create a superior context layer for LLMs | ⭐ 67,962 | 2025-11-19 |
+| 18 | [ansible](https://github.com/ansible/ansible) | Ansible is a radically simple IT automation platform that makes your applications and systems easier to deploy and maintain. Automate everything from code deployment to network configuration to cloud management, in a language that approaches plain English, using SSH, with no agents to install on ... | ⭐ 67,044 | 2025-11-19 |
+| 19 | [OpenHands](https://github.com/OpenHands/OpenHands) | 🙌 OpenHands: Code Less, Make More | ⭐ 65,082 | 2025-11-19 |
+| 20 | [annotated_deep_learning_paper_implementations](https://github.com/labmlai/annotated_deep_learning_paper_implementations) | 🧑‍🏫 60+ Implementations/tutorials of deep learning papers with side-by-side notes 📝; including transformers (original, xl, switch, feedback, vit, ...), optimizers (adam, adabelief, sophia, ...), gans(cyclegan, stylegan2, ...), 🎮 reinforcement learning (ppo, dqn), capsnet, distillation, ... 🧠 | ⭐ 64,359 | 2025-11-19 |
+| 21 | [PaddleOCR](https://github.com/PaddlePaddle/PaddleOCR) | Turn any PDF or image document into structured data for your AI. A powerful, lightweight OCR toolkit that bridges the gap between images/PDFs and LLMs. Supports 100+ languages. | ⭐ 64,267 | 2025-11-19 |
+| 22 | [scikit-learn](https://github.com/scikit-learn/scikit-learn) | scikit-learn: machine learning in Python | ⭐ 64,064 | 2025-11-19 |
+| 23 | [keras](https://github.com/keras-team/keras) | Deep Learning for humans | ⭐ 63,570 | 2025-11-19 |
+| 24 | [vllm](https://github.com/vllm-project/vllm) | A high-throughput and memory-efficient inference and serving engine for LLMs | ⭐ 63,429 | 2025-11-19 |
+| 25 | [LLaMA-Factory](https://github.com/hiyouga/LLaMA-Factory) | Unified Efficient Fine-Tuning of 100+ LLMs & VLMs (ACL 2024) | ⭐ 62,694 | 2025-11-19 |
+| 26 | [MetaGPT](https://github.com/FoundationAgents/MetaGPT) | 🌟 The Multi-Agent Framework: First AI Software Company, Towards Natural Language Programming | ⭐ 59,560 | 2025-11-19 |
+| 27 | [Real-Time-Voice-Cloning](https://github.com/CorentinJ/Real-Time-Voice-Cloning) | Clone a voice in 5 seconds to generate arbitrary speech in real-time | ⭐ 58,864 | 2025-11-19 |
+| 28 | [yolov5](https://github.com/ultralytics/yolov5) | YOLOv5 🚀 in PyTorch > ONNX > CoreML > TFLite | ⭐ 56,075 | 2025-11-19 |
+| 29 | [crawl4ai](https://github.com/unclecode/crawl4ai) | 🚀🤖 Crawl4AI: Open-source LLM Friendly Web Crawler & Scraper. Don't be shy, join here: https://discord.gg/jP8KfhDhyN | ⭐ 56,069 | 2025-11-19 |
+| 30 | [face_recognition](https://github.com/ageitgey/face_recognition) | The world's simplest facial recognition api for Python and the command line | ⭐ 55,771 | 2025-11-19 |
+| 31 | [gpt-engineer](https://github.com/AntonOsika/gpt-engineer) | CLI platform to experiment with codegen. Precursor to: https://lovable.dev | ⭐ 55,037 | 2025-11-18 |
+| 32 | [faceswap](https://github.com/deepfakes/faceswap) | Deepfakes Software For All | ⭐ 54,723 | 2025-11-19 |
+| 33 | [OpenBB](https://github.com/OpenBB-finance/OpenBB) | Financial data platform for analysts, quants and AI agents. | ⭐ 54,638 | 2025-11-19 |
+| 34 | [GPT-SoVITS](https://github.com/RVC-Boss/GPT-SoVITS) | 1 min voice data can also be used to train a good TTS model! (few shot voice cloning) | ⭐ 52,355 | 2025-11-19 |
+| 35 | [autogen](https://github.com/microsoft/autogen) | A programming framework for agentic AI | ⭐ 51,800 | 2025-11-19 |
+| 36 | [nanoGPT](https://github.com/karpathy/nanoGPT) | The simplest, fastest repository for training/finetuning medium-sized GPTs. | ⭐ 49,745 | 2025-11-19 |
+| 37 | [spec-kit](https://github.com/github/spec-kit) | 💫 Toolkit to help you get started with Spec-Driven Development | ⭐ 49,594 | 2025-11-19 |
+| 38 | [ultralytics](https://github.com/ultralytics/ultralytics) | Ultralytics YOLO 🚀 | ⭐ 48,849 | 2025-11-19 |
+| 39 | [unsloth](https://github.com/unslothai/unsloth) | Fine-tuning & Reinforcement Learning for LLMs. 🦥 Train OpenAI gpt-oss, DeepSeek-R1, Qwen3, Gemma 3, TTS 2x faster with 70% less VRAM. | ⭐ 48,431 | 2025-11-19 |
+| 40 | [MoneyPrinterTurbo](https://github.com/harry0703/MoneyPrinterTurbo) | 利用AI大模型，一键生成高清短视频 Generate short videos with one click using AI LLM. | ⭐ 47,824 | 2025-11-19 |
+| 41 | [text-generation-webui](https://github.com/oobabooga/text-generation-webui) | The definitive Web UI for local AI, with powerful features and easy setup. | ⭐ 45,417 | 2025-11-19 |
+| 42 | [llama_index](https://github.com/run-llama/llama_index) | LlamaIndex is the leading framework for building LLM-powered agents over your data. | ⭐ 45,305 | 2025-11-19 |
+| 43 | [docling](https://github.com/docling-project/docling) | Get your documents ready for gen AI | ⭐ 44,268 | 2025-11-19 |
+| 44 | [TTS](https://github.com/coqui-ai/TTS) | 🐸💬 - a deep learning toolkit for Text-to-Speech, battle-tested in research and production | ⭐ 43,511 | 2025-11-19 |
+| 45 | [mem0](https://github.com/mem0ai/mem0) | Universal memory layer for AI Agents | ⭐ 43,304 | 2025-11-19 |
+| 46 | [airflow](https://github.com/apache/airflow) | Apache Airflow - A platform to programmatically author, schedule, and monitor workflows | ⭐ 43,243 | 2025-11-19 |
+| 47 | [cursor-free-vip](https://github.com/yeongpin/cursor-free-vip) | [Support 0.49.x]（Reset Cursor AI MachineID & Bypass Higher Token Limit） Cursor Ai ，自动重置机器ID ， 免费升级使用Pro功能: You've reached your trial request limit. / Too many free trial accounts used on this machine. Please upgrade to pro. We have this limit in place to prevent abuse. Please let us know if you b... | ⭐ 42,645 | 2025-11-19 |
+| 48 | [ai-hedge-fund](https://github.com/virattt/ai-hedge-fund) | An AI Hedge Fund Team | ⭐ 42,371 | 2025-11-19 |
+| 49 | [streamlit](https://github.com/streamlit/streamlit) | Streamlit — A faster way to build and share data apps. | ⭐ 42,278 | 2025-11-19 |
+| 50 | [ailearning](https://github.com/apachecn/ailearning) | AiLearning：数据分析+机器学习实战+线性代数+PyTorch+NLTK+TF2 | ⭐ 41,733 | 2025-11-19 |
+| 51 | [ColossalAI](https://github.com/hpcaitech/ColossalAI) | Making large AI models cheaper, faster and more accessible | ⭐ 41,249 | 2025-11-19 |
+| 52 | [DeepSpeed](https://github.com/deepspeedai/DeepSpeed) | DeepSpeed is a deep learning optimization library that makes distributed training and inference easy, efficient, and effective. | ⭐ 40,735 | 2025-11-19 |
+| 53 | [crewAI](https://github.com/crewAIInc/crewAI) | Framework for orchestrating role-playing, autonomous AI agents. By fostering collaborative intelligence, CrewAI empowers agents to work together seamlessly, tackling complex tasks. | ⭐ 40,580 | 2025-11-19 |
+| 54 | [gradio](https://github.com/gradio-app/gradio) | Build and share delightful machine learning apps, all in Python. 🌟 Star to support our work! | ⭐ 40,561 | 2025-11-19 |
+| 55 | [ray](https://github.com/ray-project/ray) | Ray is an AI compute engine. Ray consists of a core distributed runtime and a set of AI Libraries for accelerating ML workloads. | ⭐ 39,900 | 2025-11-19 |
+| 56 | [chatgpt-on-wechat](https://github.com/zhayujie/chatgpt-on-wechat) | 基于大模型搭建的聊天机器人，同时支持 微信公众号、企业微信应用、飞书、钉钉 等接入，可选择ChatGPT/Claude/DeepSeek/文心一言/讯飞星火/通义千问/ Gemini/GLM-4/Kimi/LinkAI，能处理文本、语音和图片，访问操作系统和互联网，支持基于自有知识库进行定制企业智能客服。 | ⭐ 39,749 | 2025-11-19 |
+| 57 | [bert](https://github.com/google-research/bert) | TensorFlow code and pre-trained models for BERT | ⭐ 39,664 | 2025-11-19 |
+| 58 | [Deep-Learning-Papers-Reading-Roadmap](https://github.com/floodsung/Deep-Learning-Papers-Reading-Roadmap) | Deep Learning papers reading roadmap for anyone who are eager to learn this amazing tech! | ⭐ 39,365 | 2025-11-19 |
+| 59 | [FastChat](https://github.com/lm-sys/FastChat) | An open platform for training, serving, and evaluating large language models. Release repo for Vicuna and Chatbot Arena. | ⭐ 39,256 | 2025-11-19 |
+| 60 | [quivr](https://github.com/QuivrHQ/quivr) | Opiniated RAG for integrating GenAI in your apps 🧠   Focus on your product rather than the RAG. Easy integration in existing products with customisation!  Any LLM: GPT4, Groq, Llama. Any Vectorstore: PGVector, Faiss. Any Files. Anyway you want.  | ⭐ 38,624 | 2025-11-19 |
+| 61 | [aider](https://github.com/Aider-AI/aider) | aider is AI pair programming in your terminal | ⭐ 38,464 | 2025-11-19 |
+| 62 | [ChatTTS](https://github.com/2noise/ChatTTS) | A generative speech model for daily dialogue. | ⭐ 38,175 | 2025-11-19 |
+| 63 | [Open-Assistant](https://github.com/LAION-AI/Open-Assistant) | OpenAssistant is a chat-based assistant that understands tasks, can interact with third-party systems, and retrieve information dynamically to do so. | ⭐ 37,498 | 2025-11-18 |
+| 64 | [mindsdb](https://github.com/mindsdb/mindsdb) | Federated query engine for AI - The only MCP Server you'll ever need | ⭐ 37,348 | 2025-11-19 |
+| 65 | [GFPGAN](https://github.com/TencentARC/GFPGAN) | GFPGAN aims at developing Practical Algorithms for Real-world Face Restoration. | ⭐ 37,229 | 2025-11-19 |
+| 66 | [MockingBird](https://github.com/babysor/MockingBird) | 🚀AI拟声: 5秒内克隆您的声音并生成任意语音内容 Clone a voice in 5 seconds to generate arbitrary speech in real-time | ⭐ 36,772 | 2025-11-19 |
+| 67 | [Langchain-Chatchat](https://github.com/chatchat-space/Langchain-Chatchat) | Langchain-Chatchat（原Langchain-ChatGLM）基于 Langchain 与 ChatGLM, Qwen 与 Llama 等语言模型的 RAG 与 Agent 应用 \| Langchain-Chatchat (formerly langchain-ChatGLM), local knowledge based LLM (like ChatGLM, Qwen and Llama) RAG and Agent app with langchain  | ⭐ 36,588 | 2025-11-19 |
+| 68 | [copyparty](https://github.com/9001/copyparty) | Portable file server with accelerated resumable uploads, dedup, WebDAV, FTP, TFTP, zeroconf, media indexer, thumbnails++ all in one file, no deps | ⭐ 36,323 | 2025-11-19 |
+| 69 | [DragGAN](https://github.com/XingangPan/DragGAN) | Official Code for DragGAN (SIGGRAPH 2023) | ⭐ 35,987 | 2025-11-18 |
+| 70 | [supervision](https://github.com/roboflow/supervision) | We write your reusable computer vision tools. 💜 | ⭐ 35,932 | 2025-11-19 |
+| 71 | [pytorch-image-models](https://github.com/huggingface/pytorch-image-models) | The largest collection of PyTorch image encoders / backbones. Including train, eval, inference, export scripts, and pretrained weights -- ResNet, ResNeXT, EfficientNet, NFNet, Vision Transformer (ViT), MobileNetV4, MobileNet-V3 & V2, RegNet, DPN, CSPNet, Swin Transformer, MaxViT, CoAtNet, ConvNeX... | ⭐ 35,798 | 2025-11-19 |
+| 72 | [manim](https://github.com/ManimCommunity/manim) | A community-maintained Python framework for creating mathematical animations.  | ⭐ 35,625 | 2025-11-19 |
+| 73 | [agno](https://github.com/agno-agi/agno) | Multi-agent framework, runtime and control plane. Built for speed, privacy, and scale. | ⭐ 35,347 | 2025-11-19 |
+| 74 | [paperless-ngx](https://github.com/paperless-ngx/paperless-ngx) | A community-supported supercharged document management system: scan, index and archive all your documents | ⭐ 34,320 | 2025-11-19 |
+| 75 | [minimind](https://github.com/jingyaogong/minimind) | 🚀🚀 「大模型」2小时完全从0训练26M的小参数GPT！🌏 Train a 26M-parameter GPT from scratch in just 2h! | ⭐ 33,976 | 2025-11-19 |
+| 76 | [qlib](https://github.com/microsoft/qlib) | Qlib is an AI-oriented Quant investment platform that aims to use AI tech to empower Quant Research, from exploring ideas to implementing productions. Qlib supports diverse ML modeling paradigms, including supervised learning, market dynamics modeling, and RL, and is now equipped with https://git... | ⭐ 33,846 | 2025-11-19 |
+| 77 | [gpt-pilot](https://github.com/Pythagora-io/gpt-pilot) | The first real AI developer | ⭐ 33,638 | 2025-11-18 |
+| 78 | [Real-ESRGAN](https://github.com/xinntao/Real-ESRGAN) | Real-ESRGAN aims at developing Practical Algorithms for General Image/Video Restoration. | ⭐ 33,225 | 2025-11-19 |
+| 79 | [Retrieval-based-Voice-Conversion-WebUI](https://github.com/RVC-Project/Retrieval-based-Voice-Conversion-WebUI) | Easily train a good VC model with voice data <= 10 mins! | ⭐ 32,977 | 2025-11-19 |
+| 80 | [spaCy](https://github.com/explosion/spaCy) | 💫 Industrial-strength Natural Language Processing (NLP) in Python | ⭐ 32,837 | 2025-11-18 |
+| 81 | [certbot](https://github.com/certbot/certbot) | Certbot is EFF's tool to obtain certs from Let's Encrypt and (optionally) auto-enable HTTPS on your server.  It can also act as a client for any other CA that uses the ACME protocol. | ⭐ 32,615 | 2025-11-19 |
+| 82 | [exo](https://github.com/exo-explore/exo) | Run your own AI cluster at home with everyday devices 📱💻 🖥️⌚ | ⭐ 32,465 | 2025-11-19 |
+| 83 | [mmdetection](https://github.com/open-mmlab/mmdetection) | OpenMMLab Detection Toolbox and Benchmark | ⭐ 32,022 | 2025-11-19 |
+| 84 | [fairseq](https://github.com/facebookresearch/fairseq) | Facebook AI Research Sequence-to-Sequence Toolkit written in Python. | ⭐ 31,952 | 2025-11-19 |
+| 85 | [pytorch-tutorial](https://github.com/yunjey/pytorch-tutorial) | PyTorch Tutorial for Deep Learning Researchers | ⭐ 31,933 | 2025-11-19 |
+| 86 | [diffusers](https://github.com/huggingface/diffusers) | 🤗 Diffusers: State-of-the-art diffusion models for image, video, and audio generation in PyTorch. | ⭐ 31,665 | 2025-11-19 |
+| 87 | [khoj](https://github.com/khoj-ai/khoj) | Your AI second brain. Self-hostable. Get answers from the web or your docs. Build custom agents, schedule automations, do deep research. Turn any online or local LLM into your personal, autonomous AI (gpt, claude, gemini, llama, qwen, mistral). Get started - free. | ⭐ 31,604 | 2025-11-19 |
+| 88 | [litellm](https://github.com/BerriAI/litellm) | Python SDK, Proxy Server (AI Gateway) to call 100+ LLM APIs in OpenAI (or native) format, with cost tracking, guardrails, loadbalancing and logging. [Bedrock, Azure, OpenAI, VertexAI, Cohere, Anthropic, Sagemaker, HuggingFace, VLLM, NVIDIA NIM] | ⭐ 31,289 | 2025-11-19 |
+| 89 | [tqdm](https://github.com/tqdm/tqdm) | :zap: A Fast, Extensible Progress Bar for Python and CLI | ⭐ 30,677 | 2025-11-19 |
+| 90 | [tinygrad](https://github.com/tinygrad/tinygrad) | You like pytorch? You like micrograd? You love tinygrad! ❤️  | ⭐ 30,631 | 2025-11-19 |
+| 91 | [pytorch-lightning](https://github.com/Lightning-AI/pytorch-lightning) | Pretrain, finetune ANY AI model of ANY size on 1 or 10,000+ GPUs with zero code changes. | ⭐ 30,467 | 2025-11-19 |
+| 92 | [roop](https://github.com/s0md3v/roop) | one-click face swap | ⭐ 30,370 | 2025-11-19 |
+| 93 | [stanford_alpaca](https://github.com/tatsu-lab/stanford_alpaca) | Code and documentation to train Stanford's Alpaca models, and generate the data. | ⭐ 30,222 | 2025-11-19 |
+| 94 | [DeepFaceLive](https://github.com/iperov/DeepFaceLive) | Real-time face swap for PC streaming or video calls | ⭐ 30,114 | 2025-11-19 |
+| 95 | [PDFMathTranslate](https://github.com/PDFMathTranslate/PDFMathTranslate) | [EMNLP 2025 Demo] PDF scientific paper translation with preserved formats - 基于 AI 完整保留排版的 PDF 文档全文双语翻译，支持 Google/DeepL/Ollama/OpenAI 等服务，提供 CLI/GUI/MCP/Docker/Zotero | ⭐ 29,930 | 2025-11-19 |
+| 96 | [openai-python](https://github.com/openai/openai-python) | The official Python library for the OpenAI API | ⭐ 29,324 | 2025-11-19 |
+| 97 | [ML-From-Scratch](https://github.com/eriklindernoren/ML-From-Scratch) | Machine Learning From Scratch. Bare bones NumPy implementations of machine learning models and algorithms with a focus on accessibility. Aims to cover everything from linear regression to deep learning. | ⭐ 29,213 | 2025-11-19 |
+| 98 | [Jobs_Applier_AI_Agent_AIHawk](https://github.com/feder-cr/Jobs_Applier_AI_Agent_AIHawk) | AIHawk aims to easy job hunt process by automating the job application process. Utilizing artificial intelligence, it enables users to apply for multiple jobs in a tailored way. | ⭐ 29,071 | 2025-11-19 |
+| 99 | [data-science-ipython-notebooks](https://github.com/donnemartin/data-science-ipython-notebooks) | Data science Python notebooks: Deep learning (TensorFlow, Theano, Caffe, Keras), scikit-learn, Kaggle, big data (Spark, Hadoop MapReduce, HDFS), matplotlib, pandas, NumPy, SciPy, Python essentials, AWS, and various command lines. | ⭐ 28,690 | 2025-11-19 |
+| 100 | [linkedin-skill-assessments-quizzes](https://github.com/Ebazhanov/linkedin-skill-assessments-quizzes) | Full reference of LinkedIn answers 2024 for skill assessments (aws-lambda, rest-api, javascript, react, git, html, jquery, mongodb, java, Go, python, machine-learning, power-point) linkedin excel test lösungen, linkedin machine learning test LinkedIn test questions and answers  | ⭐ 28,665 | 2025-11-18 |
+| 101 | [EasyOCR](https://github.com/JaidedAI/EasyOCR) | Ready-to-use OCR with 80+ supported languages and all popular writing scripts including Latin, Chinese, Arabic, Devanagari, Cyrillic and etc. | ⭐ 28,402 | 2025-11-19 |
+| 102 | [so-vits-svc](https://github.com/svc-develop-team/so-vits-svc) | SoftVC VITS Singing Voice Conversion | ⭐ 27,778 | 2025-11-19 |
+| 103 | [spleeter](https://github.com/deezer/spleeter) | Deezer source separation library including pretrained models. | ⭐ 27,776 | 2025-11-19 |
+| 104 | [Genesis](https://github.com/Genesis-Embodied-AI/Genesis) | A generative world for general-purpose robotics & embodied AI learning. | ⭐ 27,646 | 2025-11-19 |
+| 105 | [d2l-en](https://github.com/d2l-ai/d2l-en) | Interactive deep learning book with multi-framework code, math, and discussions. Adopted at 500 universities from 70 countries including Stanford, MIT, Harvard, and Cambridge. | ⭐ 27,365 | 2025-11-19 |
+| 106 | [locust](https://github.com/locustio/locust) | Write scalable load tests in plain Python 🚗💨 | ⭐ 27,093 | 2025-11-19 |
+| 107 | [insightface](https://github.com/deepinsight/insightface) | State-of-the-art 2D and 3D Face Analysis Project | ⭐ 27,061 | 2025-11-19 |
+| 108 | [generative-models](https://github.com/Stability-AI/generative-models) | Generative Models by Stability AI | ⭐ 26,614 | 2025-11-19 |
+| 109 | [Detectron](https://github.com/facebookresearch/Detectron) | FAIR's research platform for object detection research, implementing popular algorithms like Mask R-CNN and RetinaNet. | ⭐ 26,394 | 2025-11-19 |
+| 110 | [facefusion](https://github.com/facefusion/facefusion) | Industry leading face manipulation platform | ⭐ 25,847 | 2025-11-19 |
+| 111 | [deep-learning-for-image-processing](https://github.com/WZMIAOMIAO/deep-learning-for-image-processing) | deep learning for image processing including classification and object-detection etc. | ⭐ 25,768 | 2025-11-19 |
+| 112 | [Mask_RCNN](https://github.com/matterport/Mask_RCNN) | Mask R-CNN for object detection and instance segmentation on Keras and TensorFlow | ⭐ 25,423 | 2025-11-19 |
+| 113 | [pytorch-CycleGAN-and-pix2pix](https://github.com/junyanz/pytorch-CycleGAN-and-pix2pix) | Image-to-Image Translation in PyTorch | ⭐ 24,703 | 2025-11-19 |
+| 114 | [labelImg](https://github.com/HumanSignal/labelImg) | LabelImg is now part of the Label Studio community. The popular image annotation tool created by Tzutalin is no longer actively being developed, but you can check out Label Studio, the open source data labeling tool for images, text, hypertext, audio, video and time-series data. | ⭐ 24,487 | 2025-11-19 |
+| 115 | [vit-pytorch](https://github.com/lucidrains/vit-pytorch) | Implementation of Vision Transformer, a simple way to achieve SOTA in vision classification with only a single transformer encoder, in Pytorch | ⭐ 24,467 | 2025-11-19 |
+| 116 | [JARVIS](https://github.com/microsoft/JARVIS) | JARVIS, a system to connect LLMs with ML community. Paper: https://arxiv.org/pdf/2303.17580.pdf | ⭐ 24,450 | 2025-11-19 |
+| 117 | [mihomo](https://github.com/MetaCubeX/mihomo) | A simple Python Pydantic model for Honkai: Star Rail parsed data from the Mihomo API. | ⭐ 24,414 | 2025-11-19 |
+| 118 | [gpt-researcher](https://github.com/assafelovic/gpt-researcher) | An LLM agent that conducts deep research (local and web) on any given topic and generates a long report with citations. | ⭐ 24,191 | 2025-11-19 |
+| 119 | [Resume-Matcher](https://github.com/srbhr/Resume-Matcher) | Improve your resumes with Resume Matcher. Get insights, keyword suggestions and tune your resumes to job descriptions.  | ⭐ 23,915 | 2025-11-19 |
+| 120 | [agenticSeek](https://github.com/Fosowl/agenticSeek) | Fully Local Manus AI. No APIs, No $200 monthly bills. Enjoy an autonomous agent that thinks, browses the web, and code for the sole cost of electricity. 🔔 Official updates only via twitter @Martin993886460 (Beware of fake account) | ⭐ 23,700 | 2025-11-19 |
+| 121 | [examples](https://github.com/pytorch/examples) | A set of examples around pytorch in Vision, Text, Reinforcement Learning, etc. | ⭐ 23,559 | 2025-11-19 |
+| 122 | [pytorch_geometric](https://github.com/pyg-team/pytorch_geometric) | Graph Neural Network Library for PyTorch | ⭐ 23,157 | 2025-11-19 |
+| 123 | [mlflow](https://github.com/mlflow/mlflow) | The open source developer platform to build AI agents and models with confidence. Enhance your AI applications with end-to-end tracking, observability, and evaluations, all in one integrated platform. | ⭐ 22,990 | 2025-11-19 |
+| 124 | [NLP-progress](https://github.com/sebastianruder/NLP-progress) | Repository to track the progress in Natural Language Processing (NLP), including the datasets and the current state-of-the-art for the most common NLP tasks. | ⭐ 22,962 | 2025-11-19 |
+| 125 | [minGPT](https://github.com/karpathy/minGPT) | A minimal PyTorch re-implementation of the OpenAI GPT (Generative Pretrained Transformer) training | ⭐ 22,934 | 2025-11-19 |
+| 126 | [pandas-ai](https://github.com/sinaptik-ai/pandas-ai) | Chat with your database or your datalake (SQL, CSV, parquet). PandasAI makes data analysis conversational using LLMs and RAG. | ⭐ 22,598 | 2025-11-19 |
+| 127 | [ultimatevocalremovergui](https://github.com/Anjok07/ultimatevocalremovergui) |  GUI for a Vocal Remover that uses Deep Neural Networks. | ⭐ 22,466 | 2025-11-19 |
+| 128 | [IOPaint](https://github.com/Sanster/IOPaint) | Image inpainting tool powered by SOTA AI Model. Remove any unwanted object, defect, people from your pictures or erase and replace(powered by stable diffusion) any thing on your pictures. | ⭐ 22,358 | 2025-11-19 |
+| 129 | [unilm](https://github.com/microsoft/unilm) | Large-scale Self-supervised Pre-training Across Tasks, Languages, and Modalities | ⭐ 21,837 | 2025-11-19 |
+| 130 | [Scrapegraph-ai](https://github.com/ScrapeGraphAI/Scrapegraph-ai) | Python scraper based on AI | ⭐ 21,817 | 2025-11-19 |
+| 131 | [serve](https://github.com/jina-ai/serve) | ☁️ Build multimodal AI applications with cloud-native stack | ⭐ 21,787 | 2025-11-19 |
+| 132 | [vanna](https://github.com/vanna-ai/vanna) | 🤖 Chat with your SQL database 📊. Accurate Text-to-SQL Generation via LLMs using Agentic Retrieval 🔄. | ⭐ 21,651 | 2025-11-19 |
+| 133 | [recommenders](https://github.com/recommenders-team/recommenders) | Best Practices on Recommendation Systems | ⭐ 21,147 | 2025-11-19 |
+| 134 | [deepface](https://github.com/serengil/deepface) | A Lightweight Face Recognition and Facial Attribute Analysis (Age, Gender, Emotion and Race) Library for Python | ⭐ 21,078 | 2025-11-19 |
+| 135 | [datasets](https://github.com/huggingface/datasets) | 🤗 The largest hub of ready-to-use datasets for AI models with fast, easy-to-use and efficient data manipulation tools | ⭐ 20,870 | 2025-11-19 |
+| 136 | [rasa](https://github.com/RasaHQ/rasa) | 💬   Open source machine learning framework to automate text- and voice-based conversations: NLU, dialogue management, connect to Slack, Facebook, and more - Create chatbots and voice assistants | ⭐ 20,857 | 2025-11-19 |
+| 137 | [maple-font](https://github.com/subframe7536/maple-font) | Maple Mono: Open source monospace font with round corner, ligatures and Nerd-Font icons for IDE and terminal, fine-grained customization options. 带连字和控制台图标的圆角等宽字体，中英文宽度完美2:1，细粒度的自定义选项 | ⭐ 20,761 | 2025-11-19 |
+| 138 | [swarm](https://github.com/openai/swarm) | Educational framework exploring ergonomic, lightweight multi-agent orchestration. Managed by OpenAI Solution team. | ⭐ 20,620 | 2025-11-19 |
+| 139 | [graphiti](https://github.com/getzep/graphiti) | Build Real-Time Knowledge Graphs for AI Agents | ⭐ 20,286 | 2025-11-19 |
+| 140 | [sglang](https://github.com/sgl-project/sglang) | SGLang is a fast serving framework for large language models and vision language models. | ⭐ 20,251 | 2025-11-19 |
+| 141 | [Ciphey](https://github.com/bee-san/Ciphey) | ⚡ Automatically decrypt encryptions without knowing the key or cipher, decode encodings, and crack hashes ⚡ | ⭐ 20,187 | 2025-11-19 |
+| 142 | [HivisionIDPhotos](https://github.com/Zeyi-Lin/HivisionIDPhotos) | ⚡️HivisionIDPhotos: a lightweight and efficient AI ID photos tools. 一个轻量级的AI证件照制作算法。 | ⭐ 20,183 | 2025-11-19 |
+| 143 | [peft](https://github.com/huggingface/peft) | 🤗 PEFT: State-of-the-art Parameter-Efficient Fine-Tuning. | ⭐ 20,078 | 2025-11-19 |
+| 144 | [airbyte](https://github.com/airbytehq/airbyte) | The leading data integration platform for ETL / ELT data pipelines from APIs, databases & files to data warehouses, data lakes & data lakehouses. Both self-hosted and Cloud-hosted. | ⭐ 20,057 | 2025-11-19 |
+| 145 | [onnx](https://github.com/onnx/onnx) | Open standard for machine learning interoperability | ⭐ 19,901 | 2025-11-19 |
+| 146 | [wagtail](https://github.com/wagtail/wagtail) | A Django content management system focused on flexibility and user experience | ⭐ 19,841 | 2025-11-18 |
+| 147 | [Qwen](https://github.com/QwenLM/Qwen) | The official repo of Qwen (通义千问) chat & pretrained large language model proposed by Alibaba Cloud. | ⭐ 19,745 | 2025-11-19 |
+| 148 | [nginx-proxy](https://github.com/nginx-proxy/nginx-proxy) | Automated nginx proxy for Docker containers using docker-gen | ⭐ 19,654 | 2025-11-18 |
+| 149 | [TrendRadar](https://github.com/sansan0/TrendRadar) | 🎯 告别信息过载，AI 助你看懂新闻资讯热点，简单的舆情监控分析 - 多平台热点聚合+基于 MCP 的AI分析工具。监控35个平台（抖音、知乎、B站、华尔街见闻、财联社等），智能筛选+自动推送+AI对话分析（用自然语言深度挖掘新闻：趋势追踪、情感分析、相似检索等13种工具）。支持企业微信/飞书/钉钉/Telegram/邮件/ntfy推送，30秒网页部署，1分钟手机通知，无需编程。支持Docker部署⭐ 让算法为你服务，用AI理解热点 | ⭐ 19,633 | 2025-11-19 |
+| 150 | [lerobot](https://github.com/huggingface/lerobot) | 🤗 LeRobot: Making AI for Robotics more accessible with end-to-end learning | ⭐ 19,482 | 2025-11-19 |
+| 151 | [python-spider](https://github.com/Jack-Cherish/python-spider) | :rainbow:Python3网络爬虫实战：淘宝、京东、网易云、B站、12306、抖音、笔趣阁、漫画小说下载、音乐电影下载等 | ⭐ 19,298 | 2025-11-19 |
+| 152 | [gpt-oss](https://github.com/openai/gpt-oss) | gpt-oss-120b and gpt-oss-20b are two open-weight language models by OpenAI | ⭐ 19,235 | 2025-11-19 |
+| 153 | [letta](https://github.com/letta-ai/letta) | Letta is the platform for building stateful agents: open AI with advanced memory that can learn and self-improve over time. | ⭐ 19,212 | 2025-11-19 |
+| 154 | [faster-whisper](https://github.com/SYSTRAN/faster-whisper) | Faster Whisper transcription with CTranslate2 | ⭐ 19,107 | 2025-11-19 |
+| 155 | [taipy](https://github.com/Avaiga/taipy) | Turns Data and AI algorithms into production-ready web applications in no time. | ⭐ 18,890 | 2025-11-19 |
+| 156 | [dia](https://github.com/nari-labs/dia) | A TTS model capable of generating ultra-realistic dialogue in one pass. | ⭐ 18,840 | 2025-11-19 |
+| 157 | [DeepFaceLab](https://github.com/iperov/DeepFaceLab) | DeepFaceLab is the leading software for creating deepfakes. | ⭐ 18,797 | 2025-11-17 |
+| 158 | [skyvern](https://github.com/Skyvern-AI/skyvern) | Automate browser based workflows with AI | ⭐ 18,378 | 2025-11-19 |
+| 159 | [owl](https://github.com/camel-ai/owl) | 🦉 OWL: Optimized Workforce Learning for General Multi-Agent Assistance in Real-World Task Automation | ⭐ 18,337 | 2025-11-19 |
+| 160 | [deer-flow](https://github.com/bytedance/deer-flow) | DeerFlow is a community-driven Deep Research framework, combining language models with tools like web search, crawling, and Python execution, while contributing back to the open-source community. | ⭐ 18,160 | 2025-11-19 |
+| 161 | [maigret](https://github.com/soxoj/maigret) | 🕵️‍♂️ Collect a dossier on a person by username from thousands of sites | ⭐ 17,943 | 2025-11-19 |
+| 162 | [SWE-agent](https://github.com/SWE-agent/SWE-agent) | SWE-agent takes a GitHub issue and tries to automatically fix it, using your LM of choice. It can also be employed for offensive cybersecurity or competitive coding challenges. [NeurIPS 2024]  | ⭐ 17,801 | 2025-11-19 |
+| 163 | [CodeFormer](https://github.com/sczhou/CodeFormer) | [NeurIPS 2022] Towards Robust Blind Face Restoration with Codebook Lookup Transformer | ⭐ 17,649 | 2025-11-19 |
+| 164 | [DB-GPT](https://github.com/eosphoros-ai/DB-GPT) | AI Native Data App Development framework with AWEL(Agentic Workflow Expression Language) and Agents | ⭐ 17,642 | 2025-11-19 |
+| 165 | [learn-python](https://github.com/trekhleb/learn-python) | 📚 Playground and cheatsheet for learning Python. Collection of Python scripts that are split by topics and contain code examples with explanations. | ⭐ 17,454 | 2025-11-18 |
+| 166 | [openai-agents-python](https://github.com/openai/openai-agents-python) | A lightweight, powerful framework for multi-agent workflows | ⭐ 17,391 | 2025-11-19 |
+| 167 | [DocsGPT](https://github.com/arc53/DocsGPT) | Private AI platform for agents, assistants and enterprise search. Built-in Agent Builder, Deep research, Document analysis, Multi-model support, and API connectivity for agents. | ⭐ 17,378 | 2025-11-19 |
+| 168 | [PyTorch-GAN](https://github.com/eriklindernoren/PyTorch-GAN) | PyTorch implementations of Generative Adversarial Networks. | ⭐ 17,334 | 2025-11-18 |
+| 169 | [vision](https://github.com/pytorch/vision) | Datasets, Transforms and Models specific to Computer Vision | ⭐ 17,321 | 2025-11-18 |
+| 170 | [LivePortrait](https://github.com/KlingTeam/LivePortrait) | Bring portraits to life! | ⭐ 17,315 | 2025-11-19 |
+| 171 | [marimo](https://github.com/marimo-team/marimo) | A reactive notebook for Python — run reproducible experiments, query with SQL, execute as a script, deploy as an app, and version with git. Stored as pure Python. All in a modern, AI-native editor. | ⭐ 17,291 | 2025-11-19 |
+| 172 | [CosyVoice](https://github.com/FunAudioLLM/CosyVoice) | Multi-lingual large voice generation model, providing inference, training and deployment full-stack ability. | ⭐ 17,291 | 2025-11-19 |
+| 173 | [DeepResearch](https://github.com/Alibaba-NLP/DeepResearch) | Tongyi Deep Research, the Leading Open-source Deep Research Agent | ⭐ 17,244 | 2025-11-19 |
+| 174 | [neural-networks-and-deep-learning](https://github.com/mnielsen/neural-networks-and-deep-learning) | Code samples for my book "Neural Networks and Deep Learning" | ⭐ 17,213 | 2025-11-19 |
+| 175 | [kirara-ai](https://github.com/lss233/kirara-ai) | 🤖 可 DIY 的 多模态 AI 聊天机器人 \| 🚀 快速接入 微信、 QQ、Telegram、等聊天平台 \| 🦈支持DeepSeek、Grok、Claude、Ollama、Gemini、OpenAI \| 工作流系统、网页搜索、AI画图、人设调教、虚拟女仆、语音对话 \|  | ⭐ 17,185 | 2025-11-19 |
+| 176 | [SuperAGI](https://github.com/TransformerOptimus/SuperAGI) | <⚡️> SuperAGI - A dev-first open source autonomous AI agent framework. Enabling developers to build, manage & run useful autonomous agents quickly and reliably. | ⭐ 16,875 | 2025-11-18 |
+| 177 | [tensor2tensor](https://github.com/tensorflow/tensor2tensor) | Library of deep learning models and datasets designed to make deep learning more accessible and accelerate ML research. | ⭐ 16,729 | 2025-11-19 |
+| 178 | [ipython](https://github.com/ipython/ipython) | Official repository for IPython itself. Other repos in the IPython organization contain things like the website, documentation builds, etc. | ⭐ 16,614 | 2025-11-18 |
+| 179 | [tiktoken](https://github.com/openai/tiktoken) | tiktoken is a fast BPE tokeniser for use with OpenAI's models. | ⭐ 16,595 | 2025-11-19 |
+| 180 | [PySnooper](https://github.com/cool-RR/PySnooper) | Never use print for debugging again | ⭐ 16,583 | 2025-11-18 |
+| 181 | [baselines](https://github.com/openai/baselines) | OpenAI Baselines: high-quality implementations of reinforcement learning algorithms | ⭐ 16,554 | 2025-11-19 |
+| 182 | [trl](https://github.com/huggingface/trl) | Train transformer language models with reinforcement learning. | ⭐ 16,335 | 2025-11-19 |
+| 183 | [gensim](https://github.com/piskvorky/gensim) | Topic Modelling for Humans | ⭐ 16,270 | 2025-11-19 |
+| 184 | [numpy-ml](https://github.com/ddbourgin/numpy-ml) | Machine learning, in numpy | ⭐ 16,192 | 2025-11-17 |
+| 185 | [serena](https://github.com/oraios/serena) | A powerful coding agent toolkit providing semantic retrieval and editing capabilities (MCP server & other integrations) | ⭐ 16,163 | 2025-11-19 |
+| 186 | [NeMo](https://github.com/NVIDIA-NeMo/NeMo) | A scalable generative AI framework built for researchers and developers working on Large Language Models, Multimodal, and Speech AI (Automatic Speech Recognition and Text-to-Speech) | ⭐ 16,119 | 2025-11-18 |
+| 187 | [aiohttp](https://github.com/aio-libs/aiohttp) | Asynchronous HTTP client/server framework for asyncio and Python | ⭐ 16,097 | 2025-11-18 |
+| 188 | [RagaAI-Catalyst](https://github.com/raga-ai-hub/RagaAI-Catalyst) | Python SDK for Agent AI Observability, Monitoring and Evaluation Framework. Includes features like agent, llm and tools tracing, debugging multi-agentic system, self-hosted dashboard and advanced analytics with timeline and execution graph view  | ⭐ 16,065 | 2025-11-18 |
+| 189 | [fail2ban](https://github.com/fail2ban/fail2ban) | Daemon to ban hosts that cause multiple authentication errors | ⭐ 15,997 | 2025-11-19 |
+| 190 | [olmocr](https://github.com/allenai/olmocr) | Toolkit for linearizing PDFs for LLM datasets/training | ⭐ 15,989 | 2025-11-19 |
+| 191 | [LaTeX-OCR](https://github.com/lukas-blecher/LaTeX-OCR) | pix2tex: Using a ViT to convert images of equations into LaTeX code. | ⭐ 15,957 | 2025-11-19 |
+| 192 | [onyx](https://github.com/onyx-dot-app/onyx) | Open Source AI Platform - AI Chat with advanced features that works with every LLM | ⭐ 15,826 | 2025-11-19 |
+| 193 | [ml-engineering](https://github.com/stas00/ml-engineering) | Machine Learning Engineering Open Book | ⭐ 15,775 | 2025-11-19 |
+| 194 | [buzz](https://github.com/chidiwilliams/buzz) | Buzz transcribes and translates audio offline on your personal computer. Powered by OpenAI's Whisper. | ⭐ 15,663 | 2025-11-19 |
+| 195 | [Bringing-Old-Photos-Back-to-Life](https://github.com/microsoft/Bringing-Old-Photos-Back-to-Life) | Bringing Old Photo Back to Life (CVPR 2020 oral) | ⭐ 15,644 | 2025-11-19 |
+| 196 | [abu](https://github.com/bbfamily/abu) | 阿布量化交易系统(股票，期权，期货，比特币，机器学习) 基于python的开源量化交易，量化投资架构 | ⭐ 15,363 | 2025-11-19 |
+| 197 | [VideoLingo](https://github.com/Huanshere/VideoLingo) | Netflix-level subtitle cutting, translation, alignment, and even dubbing - one-click fully automated AI video subtitle team \| Netflix级字幕切割、翻译、对齐、甚至加上配音，一键全自动视频搬运AI字幕组 | ⭐ 15,277 | 2025-11-19 |
+| 198 | [adk-python](https://github.com/google/adk-python) | An open-source, code-first Python toolkit for building, evaluating, and deploying sophisticated AI agents with flexibility and control. | ⭐ 15,277 | 2025-11-19 |
+| 199 | [labelme](https://github.com/wkentaro/labelme) | Image Polygonal Annotation with Python (polygon, rectangle, circle, line, point and image-level flag annotation). | ⭐ 15,270 | 2025-11-19 |
+| 200 | [web-ui](https://github.com/browser-use/web-ui) | 🖥️ Run AI Agent in your browser. | ⭐ 15,204 | 2025-11-19 |
+| 201 | [albumentations](https://github.com/albumentations-team/albumentations) | Fast and flexible image augmentation library. Paper about the library: https://www.mdpi.com/2078-2489/11/2/125 | ⭐ 15,197 | 2025-11-16 |
+| 202 | [dvc](https://github.com/iterative/dvc) | 🦉 Data Versioning and ML Experiments | ⭐ 15,108 | 2025-11-18 |
+| 203 | [mailinabox](https://github.com/mail-in-a-box/mailinabox) | Mail-in-a-Box helps individuals take back control of their email by defining a one-click, easy-to-deploy SMTP+everything else server: a mail server in a box. | ⭐ 15,046 | 2025-11-19 |
+| 204 | [theHarvester](https://github.com/laramies/theHarvester) | E-mails, subdomains and names Harvester - OSINT  | ⭐ 14,999 | 2025-11-19 |
+| 205 | [camel](https://github.com/camel-ai/camel) | 🐫 CAMEL: The first and the best multi-agent framework. Finding the Scaling Law of Agents. https://www.camel-ai.org | ⭐ 14,836 | 2025-11-19 |
+| 206 | [cvat](https://github.com/cvat-ai/cvat) | Annotate better with CVAT, the industry-leading data engine for machine learning. Used and trusted by teams at any scale, for data of any scale. | ⭐ 14,773 | 2025-11-19 |
+| 207 | [imgaug](https://github.com/aleju/imgaug) | Image augmentation for machine learning experiments. | ⭐ 14,705 | 2025-11-19 |
+| 208 | [the-gan-zoo](https://github.com/hindupuravinash/the-gan-zoo) | A list of all named GANs! | ⭐ 14,663 | 2025-11-19 |
+| 209 | [horovod](https://github.com/horovod/horovod) | Distributed training framework for TensorFlow, Keras, PyTorch, and Apache MXNet. | ⭐ 14,631 | 2025-11-17 |
+| 210 | [Second-Me](https://github.com/mindverse/Second-Me) | Train your AI self, amplify you, bridge the world | ⭐ 14,611 | 2025-11-19 |
+| 211 | [pre-commit](https://github.com/pre-commit/pre-commit) | A framework for managing and maintaining multi-language pre-commit hooks. | ⭐ 14,602 | 2025-11-19 |
+| 212 | [ChatterBot](https://github.com/gunthercox/ChatterBot) | ChatterBot is a machine learning, conversational dialog engine for creating chat bots | ⭐ 14,452 | 2025-11-18 |
+| 213 | [reinforcement-learning-an-introduction](https://github.com/ShangtongZhang/reinforcement-learning-an-introduction) | Python Implementation of Reinforcement Learning: An Introduction | ⭐ 14,412 | 2025-11-18 |
+| 214 | [nltk](https://github.com/nltk/nltk) | NLTK Source | ⭐ 14,399 | 2025-11-18 |
+| 215 | [stylegan](https://github.com/NVlabs/stylegan) | StyleGAN - Official TensorFlow Implementation | ⭐ 14,397 | 2025-11-18 |
+| 216 | [flair](https://github.com/flairNLP/flair) | A very simple framework for state-of-the-art Natural Language Processing (NLP) | ⭐ 14,322 | 2025-11-19 |
+| 217 | [beets](https://github.com/beetbox/beets) | music library manager and MusicBrainz tagger | ⭐ 14,305 | 2025-11-19 |
+| 218 | [nni](https://github.com/microsoft/nni) | An open source AutoML toolkit for automate machine learning lifecycle, including feature engineering, neural architecture search, model compression and hyper-parameter tuning. | ⭐ 14,292 | 2025-11-17 |
+| 219 | [facenet](https://github.com/davidsandberg/facenet) | Face recognition using Tensorflow | ⭐ 14,242 | 2025-11-18 |
+| 220 | [ivy](https://github.com/ivy-llc/ivy) | Convert Machine Learning Code Between Frameworks | ⭐ 14,233 | 2025-11-17 |
+| 221 | [Megatron-LM](https://github.com/NVIDIA/Megatron-LM) | Ongoing research training transformer models at scale | ⭐ 14,230 | 2025-11-19 |
+| 222 | [scipy](https://github.com/scipy/scipy) | SciPy library main repository | ⭐ 14,199 | 2025-11-19 |
+| 223 | [transferlearning](https://github.com/jindongwang/transferlearning) | Transfer learning / domain adaptation / domain generalization / multi-task learning etc. Papers, codes, datasets, applications, tutorials.-迁移学习 | ⭐ 14,161 | 2025-11-19 |
+| 224 | [RWKV-LM](https://github.com/BlinkDL/RWKV-LM) | RWKV (pronounced RwaKuv) is an RNN with great LLM performance, which can also be directly trained like a GPT transformer (parallelizable). We are at RWKV-7 "Goose". So it's combining the best of RNN and transformer - great performance, linear time, constant space (no kv-cache), fast training, inf... | ⭐ 14,148 | 2025-11-18 |
+| 225 | [dgl](https://github.com/dmlc/dgl) | Python package built to ease deep learning on graph, on top of existing DL frameworks. | ⭐ 14,141 | 2025-11-18 |
+| 226 | [LangBot](https://github.com/langbot-app/LangBot) | 🤩 Easy-to-use global IM bot platform designed for LLM era / 简单易用的大模型即时通信机器人开发平台 ⚡️ Bots for QQ / QQ频道 / Discord / LINE / WeChat(微信, 企业微信)/ Telegram / 飞书 / 钉钉 / Slack 🧩 Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Google Gemini, Kimi, PPIO, Ollama, MiniMax, SiliconFlo... | ⭐ 14,039 | 2025-11-19 |
+| 227 | [gel](https://github.com/geldata/gel) | Gel supercharges Postgres with a modern data model, graph queries, Auth & AI solutions, and much more. | ⭐ 13,945 | 2025-11-18 |
+| 228 | [explainshell](https://github.com/idank/explainshell) | match command-line arguments to their help text | ⭐ 13,849 | 2025-11-18 |
+| 229 | [awesome-aws](https://github.com/donnemartin/awesome-aws) | A curated list of awesome Amazon Web Services (AWS) libraries, open source repos, guides, blogs, and other resources.  Featuring the Fiery Meter of AWSome. | ⭐ 13,807 | 2025-11-19 |
+| 230 | [PySimpleGUI](https://github.com/PySimpleGUI/PySimpleGUI) | Python GUIs for Humans! PySimpleGUI is the top-rated Python application development environment. Launched in 2018 and actively developed, maintained, and supported in 2024. Transforms tkinter, Qt, WxPython, and Remi into a simple, intuitive, and fun experience for both hobbyists and expert users. | ⭐ 13,689 | 2025-11-18 |
+| 231 | [F5-TTS](https://github.com/SWivid/F5-TTS) | Official code for "F5-TTS: A Fairytaler that Fakes Fluent and Faithful Speech with Flow Matching" | ⭐ 13,615 | 2025-11-19 |
+| 232 | [dask](https://github.com/dask/dask) | Parallel computing with task scheduling | ⭐ 13,603 | 2025-11-19 |
+| 233 | [FunASR](https://github.com/modelscope/FunASR) | A Fundamental End-to-End Speech Recognition Toolkit and Open Source SOTA Pretrained Models, Supporting Speech Recognition, Voice Activity Detection, Text Post-processing etc. | ⭐ 13,508 | 2025-11-19 |
+| 234 | [AstrBot](https://github.com/AstrBotDevs/AstrBot) | ✨ Agentic IM ChatBot Infrastructure ✨ Integration with multiple IMs, easy-to-use plugin system, supports OpenAI, Gemini, Anthropic, Dify, Coze, built-in Knowledge Base, Agent. ✨ 一站式大模型聊天机器人平台及开发框架 ✨ 多消息平台（QQ, Telegram, 企微, 飞书, 钉钉等）集成，易用的插件系统，支持接入 OpenAI, Gemini, Anthropic, Dify, Coze, 阿里云百炼应用等平台，... | ⭐ 13,446 | 2025-11-19 |
+| 235 | [pydantic-ai](https://github.com/pydantic/pydantic-ai) | GenAI Agent Framework, the Pydantic way | ⭐ 13,435 | 2025-11-19 |
+| 236 | [ydata-profiling](https://github.com/ydataai/ydata-profiling) | 1 Line of code data quality profiling & exploratory data analysis for Pandas and Spark DataFrames.  | ⭐ 13,261 | 2025-11-18 |
+| 237 | [Archon](https://github.com/coleam00/Archon) | Beta release of Archon OS - the knowledge and task management backbone for AI coding assistants. | ⭐ 13,251 | 2025-11-19 |
+| 238 | [gitingest](https://github.com/coderamp-labs/gitingest) | Replace 'hub' with 'ingest' in any GitHub URL to get a prompt-friendly extract of a codebase  | ⭐ 13,105 | 2025-11-18 |
+| 239 | [scalene](https://github.com/plasma-umass/scalene) | Scalene: a high-performance, high-precision CPU, GPU, and memory profiler for Python with AI-powered optimization proposals | ⭐ 13,096 | 2025-11-18 |
+| 240 | [optuna](https://github.com/optuna/optuna) | A hyperparameter optimization framework | ⭐ 13,058 | 2025-11-19 |
+| 241 | [open_clip](https://github.com/mlfoundations/open_clip) | An open source implementation of CLIP. | ⭐ 12,974 | 2025-11-19 |
+| 242 | [LoRA](https://github.com/microsoft/LoRA) | Code for loralib, an implementation of "LoRA: Low-Rank Adaptation of Large Language Models" | ⭐ 12,951 | 2025-11-19 |
+| 243 | [litgpt](https://github.com/Lightning-AI/litgpt) | 20+ high-performance LLMs with recipes to pretrain, finetune and deploy at scale. | ⭐ 12,942 | 2025-11-19 |
+| 244 | [PaddleFormers](https://github.com/PaddlePaddle/PaddleFormers) | PaddleFormers is an easy-to-use library of pre-trained large language model zoo based on PaddlePaddle. | ⭐ 12,941 | 2025-11-19 |
+| 245 | [tvm](https://github.com/apache/tvm) | Open Machine Learning Compiler Framework | ⭐ 12,824 | 2025-11-19 |
+| 246 | [aisuite](https://github.com/andrewyng/aisuite) | Simple, unified interface to multiple Generative AI providers  | ⭐ 12,796 | 2025-11-18 |
+| 247 | [clip-as-service](https://github.com/jina-ai/clip-as-service) | 🏄 Scalable embedding, reasoning, ranking for images and sentences with CLIP | ⭐ 12,771 | 2025-11-18 |
+| 248 | [tutorials](https://github.com/MorvanZhou/tutorials) | 机器学习相关教程 | ⭐ 12,693 | 2025-11-18 |
+| 249 | [Wav2Lip](https://github.com/Rudrabha/Wav2Lip) | This repository contains the codes of "A Lip Sync Expert Is All You Need for Speech to Lip Generation In the Wild", published at ACM Multimedia 2020. For HD commercial model, please try out Sync Labs  | ⭐ 12,595 | 2025-11-19 |
+| 250 | [gorilla](https://github.com/ShishirPatil/gorilla) | Gorilla: Training and Evaluating LLMs for Function Calls (Tool Calls) | ⭐ 12,559 | 2025-11-19 |
+| 251 | [fashion-mnist](https://github.com/zalandoresearch/fashion-mnist) | A MNIST-like fashion product database. Benchmark :point_down:  | ⭐ 12,531 | 2025-11-19 |
+| 252 | [strix](https://github.com/usestrix/strix) | Open-source AI agents for penetration testing | ⭐ 12,456 | 2025-11-19 |
+| 253 | [theZoo](https://github.com/ytisf/theZoo) | A repository of LIVE malwares for your own joy and pleasure. theZoo is a project created to make the possibility of malware analysis open and available to the public. | ⭐ 12,427 | 2025-11-19 |
+| 254 | [pytorch-grad-cam](https://github.com/jacobgil/pytorch-grad-cam) | Advanced AI Explainability for computer vision.  Support for CNNs, Vision Transformers, Classification, Object detection, Segmentation, Image similarity and more. | ⭐ 12,355 | 2025-11-19 |
+| 255 | [agent-zero](https://github.com/agent0ai/agent-zero) | Agent Zero AI framework | ⭐ 12,291 | 2025-11-19 |
+| 256 | [deepwiki-open](https://github.com/AsyncFuncAI/deepwiki-open) | Open Source DeepWiki: AI-Powered Wiki Generator for GitHub/Gitlab/Bitbucket Repositories. Join the discord: https://discord.gg/gMwThUMeme | ⭐ 12,180 | 2025-11-19 |
+| 257 | [External-Attention-pytorch](https://github.com/xmu-xiaoma666/External-Attention-pytorch) | 🍀 Pytorch implementation of various Attention Mechanisms, MLP, Re-parameter, Convolution, which is helpful to further understand papers.⭐⭐⭐ | ⭐ 12,104 | 2025-11-17 |
+| 258 | [stable-baselines3](https://github.com/DLR-RM/stable-baselines3) | PyTorch version of Stable Baselines, reliable implementations of reinforcement learning algorithms.  | ⭐ 12,078 | 2025-11-19 |
+| 259 | [Fay](https://github.com/xszyou/Fay) | fay是一个帮助数字人（2.5d、3d、移动、pc、网页）或大语言模型（openai兼容、deepseek）连通业务系统的mcp框架。 | ⭐ 12,075 | 2025-11-19 |
+| 260 | [Open-Sora-Plan](https://github.com/PKU-YuanGroup/Open-Sora-Plan) | This project aim to reproduce Sora (Open AI T2V model), we wish the open source community contribute to this project. | ⭐ 12,074 | 2025-11-18 |
+| 261 | [MOSS](https://github.com/OpenMOSS/MOSS) | An open-source tool-augmented conversational language model from Fudan University | ⭐ 12,066 | 2025-11-17 |
+| 262 | [pix2code](https://github.com/tonybeltramelli/pix2code) | pix2code: Generating Code from a Graphical User Interface Screenshot | ⭐ 12,053 | 2025-11-18 |
+| 263 | [h2ogpt](https://github.com/h2oai/h2ogpt) | Private chat with local GPT with document, images, video, etc. 100% private, Apache 2.0. Supports oLLaMa, Mixtral, llama.cpp, and more. Demo: https://gpt.h2o.ai/ https://gpt-docs.h2o.ai/ | ⭐ 11,966 | 2025-11-19 |
+| 264 | [OpenLLM](https://github.com/bentoml/OpenLLM) | Run any open-source LLMs, such as DeepSeek and Llama, as OpenAI compatible API endpoint in the cloud. | ⭐ 11,934 | 2025-11-19 |
+| 265 | [allennlp](https://github.com/allenai/allennlp) | An open-source NLP research library, built on PyTorch. | ⭐ 11,882 | 2025-11-17 |
+| 266 | [txtai](https://github.com/neuml/txtai) | 💡 All-in-one open-source AI framework for semantic search, LLM orchestration and language model workflows | ⭐ 11,829 | 2025-11-18 |
+| 267 | [HRM](https://github.com/sapientinc/HRM) | Hierarchical Reasoning Model Official Release | ⭐ 11,742 | 2025-11-18 |
+| 268 | [english-words](https://github.com/dwyl/english-words) | :memo: A text file containing 479k English words for all your dictionary/word-based projects e.g: auto-completion / autosuggestion | ⭐ 11,733 | 2025-11-19 |
+| 269 | [VideoCaptioner](https://github.com/WEIFENG2333/VideoCaptioner) | 🎬 卡卡字幕助手 \| VideoCaptioner - 基于 LLM 的智能字幕助手 - 视频字幕生成、断句、校正、字幕翻译全流程处理！- A powered tool for easy and efficient video subtitling. | ⭐ 11,658 | 2025-11-19 |
+| 270 | [ludwig](https://github.com/ludwig-ai/ludwig) | Low-code framework for building custom LLMs, neural networks, and other AI models | ⭐ 11,614 | 2025-11-19 |
+| 271 | [shell_gpt](https://github.com/TheR1D/shell_gpt) | A command-line productivity tool powered by AI large language models like GPT-4, will help you accomplish your tasks faster and more efficiently. | ⭐ 11,539 | 2025-11-19 |
+| 272 | [deep_learning_object_detection](https://github.com/hoya012/deep_learning_object_detection) | A paper list of object detection using deep learning. | ⭐ 11,430 | 2025-11-19 |
+| 273 | [awesome-chatgpt-zh](https://github.com/EmbraceAGI/awesome-chatgpt-zh) | ChatGPT 中文指南🔥，ChatGPT 中文调教指南，指令指南，应用开发指南，精选资源清单，更好的使用 chatGPT 让你的生产力 up up up! 🚀 | ⭐ 11,387 | 2025-11-19 |
+| 274 | [context-engineering-intro](https://github.com/coleam00/context-engineering-intro) | Context engineering is the new vibe coding - it's the way to actually make AI coding assistants work. Claude Code is the best for this so that's what this repo is centered around, but you can apply this strategy with any AI coding assistant! | ⭐ 11,377 | 2025-11-19 |
+| 275 | [DALLE2-pytorch](https://github.com/lucidrains/DALLE2-pytorch) | Implementation of DALL-E 2, OpenAI's updated text-to-image synthesis neural network,  in Pytorch | ⭐ 11,335 | 2025-11-18 |
+| 276 | [cua](https://github.com/trycua/cua) | Open-source infrastructure for Computer-Use Agents. Sandboxes, SDKs, and benchmarks to train and evaluate AI agents that can control full desktops (macOS, Linux, Windows). | ⭐ 11,291 | 2025-11-18 |
+| 277 | [stylegan2](https://github.com/NVlabs/stylegan2) | StyleGAN2 - Official TensorFlow Implementation | ⭐ 11,161 | 2025-11-18 |
+| 278 | [claude-engineer](https://github.com/Doriandarko/claude-engineer) | Claude Engineer is an interactive command-line interface (CLI) that leverages the power of Anthropic's Claude-3.5-Sonnet model to assist with software development tasks.This framework enables Claude to generate and manage its own tools, continuously expanding its capabilities through conversation... | ⭐ 11,140 | 2025-11-19 |
+| 279 | [ms-swift](https://github.com/modelscope/ms-swift) | Use PEFT or Full-parameter to CPT/SFT/DPO/GRPO 500+ LLMs (Qwen3, Qwen3-MoE, Llama4, GLM4.5, InternLM3, DeepSeek-R1, ...) and 200+ MLLMs (Qwen3-VL, Qwen3-Omni, InternVL3.5, Ovis2.5, Llava, GLM4v, Phi4, ...) (AAAI 2025). | ⭐ 11,129 | 2025-11-19 |
+| 280 | [cleanlab](https://github.com/cleanlab/cleanlab) | Cleanlab's open-source library is the standard data-centric AI package for data quality and machine learning with messy, real-world data and labels. | ⭐ 11,091 | 2025-11-18 |
+| 281 | [fastapi_mcp](https://github.com/tadata-org/fastapi_mcp) | Expose your FastAPI endpoints as Model Context Protocol (MCP) tools, with Auth! | ⭐ 11,085 | 2025-11-19 |
+| 282 | [segmentation_models.pytorch](https://github.com/qubvel-org/segmentation_models.pytorch) | Semantic segmentation models with 500+ pretrained convolutional and transformer-based backbones. | ⭐ 11,076 | 2025-11-19 |
+| 283 | [faceai](https://github.com/vipstone/faceai) | 一款入门级的人脸、视频、文字检测以及识别的项目. | ⭐ 11,050 | 2025-11-17 |
+| 284 | [fast-style-transfer](https://github.com/lengstrom/fast-style-transfer) | TensorFlow CNN for fast style transfer ⚡🖥🎨🖼 | ⭐ 10,976 | 2025-11-17 |
+| 285 | [keep](https://github.com/keephq/keep) | The open-source AIOps and alert management platform | ⭐ 10,958 | 2025-11-19 |
+| 286 | [PythonPark](https://github.com/Jack-Cherish/PythonPark) | Python 开源项目之「自学编程之路」，保姆级教程：AI实验室、宝藏视频、数据结构、学习指南、机器学习实战、深度学习实战、网络爬虫、大厂面经、程序人生、资源分享。 | ⭐ 10,952 | 2025-11-19 |
+| 287 | [MLAlgorithms](https://github.com/rushter/MLAlgorithms) | Minimal and clean examples of machine learning algorithms implementations | ⭐ 10,927 | 2025-11-19 |
+| 288 | [nerfstudio](https://github.com/nerfstudio-project/nerfstudio) | A collaboration friendly studio for NeRFs | ⭐ 10,893 | 2025-11-19 |
+| 289 | [promptflow](https://github.com/microsoft/promptflow) | Build high-quality LLM apps - from prototyping, testing to production deployment and monitoring. | ⭐ 10,876 | 2025-11-19 |
+| 290 | [DALL-E](https://github.com/openai/DALL-E) | PyTorch package for the discrete VAE used for DALL·E. | ⭐ 10,876 | 2025-11-18 |
+| 291 | [kornia](https://github.com/kornia/kornia) | 🐍 Geometric Computer Vision Library for Spatial AI | ⭐ 10,857 | 2025-11-19 |
+| 292 | [Pytorch-UNet](https://github.com/milesial/Pytorch-UNet) | PyTorch implementation of the U-Net for image semantic segmentation with high quality images | ⭐ 10,846 | 2025-11-19 |
+| 293 | [chia-blockchain](https://github.com/Chia-Network/chia-blockchain) | Chia blockchain python implementation (full node, farmer, harvester, timelord, and wallet) | ⭐ 10,840 | 2025-11-19 |
+| 294 | [speechbrain](https://github.com/speechbrain/speechbrain) | A PyTorch-based Speech Toolkit | ⭐ 10,802 | 2025-11-19 |
+| 295 | [dolly](https://github.com/databrickslabs/dolly) | Databricks’ Dolly, a large language model trained on the Databricks Machine Learning Platform | ⭐ 10,795 | 2025-11-18 |
+| 296 | [Sublist3r](https://github.com/aboul3la/Sublist3r) | Fast subdomains enumeration tool for penetration testers | ⭐ 10,698 | 2025-11-18 |
+| 297 | [SurfSense](https://github.com/MODSetter/SurfSense) | Open source alternative to NotebookLM, Perplexity, and Glean. Connects to search engines, Slack, Linear, Jira, ClickUp, Notion, YouTube, GitHub, Discord, and more.  Join our Discord: https://discord.gg/ejRNvftDp9 | ⭐ 10,672 | 2025-11-19 |
+| 298 | [text-generation-inference](https://github.com/huggingface/text-generation-inference) | Large Language Model Text Generation Inference | ⭐ 10,656 | 2025-11-19 |
+| 299 | [Time-Series-Library](https://github.com/thuml/Time-Series-Library) | A Library for Advanced Deep Time Series Models for General Time Series Analysis. | ⭐ 10,651 | 2025-11-19 |
+| 300 | [kedro](https://github.com/kedro-org/kedro) | Kedro is a toolbox for production-ready data science. It uses software engineering best practices to help you create data engineering and data science pipelines that are reproducible, maintainable, and modular. | ⭐ 10,640 | 2025-11-18 |
+| 301 | [ParlAI](https://github.com/facebookresearch/ParlAI) | A framework for training and evaluating AI models on a variety of openly available dialogue datasets. | ⭐ 10,618 | 2025-11-18 |
+| 302 | [wandb](https://github.com/wandb/wandb) | The AI developer platform. Use Weights & Biases to train and fine-tune models, and manage models from experimentation to production. | ⭐ 10,549 | 2025-11-19 |
+| 303 | [yolov3](https://github.com/ultralytics/yolov3) | YOLOv3 in PyTorch > ONNX > CoreML > TFLite | ⭐ 10,477 | 2025-11-19 |
+| 304 | [memvid](https://github.com/Olow304/memvid) | Video-based AI memory library. Store millions of text chunks in MP4 files with lightning-fast semantic search. No database needed. | ⭐ 10,402 | 2025-11-19 |
+| 305 | [doccano](https://github.com/doccano/doccano) | Open source annotation tool for machine learning practitioners. | ⭐ 10,395 | 2025-11-18 |
+| 306 | [thumbor](https://github.com/thumbor/thumbor) | thumbor is an open-source photo thumbnail service by globo.com | ⭐ 10,393 | 2025-11-17 |
+| 307 | [stanford-tensorflow-tutorials](https://github.com/chiphuyen/stanford-tensorflow-tutorials) | This repository contains code examples for the Stanford's course: TensorFlow for Deep Learning Research.  | ⭐ 10,373 | 2025-11-17 |
+| 308 | [mlcourse.ai](https://github.com/Yorko/mlcourse.ai) | Open Machine Learning Course | ⭐ 10,332 | 2025-11-18 |
+| 309 | [waydroid](https://github.com/waydroid/waydroid) | Waydroid uses a container-based approach to boot a full Android system on a regular GNU/Linux system like Ubuntu. | ⭐ 10,324 | 2025-11-19 |
+| 310 | [llm](https://github.com/simonw/llm) | Access large language models from the command-line | ⭐ 10,247 | 2025-11-19 |
+| 311 | [EverydayWechat](https://github.com/sfyc23/EverydayWechat) | 微信助手：1.每日定时给好友（女友）发送定制消息。2.机器人自动回复好友。3.群助手功能（例如：查询垃圾分类、天气、日历、电影实时票房、快递物流、PM2.5等） | ⭐ 10,246 | 2025-11-19 |
+| 312 | [denoising-diffusion-pytorch](https://github.com/lucidrains/denoising-diffusion-pytorch) | Implementation of Denoising Diffusion Probabilistic Model in Pytorch | ⭐ 10,187 | 2025-11-19 |
+| 313 | [YOLOX](https://github.com/Megvii-BaseDetection/YOLOX) | YOLOX is a high-performance anchor-free YOLO, exceeding yolov3~v5 with MegEngine, ONNX, TensorRT, ncnn, and OpenVINO supported. Documentation: https://yolox.readthedocs.io/ | ⭐ 10,175 | 2025-11-19 |
+| 314 | [minbpe](https://github.com/karpathy/minbpe) | Minimal, clean code for the Byte Pair Encoding (BPE) algorithm commonly used in LLM tokenization. | ⭐ 10,146 | 2025-11-19 |
+| 315 | [Chinese-BERT-wwm](https://github.com/ymcui/Chinese-BERT-wwm) | Pre-Training with Whole Word Masking for Chinese BERT（中文BERT-wwm系列模型） | ⭐ 10,125 | 2025-11-18 |
+| 316 | [altair](https://github.com/vega/altair) | Declarative visualization library for Python | ⭐ 10,114 | 2025-11-18 |
+| 317 | [Machine-Learning](https://github.com/Jack-Cherish/Machine-Learning) | :zap:机器学习实战（Python3）：kNN、决策树、贝叶斯、逻辑回归、SVM、线性回归、树回归 | ⭐ 10,063 | 2025-11-19 |
+| 318 | [server](https://github.com/triton-inference-server/server) | The Triton Inference Server provides an optimized cloud and edge inferencing solution.  | ⭐ 10,049 | 2025-11-19 |
+| 319 | [fiftyone](https://github.com/voxel51/fiftyone) | Refine high-quality datasets and visual AI models | ⭐ 10,041 | 2025-11-19 |
+| 320 | [eat_tensorflow2_in_30_days](https://github.com/lyhue1991/eat_tensorflow2_in_30_days) | Tensorflow2.0 🍎🍊 is delicious, just eat it! 😋😋 | ⭐ 9,990 | 2025-11-10 |
+| 321 | [icecream](https://github.com/gruns/icecream) | 🍦 Never use print() to debug again. | ⭐ 9,944 | 2025-11-19 |
+| 322 | [sonnet](https://github.com/google-deepmind/sonnet) | TensorFlow-based neural network library | ⭐ 9,894 | 2025-11-19 |
+| 323 | [neural-doodle](https://github.com/alexjc/neural-doodle) | Turn your two-bit doodles into fine artworks with deep neural networks, generate seamless textures from photos, transfer style from one image to another, perform example-based upscaling, but wait... there's more! (An implementation of Semantic Style Transfer.) | ⭐ 9,882 | 2025-11-17 |
+| 324 | [petals](https://github.com/bigscience-workshop/petals) | 🌸 Run LLMs at home, BitTorrent-style. Fine-tuning and inference up to 10x faster than offloading | ⭐ 9,837 | 2025-11-18 |
+| 325 | [PySyft](https://github.com/OpenMined/PySyft) | Perform data science on data that remains in someone else's server | ⭐ 9,808 | 2025-11-19 |
+| 326 | [sigma](https://github.com/SigmaHQ/sigma) | Main Sigma Rule Repository | ⭐ 9,802 | 2025-11-19 |
+| 327 | [magika](https://github.com/google/magika) | Fast and accurate AI powered file content types detection  | ⭐ 9,783 | 2025-11-19 |
+| 328 | [wait-for-it](https://github.com/vishnubob/wait-for-it) | Pure bash script to test and wait on the availability of a TCP host and port | ⭐ 9,752 | 2025-11-17 |
+| 329 | [holehe](https://github.com/megadose/holehe) | holehe allows you to check if the mail is used on different sites like twitter, instagram and will retrieve information on sites with the forgotten password function. | ⭐ 9,703 | 2025-11-19 |
+| 330 | [zen-mcp-server](https://github.com/BeehiveInnovations/zen-mcp-server) | The power of Claude Code / GeminiCLI / CodexCLI + [Gemini / OpenAI / OpenRouter / Azure / Grok / Ollama / Custom Model / All Of The Above] working as one. | ⭐ 9,663 | 2025-11-19 |
+| 331 | [metaflow](https://github.com/Netflix/metaflow) | Build, Manage and Deploy AI/ML Systems | ⭐ 9,632 | 2025-11-18 |
+| 332 | [tflearn](https://github.com/tflearn/tflearn) | Deep learning library featuring a higher-level API for TensorFlow. | ⭐ 9,619 | 2025-11-13 |
+| 333 | [pytorch3d](https://github.com/facebookresearch/pytorch3d) | PyTorch3D is FAIR's library of reusable components for deep learning with 3D data | ⭐ 9,618 | 2025-11-19 |
+| 334 | [autogluon](https://github.com/autogluon/autogluon) | Fast and Accurate ML in 3 Lines of Code | ⭐ 9,599 | 2025-11-18 |
+| 335 | [espnet](https://github.com/espnet/espnet) | End-to-End Speech Processing Toolkit | ⭐ 9,592 | 2025-11-18 |
+| 336 | [pyod](https://github.com/yzhao062/pyod) | A Python Library for Outlier and Anomaly Detection, Integrating Classical and Deep Learning Techniques | ⭐ 9,589 | 2025-11-19 |
+| 337 | [ChatRWKV](https://github.com/BlinkDL/ChatRWKV) | ChatRWKV is like ChatGPT but powered by RWKV (100% RNN) language model, and open source. | ⭐ 9,514 | 2025-11-18 |
+| 338 | [attention-is-all-you-need-pytorch](https://github.com/jadore801120/attention-is-all-you-need-pytorch) | A PyTorch implementation of the Transformer model in "Attention is All You Need". | ⭐ 9,505 | 2025-11-19 |
+| 339 | [RD-Agent](https://github.com/microsoft/RD-Agent) | Research and development (R&D) is crucial for the enhancement of industrial productivity, especially in the AI era, where the core aspects of R&D are mainly focused on data and models. We are committed to automating these high-value generic R&D processes through R&D-Agent, which lets AI drive dat... | ⭐ 9,501 | 2025-11-19 |
+| 340 | [AI-Trader](https://github.com/HKUDS/AI-Trader) | "AI-Trader: Can AI Beat the Market?" Live Trading Bench: https://ai4trade.ai | ⭐ 9,489 | 2025-11-19 |
+| 341 | [U-2-Net](https://github.com/xuebinqin/U-2-Net) | The code for our newly accepted paper in Pattern Recognition 2020: "U^2-Net: Going Deeper with Nested U-Structure for Salient Object Detection." | ⭐ 9,483 | 2025-11-19 |
+| 342 | [Github-Ranking](https://github.com/EvanLi/Github-Ranking) | :star:Github Ranking:star: Github stars and forks ranking list. Github Top100 stars list of different languages. Automatically update daily. \| Github仓库排名，每日自动更新 | ⭐ 9,483 | 2025-11-19 |
+| 343 | [pr-agent](https://github.com/qodo-ai/pr-agent) | 🚀 PR-Agent: An AI-Powered 🤖 Tool for Automated Pull Request Analysis, Feedback, Suggestions and More! 💻🔍  | ⭐ 9,478 | 2025-11-19 |
+| 344 | [cookiecutter-data-science](https://github.com/drivendataorg/cookiecutter-data-science) | A logical, reasonably standardized, but flexible project structure for doing and sharing data science work. | ⭐ 9,437 | 2025-11-18 |
+| 345 | [mmsegmentation](https://github.com/open-mmlab/mmsegmentation) | OpenMMLab Semantic Segmentation Toolbox and Benchmark. | ⭐ 9,405 | 2025-11-19 |
+| 346 | [maskrcnn-benchmark](https://github.com/facebookresearch/maskrcnn-benchmark) | Fast, modular reference implementation of Instance Segmentation and Object Detection algorithms in PyTorch. | ⭐ 9,381 | 2025-11-19 |
+| 347 | [FlexLLMGen](https://github.com/FMInference/FlexLLMGen) | Running large language models on a single GPU for throughput-oriented scenarios. | ⭐ 9,379 | 2025-11-19 |
+| 348 | [Reinforcement-learning-with-tensorflow](https://github.com/MorvanZhou/Reinforcement-learning-with-tensorflow) | Simple Reinforcement learning tutorials, 莫烦Python 中文AI教学 | ⭐ 9,371 | 2025-11-18 |
+| 349 | [krita-ai-diffusion](https://github.com/Acly/krita-ai-diffusion) | Streamlined interface for generating images with AI in Krita. Inpaint and outpaint with optional text prompt, no tweaking required. | ⭐ 9,367 | 2025-11-19 |
+| 350 | [sktime](https://github.com/sktime/sktime) | A unified framework for machine learning with time series | ⭐ 9,357 | 2025-11-18 |
+| 351 | [accelerate](https://github.com/huggingface/accelerate) | 🚀 A simple way to launch, train, and use PyTorch models on almost any device and distributed configuration, automatic mixed precision (including fp8), and easy-to-configure FSDP and DeepSpeed support | ⭐ 9,295 | 2025-11-18 |
+| 352 | [GroundingDINO](https://github.com/IDEA-Research/GroundingDINO) | [ECCV 2024] Official implementation of the paper "Grounding DINO: Marrying DINO with Grounded Pre-Training for Open-Set Object Detection" | ⭐ 9,294 | 2025-11-19 |
+| 353 | [autokeras](https://github.com/keras-team/autokeras) | AutoML library for deep learning | ⭐ 9,282 | 2025-11-18 |
+| 354 | [einops](https://github.com/arogozhnikov/einops) | Flexible and powerful tensor operations for readable and reliable code (for pytorch, jax, TF and others) | ⭐ 9,275 | 2025-11-18 |
+| 355 | [opendrop](https://github.com/seemoo-lab/opendrop) | An open Apple AirDrop implementation written in Python | ⭐ 9,243 | 2025-11-19 |
+| 356 | [Keras-GAN](https://github.com/eriklindernoren/Keras-GAN) | Keras implementations of Generative Adversarial Networks. | ⭐ 9,239 | 2025-11-17 |
+| 357 | [PaddleSeg](https://github.com/PaddlePaddle/PaddleSeg) | Easy-to-use image segmentation library with awesome pre-trained model zoo, supporting wide-range of practical tasks in Semantic Segmentation, Interactive Segmentation, Panoptic Segmentation, Image Matting, 3D Segmentation, etc. | ⭐ 9,219 | 2025-11-18 |
+| 358 | [so-vits-svc-fork](https://github.com/voicepaw/so-vits-svc-fork) | so-vits-svc fork with realtime support, improved interface and more features. | ⭐ 9,180 | 2025-11-19 |
+| 359 | [RobustVideoMatting](https://github.com/PeterL1n/RobustVideoMatting) | Robust Video Matting in PyTorch, TensorFlow, TensorFlow.js, ONNX, CoreML! | ⭐ 9,153 | 2025-11-19 |
+| 360 | [pdfplumber](https://github.com/jsvine/pdfplumber) | Plumb a PDF for detailed information about each char, rectangle, line, et cetera — and easily extract text and tables. | ⭐ 9,137 | 2025-11-19 |
+| 361 | [pretrained-models.pytorch](https://github.com/Cadene/pretrained-models.pytorch) | Pretrained ConvNets for pytorch: NASNet, ResNeXt, ResNet, InceptionV4, InceptionResnetV2, Xception, DPN, etc. | ⭐ 9,117 | 2025-11-18 |
+| 362 | [nano-vllm](https://github.com/GeeeekExplorer/nano-vllm) | Nano vLLM | ⭐ 9,071 | 2025-11-19 |
+| 363 | [anomaly-detection-resources](https://github.com/yzhao062/anomaly-detection-resources) | Anomaly detection related books, papers, videos, and toolboxes | ⭐ 9,028 | 2025-11-18 |
+| 364 | [darts](https://github.com/unit8co/darts) | A python library for user-friendly forecasting and anomaly detection on time series. | ⭐ 9,028 | 2025-11-19 |
+| 365 | [Airtest](https://github.com/AirtestProject/Airtest) | UI Automation Framework for Games and Apps | ⭐ 8,995 | 2025-11-19 |
+| 366 | [skypilot](https://github.com/skypilot-org/skypilot) | Run, manage, and scale AI workloads on any AI infrastructure. Use one system to access & manage all AI compute (Kubernetes, 20+ clouds, or on-prem). | ⭐ 8,973 | 2025-11-19 |
+| 367 | [pipecat](https://github.com/pipecat-ai/pipecat) | Open Source framework for voice and multimodal conversational AI | ⭐ 8,958 | 2025-11-19 |
+| 368 | [tianshou](https://github.com/thu-ml/tianshou) | An elegant PyTorch deep reinforcement learning library. | ⭐ 8,936 | 2025-11-19 |
+| 369 | [PocketFlow](https://github.com/The-Pocket/PocketFlow) | Pocket Flow: 100-line LLM framework. Let Agents build Agents! | ⭐ 8,934 | 2025-11-19 |
+| 370 | [bilingual_book_maker](https://github.com/yihong0618/bilingual_book_maker) | Make bilingual epub books Using AI translate | ⭐ 8,931 | 2025-11-18 |
+| 371 | [pyro](https://github.com/pyro-ppl/pyro) | Deep universal probabilistic programming with Python and PyTorch | ⭐ 8,914 | 2025-11-17 |
+| 372 | [deeplake](https://github.com/activeloopai/deeplake) | Database for AI. Store Vectors, Images, Texts, Videos, etc. Use with LLMs/LangChain. Store, query, version, & visualize any AI data. Stream data in real-time to PyTorch/TensorFlow. https://activeloop.ai | ⭐ 8,900 | 2025-11-19 |
+| 373 | [tutorials](https://github.com/pytorch/tutorials) | PyTorch tutorials. | ⭐ 8,894 | 2025-11-19 |
+| 374 | [manga-image-translator](https://github.com/zyddnys/manga-image-translator) | Translate manga/image 一键翻译各类图片内文字 https://cotrans.touhou.ai/ (no longer working) | ⭐ 8,882 | 2025-11-19 |
+| 375 | [Mailpile](https://github.com/mailpile/Mailpile) | A free & open modern, fast email client with user-friendly encryption and privacy features | ⭐ 8,853 | 2025-11-16 |
+| 376 | [apex](https://github.com/NVIDIA/apex) | A PyTorch Extension:  Tools for easy mixed precision and distributed training in Pytorch | ⭐ 8,846 | 2025-11-19 |
+| 377 | [pattern](https://github.com/clips/pattern) | Web mining module for Python, with tools for scraping, natural language processing, machine learning, network analysis and visualization. | ⭐ 8,844 | 2025-11-18 |
+| 378 | [ImageAI](https://github.com/OlafenwaMoses/ImageAI) | A python library built to empower developers to build applications and systems  with self-contained Computer Vision capabilities | ⭐ 8,841 | 2025-11-17 |
+| 379 | [TinyLlama](https://github.com/jzhang38/TinyLlama) | The TinyLlama project is an open endeavor to pretrain a 1.1B Llama model on 3 trillion tokens. | ⭐ 8,799 | 2025-11-18 |
+| 380 | [cognee](https://github.com/topoteretes/cognee) | Memory for AI Agents in 6 lines of code | ⭐ 8,774 | 2025-11-19 |
+| 381 | [inference](https://github.com/xorbitsai/inference) | Swap GPT for any LLM by changing a single line of code. Xinference lets you run open-source, speech, and multimodal models on cloud, on-prem, or your laptop — all through one unified, production-ready inference API. | ⭐ 8,755 | 2025-11-19 |
+| 382 | [machine_learning_examples](https://github.com/lazyprogrammer/machine_learning_examples) | A collection of machine learning examples and tutorials. | ⭐ 8,743 | 2025-11-19 |
+| 383 | [pwnagotchi](https://github.com/evilsocket/pwnagotchi) | (⌐■_■) - Deep Reinforcement Learning instrumenting bettercap for WiFi pwning. | ⭐ 8,727 | 2025-11-19 |
+| 384 | [vid2vid](https://github.com/NVIDIA/vid2vid) | Pytorch implementation of our method for high-resolution (e.g. 2048x1024) photorealistic video-to-video translation. | ⭐ 8,705 | 2025-11-18 |
+| 385 | [hallo](https://github.com/fudan-generative-vision/hallo) | Hallo: Hierarchical Audio-Driven Visual Synthesis for Portrait Image Animation | ⭐ 8,612 | 2025-11-18 |
+| 386 | [quant-trading](https://github.com/je-suis-tm/quant-trading) | Python quantitative trading strategies including VIX Calculator, Pattern Recognition, Commodity Trading Advisor, Monte Carlo, Options Straddle, Shooting Star, London Breakout, Heikin-Ashi, Pair Trading, RSI, Bollinger Bands, Parabolic SAR, Dual Thrust, Awesome, MACD | ⭐ 8,602 | 2025-11-19 |
+| 387 | [agent-lightning](https://github.com/microsoft/agent-lightning) | The absolute trainer to light up AI agents. | ⭐ 8,598 | 2025-11-19 |
+| 388 | [mage-ai](https://github.com/mage-ai/mage-ai) | 🧙 Build, run, and manage data pipelines for integrating and transforming data. | ⭐ 8,558 | 2025-11-19 |
+| 389 | [video-subtitle-remover](https://github.com/YaoFANGUK/video-subtitle-remover) | 基于AI的图片/视频硬字幕去除、文本水印去除，无损分辨率生成去字幕、去水印后的图片/视频文件。无需申请第三方API，本地实现。AI-based tool for removing hard-coded subtitles and text-like watermarks from videos or Pictures. | ⭐ 8,544 | 2025-11-19 |
+| 390 | [python-dotenv](https://github.com/theskumar/python-dotenv) | Reads key-value pairs from a .env file and can set them as environment variables. It helps in developing applications following the 12-factor principles. | ⭐ 8,496 | 2025-11-19 |
+| 391 | [LMFlow](https://github.com/OptimalScale/LMFlow) | An Extensible Toolkit for Finetuning and Inference of Large Foundation Models. Large Models for All. | ⭐ 8,484 | 2025-11-18 |
+| 392 | [modelscope](https://github.com/modelscope/modelscope) | ModelScope: bring the notion of Model-as-a-Service to life. | ⭐ 8,479 | 2025-11-19 |
+| 393 | [ipex-llm](https://github.com/intel/ipex-llm) | Accelerate local LLM inference and finetuning (LLaMA, Mistral, ChatGLM, Qwen, DeepSeek, Mixtral, Gemma, Phi, MiniCPM, Qwen-VL, MiniCPM-V, etc.) on Intel XPU (e.g., local PC with iGPU and NPU, discrete GPU such as Arc, Flex and Max); seamlessly integrate with llama.cpp, Ollama, HuggingFace, LangCh... | ⭐ 8,460 | 2025-11-19 |
+| 394 | [AlphaPose](https://github.com/MVIG-SJTU/AlphaPose) | Real-Time and Accurate Full-Body Multi-Person Pose Estimation&Tracking System | ⭐ 8,451 | 2025-11-19 |
+| 395 | [vaex](https://github.com/vaexio/vaex) | Out-of-Core hybrid Apache Arrow/NumPy DataFrame for Python, ML, visualization and exploration of big tabular data at a billion rows per second 🚀 | ⭐ 8,450 | 2025-11-19 |
+| 396 | [bypy](https://github.com/houtianze/bypy) | Python client for Baidu Yun (Personal Cloud Storage) 百度云/百度网盘Python客户端 | ⭐ 8,420 | 2025-11-19 |
+| 397 | [imagen-pytorch](https://github.com/lucidrains/imagen-pytorch) | Implementation of Imagen, Google's Text-to-Image Neural Network, in Pytorch | ⭐ 8,392 | 2025-11-19 |
+| 398 | [EmotiVoice](https://github.com/netease-youdao/EmotiVoice) | EmotiVoice 😊: a Multi-Voice and Prompt-Controlled TTS Engine | ⭐ 8,376 | 2025-11-19 |
+| 399 | [docker-stacks](https://github.com/jupyter/docker-stacks) | Ready-to-run Docker images containing Jupyter applications | ⭐ 8,374 | 2025-11-18 |
+| 400 | [optimate](https://github.com/nebuly-ai/optimate) | A collection of libraries to optimise AI model performances | ⭐ 8,363 | 2025-11-17 |
+| 401 | [DAIN](https://github.com/baowenbo/DAIN) | Depth-Aware Video Frame Interpolation (CVPR 2019) | ⭐ 8,326 | 2025-11-15 |
+| 402 | [Machine-Learning-Collection](https://github.com/aladdinpersson/Machine-Learning-Collection) | A resource for learning about Machine learning & Deep Learning | ⭐ 8,319 | 2025-11-19 |
+| 403 | [cleanrl](https://github.com/vwxyzjn/cleanrl) | High-quality single file implementation of Deep Reinforcement Learning algorithms with research-friendly features (PPO, DQN, C51, DDPG, TD3, SAC, PPG) | ⭐ 8,299 | 2025-11-19 |
+| 404 | [ASRT_SpeechRecognition](https://github.com/nl8590687/ASRT_SpeechRecognition) | A Deep-Learning-Based Chinese Speech Recognition System 基于深度学习的中文语音识别系统 | ⭐ 8,294 | 2025-11-18 |
+| 405 | [trax](https://github.com/google/trax) | Trax — Deep Learning with Clear Code and Speed | ⭐ 8,292 | 2025-11-18 |
+| 406 | [gpt-neo](https://github.com/EleutherAI/gpt-neo) | An implementation of model parallel GPT-2 and GPT-3-style models using the mesh-tensorflow library. | ⭐ 8,289 | 2025-11-18 |
+| 407 | [financial-machine-learning](https://github.com/firmai/financial-machine-learning) | A curated list of practical financial machine learning tools and applications. | ⭐ 8,274 | 2025-11-19 |
+| 408 | [agents](https://github.com/livekit/agents) | A powerful framework for building realtime voice AI agents 🤖🎙️📹  | ⭐ 8,257 | 2025-11-19 |
+| 409 | [KAG](https://github.com/OpenSPG/KAG) | KAG is a logical form-guided reasoning and retrieval framework based on OpenSPG engine and LLMs.  It is used to build logical reasoning and factual Q&A solutions for professional domain knowledge bases. It can effectively overcome the shortcomings of the traditional RAG vector similarity calculat... | ⭐ 8,254 | 2025-11-19 |
+| 410 | [checkov](https://github.com/bridgecrewio/checkov) | Prevent cloud misconfigurations and find vulnerabilities during build-time in infrastructure as code, container images and open source packages with Checkov by Bridgecrew. | ⭐ 8,230 | 2025-11-19 |
+| 411 | [BentoML](https://github.com/bentoml/BentoML) | The easiest way to serve AI apps and models - Build Model Inference APIs, Job queues, LLM apps, Multi-model pipelines, and more! | ⭐ 8,212 | 2025-11-18 |
+| 412 | [pysc2](https://github.com/google-deepmind/pysc2) | StarCraft II Learning Environment | ⭐ 8,212 | 2025-11-19 |
+| 413 | [EfficientNet-PyTorch](https://github.com/lukemelas/EfficientNet-PyTorch) | A PyTorch implementation of EfficientNet | ⭐ 8,187 | 2025-11-19 |
+| 414 | [Scrapling](https://github.com/D4Vinci/Scrapling) | 🕷️ An undetectable, powerful, flexible, high-performance Python library to make Web Scraping Easy and Effortless as it should be! | ⭐ 8,169 | 2025-11-19 |
+| 415 | [pytorch-cnn-visualizations](https://github.com/utkuozbulak/pytorch-cnn-visualizations) | Pytorch implementation of convolutional neural network visualization techniques | ⭐ 8,156 | 2025-11-19 |
+| 416 | [imaginAIry](https://github.com/brycedrennan/imaginAIry) | Pythonic AI generation of images and videos | ⭐ 8,145 | 2025-11-17 |
+| 417 | [InfoSpider](https://github.com/kangvcar/InfoSpider) | INFO-SPIDER 是一个集众多数据源于一身的爬虫工具箱🧰，旨在安全快捷的帮助用户拿回自己的数据，工具代码开源，流程透明。支持数据源包括GitHub、QQ邮箱、网易邮箱、阿里邮箱、新浪邮箱、Hotmail邮箱、Outlook邮箱、京东、淘宝、支付宝、中国移动、中国联通、中国电信、知乎、哔哩哔哩、网易云音乐、QQ好友、QQ群、生成朋友圈相册、浏览器浏览历史、12306、博客园、CSDN博客、开源中国博客、简书。 | ⭐ 8,139 | 2025-11-18 |
+| 418 | [python-small-examples](https://github.com/jackzhenguo/python-small-examples) | 告别枯燥，致力于打造 Python 实用小例子，更多Python良心教程见  https://ai-jupyter.com | ⭐ 8,116 | 2025-11-18 |
+| 419 | [mae](https://github.com/facebookresearch/mae) | PyTorch implementation of MAE https//arxiv.org/abs/2111.06377 | ⭐ 8,097 | 2025-11-19 |
+| 420 | [dream-textures](https://github.com/carson-katri/dream-textures) | Stable Diffusion built-in to Blender | ⭐ 8,091 | 2025-11-19 |
+| 421 | [dailycheckin](https://github.com/Sitoi/dailycheckin) | 基于「Docker」/「青龙面板」/「群晖」的每日签到脚本（支持多账号）签到列表: ｜爱奇艺｜全民K歌｜有道云笔记｜百度贴吧｜Bilibili｜V2EX｜AcFun｜什么值得买｜阿里云盘｜i茅台申购｜小米运动｜百度搜索资源平台｜恩山论坛｜奥拉星｜ | ⭐ 8,081 | 2025-11-18 |
+| 422 | [video-subtitle-extractor](https://github.com/YaoFANGUK/video-subtitle-extractor) | 视频硬字幕提取，生成srt文件。无需申请第三方API，本地实现文本识别。基于深度学习的视频字幕提取框架，包含字幕区域检测、字幕内容提取。A GUI tool for extracting hard-coded subtitle (hardsub) from videos and generating srt files.  | ⭐ 8,064 | 2025-11-18 |
+| 423 | [PaddleGAN](https://github.com/PaddlePaddle/PaddleGAN) | PaddlePaddle GAN library, including lots of interesting applications like First-Order motion transfer,  Wav2Lip, picture repair, image editing, photo2cartoon, image style transfer, GPEN, and so on. | ⭐ 8,057 | 2025-11-15 |
+| 424 | [DiT](https://github.com/facebookresearch/DiT) | Official PyTorch Implementation of "Scalable Diffusion Models with Transformers" | ⭐ 8,041 | 2025-11-19 |
+| 425 | [jukebox](https://github.com/openai/jukebox) | Code for the paper "Jukebox: A Generative Model for Music" | ⭐ 8,033 | 2025-11-18 |
+| 426 | [PyTorch_Tutorial](https://github.com/TingsongYu/PyTorch_Tutorial) | 《Pytorch模型训练实用教程》中配套代码 | ⭐ 8,004 | 2025-11-19 |
+| 427 | [auto-sklearn](https://github.com/automl/auto-sklearn) | Automated Machine Learning with scikit-learn | ⭐ 8,003 | 2025-11-19 |
+| 428 | [umap](https://github.com/lmcinnes/umap) | Uniform Manifold Approximation and Projection | ⭐ 7,996 | 2025-11-16 |
+| 429 | [diff-match-patch](https://github.com/google/diff-match-patch) | Diff Match Patch is a high-performance library in multiple languages that manipulates plain text. | ⭐ 7,978 | 2025-11-19 |
+| 430 | [tensorboardX](https://github.com/lanpa/tensorboardX) | tensorboard for pytorch (and chainer, mxnet, numpy, ...) | ⭐ 7,975 | 2025-11-17 |
+| 431 | [VALL-E-X](https://github.com/Plachtaa/VALL-E-X) | An open source implementation of Microsoft's VALL-E X zero-shot TTS model. Demo is available in https://plachtaa.github.io/vallex/ | ⭐ 7,974 | 2025-11-18 |
+| 432 | [EdgeGPT](https://github.com/acheong08/EdgeGPT) | Reverse engineered API of Microsoft's Bing Chat AI | ⭐ 7,969 | 2025-11-15 |
+| 433 | [DeepCTR](https://github.com/shenweichen/DeepCTR) | Easy-to-use,Modular and Extendible package of deep-learning based CTR models . | ⭐ 7,943 | 2025-11-19 |
+| 434 | [text_classification](https://github.com/brightmart/text_classification) | all kinds of text classification models and more with deep learning | ⭐ 7,942 | 2025-11-18 |
+| 435 | [magentic-ui](https://github.com/microsoft/magentic-ui) | A research prototype of a human-centered web agent | ⭐ 7,942 | 2025-11-19 |
+| 436 | [BasicSR](https://github.com/XPixelGroup/BasicSR) | Open Source Image and Video Restoration Toolbox for Super-resolution, Denoise, Deblurring, etc. Currently, it includes EDSR, RCAN, SRResNet, SRGAN, ESRGAN, EDVR, BasicVSR, SwinIR, ECBSR, etc. Also support StyleGAN2, DFDNet. | ⭐ 7,902 | 2025-11-19 |
+| 437 | [PaLM-rlhf-pytorch](https://github.com/lucidrains/PaLM-rlhf-pytorch) | Implementation of RLHF (Reinforcement Learning with Human Feedback) on top of the PaLM architecture. Basically ChatGPT but with PaLM | ⭐ 7,873 | 2025-11-18 |
+| 438 | [patroni](https://github.com/patroni/patroni) | A template for PostgreSQL High Availability with Etcd, Consul, ZooKeeper, or Kubernetes | ⭐ 7,872 | 2025-11-19 |
+| 439 | [fast-stable-diffusion](https://github.com/TheLastBen/fast-stable-diffusion) | fast-stable-diffusion + DreamBooth | ⭐ 7,866 | 2025-11-16 |
+| 440 | [paper-qa](https://github.com/Future-House/paper-qa) | High accuracy RAG for answering questions from scientific documents with citations | ⭐ 7,854 | 2025-11-19 |
+| 441 | [faster-rcnn.pytorch](https://github.com/jwyang/faster-rcnn.pytorch) | A faster pytorch implementation of faster r-cnn | ⭐ 7,849 | 2025-11-19 |
+| 442 | [ART](https://github.com/OpenPipe/ART) | Agent Reinforcement Trainer: train multi-step agents for real-world tasks using GRPO. Give your agents on-the-job training. Reinforcement learning for Qwen2.5, Qwen3, Llama, and more! | ⭐ 7,841 | 2025-11-19 |
+| 443 | [librephotos](https://github.com/LibrePhotos/librephotos) | A self-hosted open source photo management service. This is the repository of the backend. | ⭐ 7,840 | 2025-11-19 |
+| 444 | [GPTCache](https://github.com/zilliztech/GPTCache) | Semantic cache for LLMs. Fully integrated with LangChain and llama_index.  | ⭐ 7,829 | 2025-11-18 |
+| 445 | [dowhy](https://github.com/py-why/dowhy) | DoWhy is a Python library for causal inference that supports explicit modeling and testing of causal assumptions. DoWhy is based on a unified language for causal inference, combining causal graphical models and potential outcomes frameworks.  | ⭐ 7,822 | 2025-11-19 |
+| 446 | [boxmot](https://github.com/mikel-brostrom/boxmot) | BoxMOT: Pluggable SOTA multi-object tracking modules modules for segmentation, object detection and pose estimation models | ⭐ 7,809 | 2025-11-19 |
+| 447 | [bertviz](https://github.com/jessevig/bertviz) | BertViz: Visualize Attention in NLP Models (BERT, GPT2, BART, etc.)  | ⭐ 7,772 | 2025-11-19 |
+| 448 | [bitsandbytes](https://github.com/bitsandbytes-foundation/bitsandbytes) | Accessible large language models via k-bit quantization for PyTorch. | ⭐ 7,760 | 2025-11-19 |
+| 449 | [mcp-agent](https://github.com/lastmile-ai/mcp-agent) | Build effective agents using Model Context Protocol and simple workflow patterns | ⭐ 7,756 | 2025-11-19 |
+| 450 | [vits](https://github.com/jaywalnut310/vits) | VITS: Conditional Variational Autoencoder with Adversarial Learning for End-to-End Text-to-Speech | ⭐ 7,738 | 2025-11-18 |
+| 451 | [maltrail](https://github.com/stamparm/maltrail) | Malicious traffic detection system | ⭐ 7,712 | 2025-11-19 |
+| 452 | [GLM-130B](https://github.com/zai-org/GLM-130B) | GLM-130B: An Open Bilingual Pre-Trained Model (ICLR 2023) | ⭐ 7,679 | 2025-11-19 |
+| 453 | [stanza](https://github.com/stanfordnlp/stanza) | Stanford NLP Python library for tokenization, sentence segmentation, NER, and parsing of many human languages | ⭐ 7,655 | 2025-11-18 |
+| 454 | [higgs-audio](https://github.com/boson-ai/higgs-audio) | Text-audio foundation model from Boson AI | ⭐ 7,640 | 2025-11-19 |
+| 455 | [backgroundremover](https://github.com/nadermx/backgroundremover) | Background Remover lets you Remove Background from images and video using AI with a simple command line interface that is free and open source. | ⭐ 7,620 | 2025-11-19 |
+| 456 | [GPT2-Chinese](https://github.com/Morizeyao/GPT2-Chinese) | Chinese version of GPT2 training code, using BERT tokenizer. | ⭐ 7,598 | 2025-11-17 |
+| 457 | [TrumpScript](https://github.com/samshadwell/TrumpScript) | Make Python great again | ⭐ 7,597 | 2025-11-18 |
+| 458 | [featuretools](https://github.com/alteryx/featuretools) | An open source python library for automated feature engineering | ⭐ 7,573 | 2025-11-18 |
+| 459 | [universe](https://github.com/openai/universe) | Universe: a software platform for measuring and training an AI's general intelligence across the world's supply of games, websites and other applications. | ⭐ 7,514 | 2025-11-16 |
+| 460 | [generative-models](https://github.com/wiseodd/generative-models) | Collection of generative models, e.g. GAN, VAE in Pytorch and Tensorflow. | ⭐ 7,477 | 2025-11-19 |
+| 461 | [MONAI](https://github.com/Project-MONAI/MONAI) | AI Toolkit for Healthcare Imaging | ⭐ 7,475 | 2025-11-19 |
+| 462 | [R2R](https://github.com/SciPhi-AI/R2R) | SoTA production-ready AI retrieval system. Agentic Retrieval-Augmented Generation (RAG) with a RESTful API. | ⭐ 7,460 | 2025-11-18 |
+| 463 | [PyTorch-VAE](https://github.com/AntixK/PyTorch-VAE) | A Collection of Variational Autoencoders (VAE) in PyTorch. | ⭐ 7,455 | 2025-11-19 |
+| 464 | [azure-search-openai-demo](https://github.com/Azure-Samples/azure-search-openai-demo) | A sample app for the Retrieval-Augmented Generation pattern running in Azure, using Azure AI Search for retrieval and Azure OpenAI large language models  to power ChatGPT-style and Q&A experiences. | ⭐ 7,451 | 2025-11-18 |
+| 465 | [PyTorch-YOLOv3](https://github.com/eriklindernoren/PyTorch-YOLOv3) | Minimal PyTorch implementation of YOLOv3 | ⭐ 7,440 | 2025-11-19 |
+| 466 | [face-alignment](https://github.com/1adrianb/face-alignment) | :fire: 2D and 3D Face alignment library build using pytorch  | ⭐ 7,437 | 2025-11-19 |
+| 467 | [awesome-ai-apps](https://github.com/Arindam200/awesome-ai-apps) | A collection of projects showcasing RAG, agents, workflows, and other AI use cases | ⭐ 7,434 | 2025-11-19 |
+| 468 | [DeepLearning](https://github.com/MingchaoZhu/DeepLearning) | Python for《Deep Learning》，该书为《深度学习》(花书) 数学推导、原理剖析与源码级别代码实现 | ⭐ 7,429 | 2025-11-19 |
+| 469 | [lamda](https://github.com/firerpa/lamda) |  The most powerful Android RPA agent framework, next generation of mobile automation robots. | ⭐ 7,405 | 2025-11-19 |
+| 470 | [silero-vad](https://github.com/snakers4/silero-vad) | Silero VAD: pre-trained enterprise-grade Voice Activity Detector | ⭐ 7,389 | 2025-11-18 |
+| 471 | [PyQt-Fluent-Widgets](https://github.com/zhiyiYo/PyQt-Fluent-Widgets) | A fluent design widgets library based on C++ Qt/PyQt/PySide. Make Qt Great Again. | ⭐ 7,383 | 2025-11-19 |
+| 472 | [pipreqs](https://github.com/bndr/pipreqs) | pipreqs - Generate pip requirements.txt file based on imports of any project. Looking for maintainers to move this project forward. | ⭐ 7,382 | 2025-11-18 |
+| 473 | [TensorLayer](https://github.com/tensorlayer/TensorLayer) | Deep Learning and Reinforcement Learning Library for Scientists and Engineers  | ⭐ 7,377 | 2025-11-17 |
+| 474 | [deep-learning-models](https://github.com/fchollet/deep-learning-models) | Keras code and weights files for popular deep learning models. | ⭐ 7,355 | 2025-11-06 |
+| 475 | [gcn](https://github.com/tkipf/gcn) | Implementation of Graph Convolutional Networks in TensorFlow | ⭐ 7,334 | 2025-11-18 |
+| 476 | [dino](https://github.com/facebookresearch/dino) | PyTorch code for Vision Transformers training with the Self-Supervised learning method DINO | ⭐ 7,304 | 2025-11-19 |
+| 477 | [bup](https://github.com/bup/bup) | Very efficient backup system based on the git packfile format, providing fast incremental saves and global deduplication (among and within files, including virtual machine images). Please post problems or patches to the mailing list for discussion (see the end of the README below). | ⭐ 7,275 | 2025-11-19 |
+| 478 | [ipwndfu](https://github.com/axi0mX/ipwndfu) | open-source jailbreaking tool for many iOS devices | ⭐ 7,256 | 2025-11-17 |
+| 479 | [NarratoAI](https://github.com/linyqh/NarratoAI) | 利用AI大模型，一键解说并剪辑视频； Using AI models to automatically provide commentary and edit videos with a single click. | ⭐ 7,204 | 2025-11-19 |
+| 480 | [dumb-init](https://github.com/Yelp/dumb-init) | A minimal init system for Linux containers | ⭐ 7,198 | 2025-11-19 |
+| 481 | [crawlee-python](https://github.com/apify/crawlee-python) | Crawlee—A web scraping and browser automation library for Python to build reliable crawlers. Extract data for AI, LLMs, RAG, or GPTs. Download HTML, PDF, JPG, PNG, and other files from websites. Works with BeautifulSoup, Playwright, and raw HTTP. Both headful and headless mode. With proxy rotation. | ⭐ 7,185 | 2025-11-19 |
+| 482 | [Mastering-GitHub-Copilot-for-Paired-Programming](https://github.com/microsoft/Mastering-GitHub-Copilot-for-Paired-Programming) | A multi-module course teaching everything you need to know about using GitHub Copilot as an AI Peer Programming resource. | ⭐ 7,184 | 2025-11-19 |
+| 483 | [SlowFast](https://github.com/facebookresearch/SlowFast) | PySlowFast: video understanding codebase from FAIR for reproducing state-of-the-art video models. | ⭐ 7,178 | 2025-11-18 |
+| 484 | [BERTopic](https://github.com/MaartenGr/BERTopic) | Leveraging BERT and c-TF-IDF to create easily interpretable topics.  | ⭐ 7,174 | 2025-11-19 |
+| 485 | [timesfm](https://github.com/google-research/timesfm) | TimesFM (Time Series Foundation Model) is a pretrained time-series foundation model developed by Google Research for time-series forecasting. | ⭐ 7,152 | 2025-11-19 |
+| 486 | [keras-yolo3](https://github.com/qqwweee/keras-yolo3) | A Keras implementation of YOLOv3 (Tensorflow backend) | ⭐ 7,134 | 2025-11-16 |
+| 487 | [BackgroundMattingV2](https://github.com/PeterL1n/BackgroundMattingV2) | Real-Time High-Resolution Background Matting | ⭐ 7,115 | 2025-11-19 |
+| 488 | [Zonos](https://github.com/Zyphra/Zonos) | Zonos-v0.1 is a leading open-weight text-to-speech model trained on more than 200k hours of varied multilingual speech, delivering expressiveness and quality on par with—or even surpassing—top TTS providers. | ⭐ 7,103 | 2025-11-18 |
+| 489 | [pyWhat](https://github.com/bee-san/pyWhat) | 🐸   Identify anything. pyWhat easily lets you identify emails, IP addresses, and more. Feed it a .pcap file or some text and it'll tell you what it is! 🧙‍♀️ | ⭐ 7,088 | 2025-11-18 |
+| 490 | [agent-squad](https://github.com/awslabs/agent-squad) | Flexible and powerful framework for managing multiple AI agents and handling complex conversations | ⭐ 7,087 | 2025-11-19 |
+| 491 | [mmpose](https://github.com/open-mmlab/mmpose) | OpenMMLab Pose Estimation Toolbox and Benchmark. | ⭐ 7,068 | 2025-11-19 |
+| 492 | [imbalanced-learn](https://github.com/scikit-learn-contrib/imbalanced-learn) |  A Python Package to Tackle the Curse of Imbalanced Datasets in Machine Learning | ⭐ 7,064 | 2025-11-18 |
+| 493 | [3d-photo-inpainting](https://github.com/vt-vl-lab/3d-photo-inpainting) | [CVPR 2020] 3D Photography using Context-aware Layered Depth Inpainting | ⭐ 7,058 | 2025-11-13 |
+| 494 | [machine-learning-course](https://github.com/instillai/machine-learning-course) | :speech_balloon: Machine Learning Course with Python:  | ⭐ 7,056 | 2025-11-16 |
+| 495 | [wukong-robot](https://github.com/wzpan/wukong-robot) | 🤖 wukong-robot 是一个简单、灵活、优雅的中文语音对话机器人/智能音箱项目，支持ChatGPT多轮对话能力，还可能是首个支持脑机交互的开源智能音箱项目。 | ⭐ 7,032 | 2025-11-18 |
+| 496 | [autoscraper](https://github.com/alirezamika/autoscraper) | A Smart, Automatic, Fast and Lightweight Web Scraper for Python | ⭐ 7,030 | 2025-11-16 |
+| 497 | [X-AnyLabeling](https://github.com/CVHub520/X-AnyLabeling) | Effortless data labeling with AI support from Segment Anything and other awesome models. | ⭐ 7,010 | 2025-11-19 |
+| 498 | [samurai](https://github.com/yangchris11/samurai) | Official repository of "SAMURAI: Adapting Segment Anything Model for Zero-Shot Visual Tracking with Motion-Aware Memory" | ⭐ 7,002 | 2025-11-19 |
+| 499 | [tensorflow_practice](https://github.com/princewen/tensorflow_practice) | tensorflow实战练习，包括强化学习、推荐系统、nlp等 | ⭐ 6,971 | 2025-11-18 |
+| 500 | [OpenNMT-py](https://github.com/OpenNMT/OpenNMT-py) | Open Source Neural Machine Translation and (Large) Language Models in PyTorch | ⭐ 6,969 | 2025-11-18 |
+| 501 | [SenseVoice](https://github.com/FunAudioLLM/SenseVoice) | Multilingual Voice Understanding Model | ⭐ 6,966 | 2025-11-19 |
+| 502 | [MeloTTS](https://github.com/myshell-ai/MeloTTS) | High-quality multi-lingual text-to-speech library by MyShell.ai. Support English, Spanish, French, Chinese, Japanese and Korean. | ⭐ 6,961 | 2025-11-19 |
+| 503 | [DeepPavlov](https://github.com/deeppavlov/DeepPavlov) | An open source library for deep learning end-to-end dialog systems and chatbots. | ⭐ 6,950 | 2025-11-18 |
+| 504 | [SerpentAI](https://github.com/SerpentAI/SerpentAI) | Game Agent Framework. Helping you create AIs / Bots that learn to play any game you own! | ⭐ 6,944 | 2025-11-19 |
+| 505 | [models](https://github.com/PaddlePaddle/models) | Officially maintained, supported by PaddlePaddle, including CV, NLP, Speech, Rec, TS, big models and so on. | ⭐ 6,941 | 2025-11-08 |
+| 506 | [Mailu](https://github.com/Mailu/Mailu) | Insular email distribution - mail server as Docker images | ⭐ 6,916 | 2025-11-19 |
+| 507 | [ShortGPT](https://github.com/RayVentura/ShortGPT) | 🚀🎬 ShortGPT - Experimental AI framework for youtube shorts / tiktok channel automation | ⭐ 6,906 | 2025-11-19 |
+| 508 | [hug](https://github.com/hugapi/hug) | Embrace the APIs of the future. Hug aims to make developing APIs as simple as possible, but no simpler. | ⭐ 6,905 | 2025-11-08 |
+| 509 | [ml-fastvlm](https://github.com/apple/ml-fastvlm) | This repository contains the official implementation of "FastVLM: Efficient Vision Encoding for Vision Language Models" - CVPR 2025 | ⭐ 6,896 | 2025-11-19 |
+| 510 | [ai-toolkit](https://github.com/ostris/ai-toolkit) | The ultimate training toolkit for finetuning diffusion models | ⭐ 6,893 | 2025-11-19 |
+| 511 | [pix2pixHD](https://github.com/NVIDIA/pix2pixHD) | Synthesizing and manipulating 2048x1024 images with conditional GANs | ⭐ 6,889 | 2025-11-19 |
+| 512 | [Awesome-CoreML-Models](https://github.com/likedan/Awesome-CoreML-Models) | Largest list of models for Core ML (for iOS 11+) | ⭐ 6,865 | 2025-11-18 |
+| 513 | [stylegan3](https://github.com/NVlabs/stylegan3) | Official PyTorch implementation of StyleGAN3 | ⭐ 6,840 | 2025-11-18 |
+| 514 | [DeepLearningFlappyBird](https://github.com/yenchenlin/DeepLearningFlappyBird) | Flappy Bird hack using Deep Reinforcement Learning (Deep Q-learning). | ⭐ 6,791 | 2025-11-15 |
+| 515 | [pdfminer.six](https://github.com/pdfminer/pdfminer.six) | Community maintained fork of pdfminer - we fathom PDF | ⭐ 6,785 | 2025-11-19 |
+| 516 | [ai-goofish-monitor](https://github.com/Usagi-org/ai-goofish-monitor) | 基于 Playwright 和AI过滤的闲鱼多任务实时/定时监控与智能分析工具，配备了功能完善的后台管理界面。帮助用户节省闲鱼商品过滤，能及时找到心仪商品。 | ⭐ 6,745 | 2025-11-19 |
+| 517 | [sdnext](https://github.com/vladmandic/sdnext) | SD.Next: All-in-one WebUI for AI generative image and video creation | ⭐ 6,735 | 2025-11-18 |
+| 518 | [omniparse](https://github.com/adithya-s-k/omniparse) | Ingest, parse, and optimize any data format ➡️ from documents to multimedia ➡️ for enhanced compatibility with GenAI frameworks | ⭐ 6,733 | 2025-11-18 |
+| 519 | [Surprise](https://github.com/NicolasHug/Surprise) | A Python scikit for building and analyzing recommender systems | ⭐ 6,717 | 2025-11-19 |
+| 520 | [xiaogpt](https://github.com/yihong0618/xiaogpt) | Play ChatGPT and other LLM with Xiaomi AI Speaker | ⭐ 6,687 | 2025-11-18 |
+| 521 | [pkuseg-python](https://github.com/lancopku/pkuseg-python) | pkuseg多领域中文分词工具; The pkuseg toolkit for multi-domain Chinese word segmentation | ⭐ 6,667 | 2025-11-19 |
+| 522 | [free-llm-api-resources](https://github.com/cheahjs/free-llm-api-resources) | A list of free LLM inference resources accessible via API. | ⭐ 6,621 | 2025-11-19 |
+| 523 | [mycroft-core](https://github.com/MycroftAI/mycroft-core) | Mycroft Core, the Mycroft Artificial Intelligence platform.  | ⭐ 6,609 | 2025-11-18 |
+| 524 | [openllmetry](https://github.com/traceloop/openllmetry) | Open-source observability for your GenAI or LLM application, based on OpenTelemetry | ⭐ 6,598 | 2025-11-19 |
+| 525 | [Firefly](https://github.com/yangjianxin1/Firefly) | Firefly: 大模型训练工具，支持训练Qwen2.5、Qwen2、Yi1.5、Phi-3、Llama3、Gemma、MiniCPM、Yi、Deepseek、Orion、Xverse、Mixtral-8x7B、Zephyr、Mistral、Baichuan2、Llma2、Llama、Qwen、Baichuan、ChatGLM2、InternLM、Ziya2、Vicuna、Bloom等大模型 | ⭐ 6,591 | 2025-11-18 |
+| 526 | [RsaCtfTool](https://github.com/RsaCtfTool/RsaCtfTool) | RSA attack tool (mainly for ctf) - retrieve private key from weak public key and/or uncipher data | ⭐ 6,561 | 2025-11-19 |
+| 527 | [django-oscar](https://github.com/django-oscar/django-oscar) | Domain-driven e-commerce for Django | ⭐ 6,517 | 2025-11-19 |
+| 528 | [BERT-pytorch](https://github.com/codertimo/BERT-pytorch) | Google AI 2018 BERT pytorch implementation | ⭐ 6,500 | 2025-11-17 |
+| 529 | [street-fighter-ai](https://github.com/linyiLYi/street-fighter-ai) | This is an AI agent for Street Fighter II Champion Edition. | ⭐ 6,499 | 2025-11-18 |
+| 530 | [ESRGAN](https://github.com/xinntao/ESRGAN) | ECCV18 Workshops - Enhanced SRGAN. Champion PIRM Challenge on Perceptual Super-Resolution. The training codes are in BasicSR. | ⭐ 6,494 | 2025-11-19 |
+| 531 | [feast](https://github.com/feast-dev/feast) | The Open Source Feature Store for AI/ML | ⭐ 6,489 | 2025-11-18 |
+| 532 | [mesop](https://github.com/mesop-dev/mesop) | Rapidly build AI apps in Python | ⭐ 6,481 | 2025-11-19 |
+| 533 | [OOTDiffusion](https://github.com/levihsu/OOTDiffusion) | [AAAI 2025] Official implementation of "OOTDiffusion: Outfitting Fusion based Latent Diffusion for Controllable Virtual Try-on" | ⭐ 6,460 | 2025-11-16 |
+| 534 | [mergekit](https://github.com/arcee-ai/mergekit) | Tools for merging pretrained large language models. | ⭐ 6,460 | 2025-11-19 |
+| 535 | [fun-rec](https://github.com/datawhalechina/fun-rec) | 推荐系统入门教程，在线阅读地址：https://datawhalechina.github.io/fun-rec/ | ⭐ 6,458 | 2025-11-19 |
+| 536 | [intentkit](https://github.com/crestalnetwork/intentkit) | An open and fair framework for everyone to build AI agents equipped with powerful skills. Launch your agent, improve the world, your wallet, or both! | ⭐ 6,451 | 2025-11-18 |
+| 537 | [nmt](https://github.com/tensorflow/nmt) | TensorFlow Neural Machine Translation Tutorial | ⭐ 6,451 | 2025-11-18 |
+| 538 | [nlp-recipes](https://github.com/microsoft/nlp-recipes) | Natural Language Processing Best Practices & Examples | ⭐ 6,436 | 2025-11-17 |
+| 539 | [flower](https://github.com/adap/flower) | Flower: A Friendly Federated AI Framework | ⭐ 6,429 | 2025-11-18 |
+| 540 | [garak](https://github.com/NVIDIA/garak) | the LLM vulnerability scanner | ⭐ 6,397 | 2025-11-19 |
+| 541 | [data-science-blogs](https://github.com/rushter/data-science-blogs) | A curated list of data science blogs | ⭐ 6,379 | 2025-11-18 |
+| 542 | [Qwen-VL](https://github.com/QwenLM/Qwen-VL) | The official repo of Qwen-VL (通义千问-VL) chat & pretrained large vision language model proposed by Alibaba Cloud. | ⭐ 6,374 | 2025-11-19 |
+| 543 | [clearml](https://github.com/clearml/clearml) | ClearML - Auto-Magical CI/CD to streamline your AI workload. Experiment Management, Data Management, Pipeline, Orchestration, Scheduling & Serving in one MLOps/LLMOps solution | ⭐ 6,364 | 2025-11-19 |
+| 544 | [ProPainter](https://github.com/sczhou/ProPainter) | [ICCV 2023] ProPainter: Improving Propagation and Transformer for Video Inpainting | ⭐ 6,361 | 2025-11-18 |
+| 545 | [nupic-legacy](https://github.com/numenta/nupic-legacy) | Numenta Platform for Intelligent Computing is an implementation of Hierarchical Temporal Memory (HTM), a theory of intelligence based strictly on the neuroscience of the neocortex. | ⭐ 6,353 | 2025-11-17 |
+| 546 | [mesh-transformer-jax](https://github.com/kingoflolz/mesh-transformer-jax) | Model parallel transformers in JAX and Haiku | ⭐ 6,351 | 2025-11-17 |
+| 547 | [deepchem](https://github.com/deepchem/deepchem) | Democratizing Deep-Learning for Drug Discovery, Quantum Chemistry, Materials Science and Biology | ⭐ 6,339 | 2025-11-19 |
+| 548 | [maybe](https://github.com/p-e-w/maybe) |  :open_file_folder: :rabbit2: :tophat: See what a program does before deciding whether you really want it to happen (NO LONGER MAINTAINED) | ⭐ 6,337 | 2025-11-16 |
+| 549 | [valuecell](https://github.com/ValueCell-ai/valuecell) | ValueCell is a community-driven, multi-agent platform for financial applications. | ⭐ 6,326 | 2025-11-19 |
+| 550 | [pytext](https://github.com/facebookresearch/pytext) | A natural language modeling framework based on PyTorch | ⭐ 6,314 | 2025-11-16 |
+| 551 | [Informer2020](https://github.com/zhouhaoyi/Informer2020) | The GitHub repository for the paper "Informer" accepted by AAAI 2021. | ⭐ 6,308 | 2025-11-19 |
+| 552 | [tensorpack](https://github.com/tensorpack/tensorpack) | A Neural Net Training Interface on TensorFlow, with focus on speed + flexibility | ⭐ 6,302 | 2025-11-18 |
+| 553 | [pytorch-cifar](https://github.com/kuangliu/pytorch-cifar) | 95.47% on CIFAR10 with PyTorch | ⭐ 6,296 | 2025-11-19 |
+| 554 | [BossSensor](https://github.com/Hironsan/BossSensor) | Hide screen when boss is approaching. | ⭐ 6,286 | 2025-11-18 |
+| 555 | [deepo](https://github.com/ufoym/deepo) | Setup and customize deep learning environment in seconds. | ⭐ 6,284 | 2025-11-06 |
+| 556 | [pytorch-metric-learning](https://github.com/KevinMusgrave/pytorch-metric-learning) | The easiest way to use deep metric learning in your application. Modular, flexible, and extensible. Written in PyTorch. | ⭐ 6,252 | 2025-11-17 |
+| 557 | [Lihang](https://github.com/SmirkCao/Lihang) | Statistical learning methods, 统计学习方法(第2版)[李航]  [笔记, 代码, notebook, 参考文献, Errata, lihang] | ⭐ 6,244 | 2025-11-18 |
+| 558 | [scikit-opt](https://github.com/guofei9987/scikit-opt) | Genetic Algorithm, Particle Swarm Optimization, Simulated Annealing, Ant Colony Optimization Algorithm,Immune Algorithm, Artificial Fish Swarm Algorithm, Differential Evolution and TSP(Traveling salesman)  | ⭐ 6,231 | 2025-11-18 |
+| 559 | [courses](https://github.com/SkalskiP/courses) | This repository is a curated collection of links to various courses and resources about Artificial Intelligence (AI) | ⭐ 6,230 | 2025-11-17 |
+| 560 | [LaVague](https://github.com/lavague-ai/LaVague) | Large Action Model framework to develop AI Web Agents | ⭐ 6,203 | 2025-11-18 |
+| 561 | [xlnet](https://github.com/zihangdai/xlnet) | XLNet: Generalized Autoregressive Pretraining for Language Understanding | ⭐ 6,177 | 2025-11-16 |
+| 562 | [pyAudioAnalysis](https://github.com/tyiannak/pyAudioAnalysis) | Python Audio Analysis Library: Feature Extraction, Classification, Segmentation and Applications | ⭐ 6,170 | 2025-11-18 |
+| 563 | [darkflow](https://github.com/thtrieu/darkflow) | Translate darknet to tensorflow. Load trained weights, retrain/fine-tune using tensorflow, export constant graph def to mobile devices | ⭐ 6,155 | 2025-11-18 |
+| 564 | [gpt-fast](https://github.com/meta-pytorch/gpt-fast) | Simple and efficient pytorch-native transformer text generation in <1000 LOC of python. | ⭐ 6,151 | 2025-11-18 |
+| 565 | [UGATIT](https://github.com/taki0112/UGATIT) | Official Tensorflow implementation of U-GAT-IT: Unsupervised Generative Attentional Networks with Adaptive Layer-Instance Normalization for Image-to-Image Translation (ICLR 2020) | ⭐ 6,148 | 2025-11-16 |
+| 566 | [TecoGAN](https://github.com/thunil/TecoGAN) | This repo contains source code and materials for the TEmporally COherent GAN SIGGRAPH project. | ⭐ 6,140 | 2025-11-19 |
+| 567 | [mmdetection3d](https://github.com/open-mmlab/mmdetection3d) | OpenMMLab's next-generation platform for general 3D object detection. | ⭐ 6,132 | 2025-11-19 |
+| 568 | [OLMo](https://github.com/allenai/OLMo) | Modeling, training, eval, and inference code for OLMo | ⭐ 6,127 | 2025-11-18 |
+| 569 | [LMCache](https://github.com/LMCache/LMCache) | Supercharge Your LLM with the Fastest KV Cache Layer | ⭐ 6,115 | 2025-11-19 |
+| 570 | [vectorbt](https://github.com/polakowo/vectorbt) | Find your trading edge, using the fastest engine for backtesting, algorithmic trading, and research.  | ⭐ 6,107 | 2025-11-19 |
+| 571 | [nanodet](https://github.com/RangiLyu/nanodet) | NanoDet-Plus⚡Super fast and lightweight anchor-free object detection model. 🔥Only 980 KB(int8) / 1.8MB (fp16) and run 97FPS on cellphone🔥 | ⭐ 6,100 | 2025-11-18 |
+| 572 | [lit-llama](https://github.com/Lightning-AI/lit-llama) | Implementation of the LLaMA language model based on nanoGPT. Supports flash attention, Int8 and GPTQ 4bit quantization, LoRA and LLaMA-Adapter fine-tuning, pre-training. Apache 2.0-licensed. | ⭐ 6,086 | 2025-11-18 |
+| 573 | [TopDeepLearning](https://github.com/aymericdamien/TopDeepLearning) | A list of popular github projects related to deep learning | ⭐ 6,083 | 2025-11-19 |
+| 574 | [StyleTTS2](https://github.com/yl4579/StyleTTS2) | StyleTTS 2: Towards Human-Level Text-to-Speech through Style Diffusion and Adversarial Training with Large Speech Language Models | ⭐ 6,063 | 2025-11-19 |
+| 575 | [NLWeb](https://github.com/nlweb-ai/NLWeb) | The main repo for NLWeb, implemented in Python. | ⭐ 6,059 | 2025-11-19 |
+| 576 | [FinanceDatabase](https://github.com/JerBouma/FinanceDatabase) | This is a database of 300.000+ symbols containing Equities, ETFs, Funds, Indices, Currencies, Cryptocurrencies and Money Markets. | ⭐ 6,055 | 2025-11-18 |
+| 577 | [FATE](https://github.com/FederatedAI/FATE) | An Industrial Grade Federated Learning Framework | ⭐ 6,007 | 2025-11-19 |
+| 578 | [guardrails](https://github.com/guardrails-ai/guardrails) | Adding guardrails to large language models. | ⭐ 5,999 | 2025-11-19 |
+| 579 | [marvin](https://github.com/PrefectHQ/marvin) | an ambient intelligence library | ⭐ 5,993 | 2025-11-18 |
+| 580 | [deepagents](https://github.com/langchain-ai/deepagents) | Deepagents is an agent harness built on langchain and langgraph. Deep agents are equipped with a planning tool, a filesystem backend, and the ability to spawn subagents - making them well-equipped to handle complex agentic tasks. | ⭐ 5,975 | 2025-11-19 |
+| 581 | [awesome-open-gpt](https://github.com/EwingYangs/awesome-open-gpt) | Collection of Open Source Projects Related to GPT，GPT相关开源项目合集🚀、精选🔥🔥 | ⭐ 5,959 | 2025-11-18 |
+| 582 | [nerf-pytorch](https://github.com/yenchenlin/nerf-pytorch) | A PyTorch implementation of NeRF (Neural Radiance Fields) that reproduces the results. | ⭐ 5,957 | 2025-11-19 |
+| 583 | [snorkel](https://github.com/snorkel-team/snorkel) | A system for quickly generating training data with weak supervision | ⭐ 5,923 | 2025-11-17 |
+| 584 | [gluon-cv](https://github.com/dmlc/gluon-cv) | Gluon CV Toolkit | ⭐ 5,917 | 2025-11-18 |
+| 585 | [chainer](https://github.com/chainer/chainer) | A flexible framework of neural networks for deep learning | ⭐ 5,909 | 2025-11-17 |
+| 586 | [Deep-Reinforcement-Learning-Algorithms-with-PyTorch](https://github.com/p-christ/Deep-Reinforcement-Learning-Algorithms-with-PyTorch) | PyTorch implementations of deep reinforcement learning algorithms and environments | ⭐ 5,898 | 2025-11-18 |
+| 587 | [aim](https://github.com/aimhubio/aim) | Aim 💫 — An easy-to-use & supercharged open-source experiment tracker. | ⭐ 5,865 | 2025-11-18 |
+| 588 | [Liger-Kernel](https://github.com/linkedin/Liger-Kernel) | Efficient Triton Kernels for LLM Training | ⭐ 5,846 | 2025-11-19 |
+| 589 | [ell](https://github.com/MadcowD/ell) | A language model programming library. | ⭐ 5,845 | 2025-11-18 |
+| 590 | [MMdnn](https://github.com/microsoft/MMdnn) | MMdnn is a set of tools to help users inter-operate among different deep learning frameworks. E.g. model conversion and visualization. Convert models between Caffe, Keras, MXNet, Tensorflow, CNTK, PyTorch Onnx and CoreML. | ⭐ 5,815 | 2025-11-07 |
+| 591 | [ByteTrack](https://github.com/FoundationVision/ByteTrack) | [ECCV 2022] ByteTrack: Multi-Object Tracking by Associating Every Detection Box | ⭐ 5,814 | 2025-11-19 |
+| 592 | [ailab](https://github.com/bilibili/ailab) | No description provided | ⭐ 5,799 | 2025-11-18 |
+| 593 | [lora-scripts](https://github.com/Akegarasu/lora-scripts) | SD-Trainer. LoRA & Dreambooth training scripts & GUI use kohya-ss's trainer, for diffusion model. | ⭐ 5,796 | 2025-11-18 |
+| 594 | [AutoRecon](https://github.com/AutoRecon/AutoRecon) | AutoRecon is a multi-threaded network reconnaissance tool which performs automated enumeration of services. | ⭐ 5,794 | 2025-11-18 |
+| 595 | [openstack](https://github.com/openstack/openstack) | Repository tracking all OpenStack repositories as submodules. Mirror of code maintained at opendev.org. | ⭐ 5,737 | 2025-11-19 |
+| 596 | [AidLearning-FrameWork](https://github.com/aidlearning/AidLearning-FrameWork) | 🔥🔥🔥AidLearning is a powerful AIOT development platform, AidLearning builds a linux env supporting GUI, deep learning and visual IDE on Android...Now Aid supports CPU+GPU+NPU for inference with high performance acceleration...Linux on Android or HarmonyOS  | ⭐ 5,729 | 2025-11-18 |
+| 597 | [Claude-Code-Usage-Monitor](https://github.com/Maciek-roboblog/Claude-Code-Usage-Monitor) | Real-time Claude Code usage monitor with predictions and warnings | ⭐ 5,727 | 2025-11-19 |
+| 598 | [YuE](https://github.com/multimodal-art-projection/YuE) | YuE: Open Full-song Music Generation Foundation Model, something similar to Suno.ai but open | ⭐ 5,724 | 2025-11-18 |
+| 599 | [face_classification](https://github.com/oarriaga/face_classification) | Real-time face detection and emotion/gender classification using fer2013/imdb datasets with a keras CNN model and openCV. | ⭐ 5,703 | 2025-11-16 |
+| 600 | [x-transformers](https://github.com/lucidrains/x-transformers) | A concise but complete full-attention transformer with a set of promising experimental features from various papers | ⭐ 5,686 | 2025-11-18 |
+| 601 | [Baichuan-7B](https://github.com/baichuan-inc/Baichuan-7B) | A large-scale 7B pretraining language model developed by BaiChuan-Inc. | ⭐ 5,684 | 2025-11-16 |
+| 602 | [cnn-text-classification-tf](https://github.com/dennybritz/cnn-text-classification-tf) | Convolutional Neural Network for Text Classification in Tensorflow | ⭐ 5,679 | 2025-11-18 |
+| 603 | [Chinese-Text-Classification-Pytorch](https://github.com/649453932/Chinese-Text-Classification-Pytorch) | 中文文本分类，TextCNN，TextRNN，FastText，TextRCNN，BiLSTM_Attention，DPCNN，Transformer，基于pytorch，开箱即用。 | ⭐ 5,675 | 2025-11-15 |
+| 604 | [covid-19-data](https://github.com/owid/covid-19-data) | Data on COVID-19 (coronavirus) cases, deaths, hospitalizations, tests • All countries • Updated daily by Our World in Data | ⭐ 5,661 | 2025-11-13 |
+| 605 | [adversarial-robustness-toolbox](https://github.com/Trusted-AI/adversarial-robustness-toolbox) | Adversarial Robustness Toolbox (ART) - Python Library for Machine Learning Security - Evasion, Poisoning, Extraction, Inference - Red and Blue Teams | ⭐ 5,658 | 2025-11-19 |
+| 606 | [podcastfy](https://github.com/souzatharsis/podcastfy) | An Open Source Python alternative to NotebookLM's podcast feature: Transforming Multimodal Content into Captivating Multilingual Audio Conversations with GenAI | ⭐ 5,642 | 2025-11-19 |
+| 607 | [causalml](https://github.com/uber/causalml) | Uplift modeling and causal inference with machine learning algorithms | ⭐ 5,635 | 2025-11-19 |
+| 608 | [seq2seq](https://github.com/google/seq2seq) | A general-purpose encoder-decoder framework for Tensorflow | ⭐ 5,632 | 2025-11-18 |
+| 609 | [DALLE-pytorch](https://github.com/lucidrains/DALLE-pytorch) | Implementation / replication of DALL-E, OpenAI's Text to Image Transformer, in Pytorch | ⭐ 5,630 | 2025-11-07 |
+| 610 | [tensortrade](https://github.com/tensortrade-org/tensortrade) | An open source reinforcement learning framework for training, evaluating, and deploying robust trading agents. | ⭐ 5,623 | 2025-11-18 |
+| 611 | [doctr](https://github.com/mindee/doctr) | docTR (Document Text Recognition) - a seamless, high-performing & accessible library for OCR-related tasks powered by Deep Learning. | ⭐ 5,622 | 2025-11-19 |
+| 612 | [river](https://github.com/online-ml/river) | 🌊 Online machine learning in Python | ⭐ 5,606 | 2025-11-18 |
+| 613 | [mmf](https://github.com/facebookresearch/mmf) | A modular framework for vision & language multimodal research from Facebook AI Research (FAIR) | ⭐ 5,598 | 2025-11-16 |
+| 614 | [torchtune](https://github.com/meta-pytorch/torchtune) | PyTorch native post-training library | ⭐ 5,595 | 2025-11-19 |
+| 615 | [layout-parser](https://github.com/Layout-Parser/layout-parser) | A Unified Toolkit for Deep Learning Based Document Image Analysis | ⭐ 5,578 | 2025-11-19 |
+| 616 | [gemma_pytorch](https://github.com/google/gemma_pytorch) | The official PyTorch implementation of Google's Gemma models | ⭐ 5,572 | 2025-11-18 |
+| 617 | [keras-rl](https://github.com/keras-rl/keras-rl) | Deep Reinforcement Learning for Keras. | ⭐ 5,555 | 2025-11-19 |
+| 618 | [neural-style](https://github.com/anishathalye/neural-style) | Neural style in TensorFlow! 🎨 | ⭐ 5,550 | 2025-11-02 |
+| 619 | [haipproxy](https://github.com/SpiderClub/haipproxy) | :sparkling_heart: High available distributed ip proxy pool, powerd by Scrapy and Redis | ⭐ 5,542 | 2025-11-18 |
+| 620 | [imagededup](https://github.com/idealo/imagededup) | 😎 Finding duplicate images made easy! | ⭐ 5,533 | 2025-11-19 |
+| 621 | [Learning-to-See-in-the-Dark](https://github.com/cchen156/Learning-to-See-in-the-Dark) | Learning to See in the Dark. CVPR 2018 | ⭐ 5,528 | 2025-11-19 |
+| 622 | [seq2seq-couplet](https://github.com/wb14123/seq2seq-couplet) | Play couplet with seq2seq model. 用深度学习对对联。 | ⭐ 5,507 | 2025-11-14 |
+| 623 | [dnstwist](https://github.com/elceef/dnstwist) | Domain name permutation engine for detecting homograph phishing attacks, typo squatting, and brand impersonation | ⭐ 5,490 | 2025-11-18 |
+| 624 | [gitpitch](https://github.com/gitpitch/gitpitch) | Markdown Presentations for Tech Conferences, Training, Developer Advocates, and Educators. | ⭐ 5,485 | 2025-11-08 |
+| 625 | [parler-tts](https://github.com/huggingface/parler-tts) | Inference and training library for high-quality TTS models. | ⭐ 5,480 | 2025-11-19 |
+| 626 | [chatgpt_telegram_bot](https://github.com/father-bot/chatgpt_telegram_bot) | 💬 Telegram bot with ChatGPT, Python-based, using OpenAI's API. | ⭐ 5,480 | 2025-11-17 |
+| 627 | [PraisonAI](https://github.com/MervinPraison/PraisonAI) | PraisonAI is a production-ready Multi AI Agents framework, designed to create AI Agents to automate and solve problems ranging from simple tasks to complex challenges. It provides a low-code solution to streamline the building and management of multi-agent LLM systems, emphasising simplicity, cus... | ⭐ 5,479 | 2025-11-19 |
+| 628 | [orange3](https://github.com/biolab/orange3) | 🍊 :bar_chart: :bulb: Orange: Interactive data analysis | ⭐ 5,469 | 2025-11-19 |
+| 629 | [captum](https://github.com/meta-pytorch/captum) | Model interpretability and understanding for PyTorch | ⭐ 5,467 | 2025-11-19 |
+| 630 | [klavis](https://github.com/Klavis-AI/klavis) | Klavis AI (YC X25):  MCP integration platforms that let AI agents use tools reliably at any scale | ⭐ 5,463 | 2025-11-18 |
+| 631 | [awesome-pretrained-chinese-nlp-models](https://github.com/lonePatient/awesome-pretrained-chinese-nlp-models) | Awesome Pretrained Chinese NLP Models，高质量中文预训练模型&大模型&多模态模型&大语言模型集合 | ⭐ 5,459 | 2025-11-19 |
+| 632 | [fawkes](https://github.com/Shawn-Shan/fawkes) | Fawkes, privacy preserving tool against facial recognition systems. More info at https://sandlab.cs.uchicago.edu/fawkes | ⭐ 5,453 | 2025-11-18 |
+| 633 | [can-i-take-over-xyz](https://github.com/EdOverflow/can-i-take-over-xyz) | "Can I take over XYZ?" — a list of services and how to claim (sub)domains with dangling DNS records. | ⭐ 5,450 | 2025-11-19 |
+| 634 | [composer](https://github.com/mosaicml/composer) | Supercharge Your Model Training | ⭐ 5,436 | 2025-11-18 |
+| 635 | [tensorflow-wavenet](https://github.com/ibab/tensorflow-wavenet) | A TensorFlow implementation of DeepMind's WaveNet paper | ⭐ 5,433 | 2025-11-10 |
+| 636 | [chaiNNer](https://github.com/chaiNNer-org/chaiNNer) | A node-based image processing GUI aimed at making chaining image processing tasks easy and customizable. Born as an AI upscaling application, chaiNNer has grown into an extremely flexible and powerful programmatic image processing application. | ⭐ 5,430 | 2025-11-18 |
+| 637 | [aiogram](https://github.com/aiogram/aiogram) | aiogram is a modern and fully asynchronous framework for Telegram Bot API written in Python using asyncio | ⭐ 5,429 | 2025-11-18 |
+| 638 | [web3.py](https://github.com/ethereum/web3.py) | A python interface for interacting with the Ethereum blockchain and ecosystem. | ⭐ 5,429 | 2025-11-17 |
+| 639 | [alignment-handbook](https://github.com/huggingface/alignment-handbook) | Robust recipes to align language models with human and AI preferences | ⭐ 5,422 | 2025-11-18 |
+| 640 | [bert4keras](https://github.com/bojone/bert4keras) | keras implement of transformers for humans | ⭐ 5,417 | 2025-11-16 |
+| 641 | [swarms](https://github.com/kyegomez/swarms) | The Enterprise-Grade Production-Ready Multi-Agent Orchestration Framework. Website: https://swarms.ai | ⭐ 5,415 | 2025-11-19 |
+| 642 | [minimind-v](https://github.com/jingyaogong/minimind-v) | 🚀 「大模型」1小时从0训练26M参数的视觉多模态VLM！🌏 Train a 26M-parameter VLM from scratch in just 1 hours!  | ⭐ 5,403 | 2025-11-19 |
+| 643 | [paperless-ng](https://github.com/jonaswinkler/paperless-ng) | A supercharged version of paperless: scan, index and archive all your physical documents | ⭐ 5,399 | 2025-11-13 |
+| 644 | [graph_nets](https://github.com/google-deepmind/graph_nets) | Build Graph Nets in Tensorflow | ⭐ 5,387 | 2025-11-11 |
+| 645 | [pygcn](https://github.com/tkipf/pygcn) | Graph Convolutional Networks in PyTorch | ⭐ 5,381 | 2025-11-16 |
+| 646 | [DeepLabCut](https://github.com/DeepLabCut/DeepLabCut) | Official implementation of DeepLabCut: Markerless pose estimation of user-defined features with deep learning for all animals incl. humans | ⭐ 5,356 | 2025-11-19 |
+| 647 | [TaskingAI](https://github.com/TaskingAI/TaskingAI) | The open source platform for AI-native application development. | ⭐ 5,349 | 2025-11-18 |
+| 648 | [ToolBench](https://github.com/OpenBMB/ToolBench) | [ICLR'24 spotlight] An open platform for training, serving, and evaluating large language model for tool learning. | ⭐ 5,341 | 2025-11-19 |
+| 649 | [SUPIR](https://github.com/Fanghua-Yu/SUPIR) | SUPIR aims at developing Practical Algorithms for Photo-Realistic Image Restoration In the Wild. Our new online demo is also released at suppixel.ai. | ⭐ 5,338 | 2025-11-19 |
+| 650 | [OpenPCDet](https://github.com/open-mmlab/OpenPCDet) | OpenPCDet Toolbox for LiDAR-based 3D Object Detection. | ⭐ 5,336 | 2025-11-18 |
+| 651 | [MoneyPrinterPlus](https://github.com/ddean2009/MoneyPrinterPlus) | AI一键批量生成各类短视频,自动批量混剪短视频,自动把视频发布到抖音,快手,小红书,视频号上,赚钱从来没有这么容易过! 支持本地语音模型chatTTS,fasterwhisper,GPTSoVITS,支持云语音：Azure,阿里云,腾讯云。支持Stable diffusion,comfyUI直接AI生图。Generate short videos with one click using AI LLM,print money together! support:chatTTS,faster-whisper,GPTSoVITS,Azure,tencent Cloud,Ali Cloud. | ⭐ 5,310 | 2025-11-19 |
+| 652 | [cai](https://github.com/aliasrobotics/cai) | Cybersecurity AI (CAI), the framework for AI Security | ⭐ 5,308 | 2025-11-19 |
+| 653 | [pdfminer](https://github.com/euske/pdfminer) | Python PDF Parser (Not actively maintained). Check out pdfminer.six. | ⭐ 5,302 | 2025-11-17 |
+| 654 | [Guardrails](https://github.com/NVIDIA-NeMo/Guardrails) | NeMo Guardrails is an open-source toolkit for easily adding programmable guardrails to LLM-based conversational systems. | ⭐ 5,293 | 2025-11-19 |
+| 655 | [stargan](https://github.com/yunjey/stargan) | StarGAN - Official PyTorch Implementation (CVPR 2018) | ⭐ 5,286 | 2025-11-17 |
+| 656 | [atomic-agents](https://github.com/BrainBlend-AI/atomic-agents) | Building AI agents, atomically | ⭐ 5,285 | 2025-11-19 |
+| 657 | [pointnet](https://github.com/charlesq34/pointnet) | PointNet: Deep Learning on Point Sets for 3D Classification and Segmentation | ⭐ 5,277 | 2025-11-18 |
+| 658 | [RapidOCR](https://github.com/RapidAI/RapidOCR) | 📄 Awesome OCR multiple programing languages toolkits based on ONNXRuntime, OpenVINO, PaddlePaddle and PyTorch. | ⭐ 5,275 | 2025-11-19 |
+| 659 | [DeepLearning.ai-Summary](https://github.com/mbadry1/DeepLearning.ai-Summary) | This repository contains my personal notes and summaries on DeepLearning.ai specialization courses. I've enjoyed every little bit of the course hope you enjoy my notes too. | ⭐ 5,273 | 2025-11-18 |
+| 660 | [Wonder3D](https://github.com/xxlong0/Wonder3D) | Single Image to 3D using Cross-Domain Diffusion for 3D Generation | ⭐ 5,266 | 2025-11-16 |
+| 661 | [superduper](https://github.com/superduper-io/superduper) | Superduper: End-to-end framework for building custom AI applications and agents. | ⭐ 5,227 | 2025-11-18 |
+| 662 | [ssd.pytorch](https://github.com/amdegroot/ssd.pytorch) | A PyTorch Implementation of Single Shot MultiBox Detector | ⭐ 5,225 | 2025-11-12 |
+| 663 | [airweave](https://github.com/airweave-ai/airweave) | Context retrieval for AI agents across apps and databases | ⭐ 5,217 | 2025-11-19 |
+| 664 | [qodo-cover](https://github.com/qodo-ai/qodo-cover) | Qodo-Cover: An AI-Powered Tool for Automated Test Generation and Code Coverage Enhancement! 💻🤖🧪🐞 | ⭐ 5,216 | 2025-11-18 |
+| 665 | [ltp](https://github.com/HIT-SCIR/ltp) | Language Technology Platform | ⭐ 5,204 | 2025-11-19 |
+| 666 | [yolact](https://github.com/dbolya/yolact) | A simple, fully convolutional model for real-time instance segmentation. | ⭐ 5,194 | 2025-11-19 |
+| 667 | [sd-webui-EasyPhoto](https://github.com/aigc-apps/sd-webui-EasyPhoto) | 📷 EasyPhoto \| Your Smart AI Photo Generator. | ⭐ 5,188 | 2025-11-19 |
+| 668 | [ECCV2022-RIFE](https://github.com/hzwer/ECCV2022-RIFE) | ECCV2022 - Real-Time Intermediate Flow Estimation for Video Frame Interpolation | ⭐ 5,187 | 2025-11-19 |
+| 669 | [recon-ng](https://github.com/lanmaster53/recon-ng) | Open Source Intelligence gathering tool aimed at reducing the time spent harvesting information from open sources. | ⭐ 5,168 | 2025-11-18 |
+| 670 | [sketch-code](https://github.com/ashnkumar/sketch-code) | Keras model to generate HTML code from hand-drawn website mockups. Implements an image captioning architecture to drawn source images. | ⭐ 5,150 | 2025-11-13 |
+| 671 | [CodeGen](https://github.com/salesforce/CodeGen) | CodeGen is a family of open-source model for program synthesis. Trained on TPU-v4. Competitive with OpenAI Codex. | ⭐ 5,149 | 2025-11-18 |
+| 672 | [FunClip](https://github.com/modelscope/FunClip) | Open-source, accurate and easy-to-use video speech recognition & clipping tool, LLM based AI clipping intergrated. | ⭐ 5,148 | 2025-11-19 |
+| 673 | [Augmentor](https://github.com/mdbloice/Augmentor) | Image augmentation library in Python for machine learning. | ⭐ 5,146 | 2025-11-18 |
+| 674 | [Memori](https://github.com/GibsonAI/Memori) | Open-Source Memory Engine for LLMs, AI Agents & Multi-Agent Systems | ⭐ 5,137 | 2025-11-19 |
+| 675 | [GLaDOS](https://github.com/dnhkng/GLaDOS) | This is the Personality Core for GLaDOS, the first steps towards a real-life implementation of the AI from the Portal series by Valve. | ⭐ 5,132 | 2025-11-19 |
+| 676 | [have-fun-with-machine-learning](https://github.com/humphd/have-fun-with-machine-learning) | An absolute beginner's guide to Machine Learning and Image Classification with Neural Networks | ⭐ 5,118 | 2025-11-09 |
+| 677 | [LSTM-Neural-Network-for-Time-Series-Prediction](https://github.com/jaungiers/LSTM-Neural-Network-for-Time-Series-Prediction) | LSTM built using Keras Python package to predict time series steps and sequences. Includes sin wave and stock market data | ⭐ 5,116 | 2025-11-18 |
+| 678 | [Synonyms](https://github.com/chatopera/Synonyms) | :herb: 中文近义词：聊天机器人，智能问答工具包 | ⭐ 5,098 | 2025-11-18 |
+| 679 | [moco](https://github.com/facebookresearch/moco) | PyTorch implementation of MoCo: https://arxiv.org/abs/1911.05722 | ⭐ 5,093 | 2025-11-17 |
+| 680 | [SimSwap](https://github.com/neuralchen/SimSwap) | An arbitrary face-swapping framework on images and videos with one single trained model! | ⭐ 5,088 | 2025-11-18 |
+| 681 | [opencv-python](https://github.com/opencv/opencv-python) | Automated CI toolchain to produce precompiled opencv-python, opencv-python-headless, opencv-contrib-python and opencv-contrib-python-headless packages. | ⭐ 5,087 | 2025-11-19 |
+| 682 | [mlxtend](https://github.com/rasbt/mlxtend) | A library of extension and helper modules for Python's data analysis and machine learning libraries. | ⭐ 5,085 | 2025-11-18 |
+| 683 | [genai-stack](https://github.com/docker/genai-stack) | Langchain + Docker + Neo4j + Ollama | ⭐ 5,083 | 2025-11-19 |
+| 684 | [iScript](https://github.com/PeterDing/iScript) | 各种脚本 -- 关于 虾米 xiami.com, 百度网盘 pan.baidu.com, 115网盘 115.com, 网易音乐 music.163.com, 百度音乐 music.baidu.com, 360网盘/云盘 yunpan.cn, 视频解析 flvxz.com, bt torrent ↔ magnet, ed2k 搜索, tumblr 图片下载, unzip | ⭐ 5,081 | 2025-11-17 |
+| 685 | [Awesome-Prompt-Engineering](https://github.com/promptslab/Awesome-Prompt-Engineering) | This repository contains a hand-curated resources for Prompt Engineering with a focus on Generative Pre-trained Transformer (GPT), ChatGPT, PaLM etc  | ⭐ 5,080 | 2025-11-18 |
+| 686 | [agentops](https://github.com/AgentOps-AI/agentops) | Python SDK for AI agent monitoring, LLM cost tracking, benchmarking, and more. Integrates with most LLMs and agent frameworks including CrewAI, Agno, OpenAI Agents SDK, Langchain, Autogen, AG2, and CamelAI | ⭐ 5,070 | 2025-11-19 |
+| 687 | [gluonts](https://github.com/awslabs/gluonts) | Probabilistic time series modeling in Python | ⭐ 5,060 | 2025-11-18 |
+| 688 | [pytorch-OpCounter](https://github.com/Lyken17/pytorch-OpCounter) | Count the MACs / FLOPs of your PyTorch model. | ⭐ 5,058 | 2025-11-17 |
+| 689 | [facenet-pytorch](https://github.com/timesler/facenet-pytorch) | Pretrained Pytorch face detection (MTCNN) and facial recognition (InceptionResnet) models | ⭐ 5,057 | 2025-11-17 |
+| 690 | [semantic-segmentation-pytorch](https://github.com/CSAILVision/semantic-segmentation-pytorch) | Pytorch implementation for Semantic Segmentation/Scene Parsing on MIT ADE20K dataset | ⭐ 5,057 | 2025-11-19 |
+| 691 | [tf-quant-finance](https://github.com/google/tf-quant-finance) | High-performance TensorFlow library for quantitative finance. | ⭐ 5,052 | 2025-11-18 |
+| 692 | [pytorch-template](https://github.com/victoresque/pytorch-template) | PyTorch deep learning projects made easy. | ⭐ 5,043 | 2025-11-19 |
+| 693 | [Open-LLM-VTuber](https://github.com/Open-LLM-VTuber/Open-LLM-VTuber) | Talk to any LLM with hands-free voice interaction, voice interruption, and Live2D taking face running locally across platforms | ⭐ 5,037 | 2025-11-19 |
+| 694 | [lightfm](https://github.com/lyst/lightfm) | A Python implementation of LightFM, a hybrid recommendation algorithm. | ⭐ 5,031 | 2025-11-18 |
+| 695 | [coremltools](https://github.com/apple/coremltools) | Core ML tools contain supporting tools for Core ML model conversion, editing, and validation. | ⭐ 5,027 | 2025-11-18 |
+| 696 | [zenml](https://github.com/zenml-io/zenml) | ZenML 🙏: One AI Platform from Pipelines to Agents. https://zenml.io. | ⭐ 5,020 | 2025-11-19 |
+| 697 | [AniPortrait](https://github.com/Zejun-Yang/AniPortrait) | AniPortrait: Audio-Driven Synthesis of Photorealistic Portrait Animation | ⭐ 5,014 | 2025-11-18 |
+| 698 | [potpie](https://github.com/potpie-ai/potpie) | Prompt-To-Agent : Create custom engineering agents for your codebase | ⭐ 5,010 | 2025-11-19 |
+| 699 | [blackbird](https://github.com/p1ngul1n0/blackbird) | An OSINT tool to search for accounts by username and email in social networks. | ⭐ 5,010 | 2025-11-19 |
+| 700 | [lightning-hydra-template](https://github.com/ashleve/lightning-hydra-template) | PyTorch Lightning + Hydra. A very user-friendly template for ML experimentation.  ⚡🔥⚡ | ⭐ 5,001 | 2025-11-19 |
+| 701 | [marqo](https://github.com/marqo-ai/marqo) | Unified embedding generation and search engine. Also available on cloud - cloud.marqo.ai | ⭐ 4,990 | 2025-11-17 |
+| 702 | [AutoGPTQ](https://github.com/AutoGPTQ/AutoGPTQ) | An easy-to-use LLMs quantization package with user-friendly apis, based on GPTQ algorithm. | ⭐ 4,989 | 2025-11-16 |
+| 703 | [xtuner](https://github.com/InternLM/xtuner) | A Next-Generation Training Engine Built for Ultra-Large MoE Models | ⭐ 4,988 | 2025-11-19 |
+| 704 | [gdown](https://github.com/wkentaro/gdown) | Google Drive Public File Downloader when Curl/Wget Fails | ⭐ 4,966 | 2025-11-18 |
+| 705 | [kaolin](https://github.com/NVIDIAGameWorks/kaolin) | A PyTorch Library for Accelerating 3D Deep Learning Research | ⭐ 4,958 | 2025-11-18 |
+| 706 | [MuseTalk](https://github.com/TMElyralab/MuseTalk) | MuseTalk: Real-Time High Quality Lip Synchorization with Latent Space Inpainting | ⭐ 4,952 | 2025-11-19 |
+| 707 | [EagleEye](https://github.com/ThoughtfulDev/EagleEye) | Stalk your Friends. Find their Instagram, FB and Twitter Profiles using Image Recognition and Reverse Image Search. | ⭐ 4,945 | 2025-11-18 |
+| 708 | [sahi](https://github.com/obss/sahi) | Framework agnostic sliced/tiled inference + interactive ui + error analysis plots | ⭐ 4,941 | 2025-11-18 |
+| 709 | [textgenrnn](https://github.com/minimaxir/textgenrnn) | Easily train your own text-generating neural network of any size and complexity on any text dataset with a few lines of code. | ⭐ 4,932 | 2025-11-04 |
+| 710 | [Flask-AppBuilder](https://github.com/dpgaspar/Flask-AppBuilder) | Simple and rapid application development framework, built on top of Flask. includes detailed security, auto CRUD generation for your models, google charts and much more. Demo (login with guest/welcome) - http://flaskappbuilder.pythonanywhere.com/ | ⭐ 4,924 | 2025-11-19 |
+| 711 | [ottomator-agents](https://github.com/coleam00/ottomator-agents) | All the open source AI Agents hosted on the oTTomator Live Agent Studio platform! | ⭐ 4,915 | 2025-11-19 |
+| 712 | [aiortc](https://github.com/aiortc/aiortc) | WebRTC and ORTC implementation for Python using asyncio | ⭐ 4,911 | 2025-11-18 |
+| 713 | [wenet](https://github.com/wenet-e2e/wenet) | Production First and Production Ready End-to-End Speech Recognition Toolkit | ⭐ 4,905 | 2025-11-18 |
+| 714 | [segmentation_models](https://github.com/qubvel/segmentation_models) | Segmentation models with pretrained backbones. Keras and TensorFlow Keras. | ⭐ 4,895 | 2025-11-17 |
+| 715 | [BlenderGPT](https://github.com/gd3kr/BlenderGPT) | Use commands in English to control Blender with OpenAI's GPT-4 | ⭐ 4,884 | 2025-11-18 |
+| 716 | [clarity-upscaler](https://github.com/philz1337x/clarity-upscaler) | Clarity AI \| AI Image Upscaler & Enhancer - free and open-source Magnific Alternative | ⭐ 4,873 | 2025-11-18 |
+| 717 | [muzic](https://github.com/microsoft/muzic) | Muzic: Music Understanding and Generation with Artificial Intelligence | ⭐ 4,872 | 2025-11-18 |
+| 718 | [vaderSentiment](https://github.com/cjhutto/vaderSentiment) | VADER Sentiment Analysis. VADER (Valence Aware Dictionary and sEntiment Reasoner) is a lexicon and rule-based sentiment analysis tool that is specifically attuned to sentiments expressed in social media, and works well on texts from other domains.  | ⭐ 4,871 | 2025-11-18 |
+| 719 | [CoDeF](https://github.com/ant-research/CoDeF) | [CVPR'24 Highlight] Official PyTorch implementation of CoDeF: Content Deformation Fields for Temporally Consistent Video Processing | ⭐ 4,867 | 2025-11-18 |
+| 720 | [BERT-BiLSTM-CRF-NER](https://github.com/macanv/BERT-BiLSTM-CRF-NER) | Tensorflow solution of NER task Using BiLSTM-CRF model with Google BERT Fine-tuning And private Server services | ⭐ 4,867 | 2025-11-17 |
+| 721 | [awesome-mlops](https://github.com/kelvins/awesome-mlops) | :sunglasses: A curated list of awesome MLOps tools | ⭐ 4,853 | 2025-11-18 |
+| 722 | [RedPajama-Data](https://github.com/togethercomputer/RedPajama-Data) | The RedPajama-Data repository contains code for preparing large datasets for training large language models. | ⭐ 4,851 | 2025-11-18 |
+| 723 | [pytorch-examples](https://github.com/jcjohnson/pytorch-examples) | Simple examples to introduce PyTorch | ⭐ 4,844 | 2025-11-19 |
+| 724 | [torch2trt](https://github.com/NVIDIA-AI-IOT/torch2trt) | An easy to use PyTorch to TensorRT converter | ⭐ 4,829 | 2025-11-17 |
+| 725 | [mmaction2](https://github.com/open-mmlab/mmaction2) | OpenMMLab's Next Generation Video Understanding Toolbox and Benchmark | ⭐ 4,814 | 2025-11-19 |
+| 726 | [image-super-resolution](https://github.com/idealo/image-super-resolution) | 🔎 Super-scale your images and run experiments with Residual Dense and Adversarial Networks. | ⭐ 4,796 | 2025-11-19 |
+| 727 | [AIOS](https://github.com/agiresearch/AIOS) | AIOS: AI Agent Operating System | ⭐ 4,793 | 2025-11-18 |
+| 728 | [genshin_auto_fish](https://github.com/IrisRainbowNeko/genshin_auto_fish) | 基于深度强化学习的原神自动钓鱼AI | ⭐ 4,787 | 2025-11-18 |
+| 729 | [OpenPrompt](https://github.com/thunlp/OpenPrompt) | An Open-Source Framework for Prompt-Learning. | ⭐ 4,767 | 2025-11-19 |
+| 730 | [argilla](https://github.com/argilla-io/argilla) | Argilla is a collaboration tool for AI engineers and domain experts to build high-quality datasets | ⭐ 4,750 | 2025-11-19 |
+| 731 | [h8mail](https://github.com/khast3x/h8mail) | Email OSINT & Password breach hunting tool, locally or using premium services. Supports chasing down related email | ⭐ 4,727 | 2025-11-18 |
+| 732 | [trlx](https://github.com/CarperAI/trlx) | A repo for distributed training of language models with Reinforcement Learning via Human Feedback (RLHF) | ⭐ 4,726 | 2025-11-18 |
+| 733 | [torchtitan](https://github.com/pytorch/torchtitan) | A PyTorch native platform for training generative AI models | ⭐ 4,724 | 2025-11-19 |
+| 734 | [Sana](https://github.com/NVlabs/Sana) | SANA: Efficient High-Resolution Image Synthesis with Linear Diffusion Transformer | ⭐ 4,719 | 2025-11-18 |
+| 735 | [h2o-llmstudio](https://github.com/h2oai/h2o-llmstudio) | H2O LLM Studio - a framework and no-code GUI for fine-tuning LLMs. Documentation: https://docs.h2o.ai/h2o-llmstudio/ | ⭐ 4,718 | 2025-11-18 |
+| 736 | [ignite](https://github.com/pytorch/ignite) | High-level library to help with training and evaluating neural networks in PyTorch flexibly and transparently. | ⭐ 4,714 | 2025-11-19 |
+| 737 | [sports](https://github.com/roboflow/sports) | computer vision and sports | ⭐ 4,704 | 2025-11-19 |
+| 738 | [pytorch-cifar100](https://github.com/weiaicunzai/pytorch-cifar100) | Practice on cifar100(ResNet, DenseNet, VGG, GoogleNet, InceptionV3, InceptionV4, Inception-ResNetv2, Xception, Resnet In Resnet, ResNext,ShuffleNet, ShuffleNetv2, MobileNet, MobileNetv2, SqueezeNet, NasNet, Residual Attention Network, SENet, WideResNet) | ⭐ 4,695 | 2025-11-18 |
+| 739 | [AITemplate](https://github.com/facebookincubator/AITemplate) | AITemplate is a Python framework which renders neural network into high performance CUDA/HIP C++ code. Specialized for FP16 TensorCore (NVIDIA GPU) and MatrixCore (AMD GPU) inference. | ⭐ 4,693 | 2025-11-18 |
+| 740 | [cube-studio](https://github.com/tencentmusic/cube-studio) | cube studio开源云原生一站式机器学习/深度学习/大模型AI平台，mlops算法链路全流程，算力租赁平台，notebook在线开发，拖拉拽任务流pipeline编排，多机多卡分布式训练，超参搜索，推理服务VGPU虚拟化，边缘计算，标注平台自动化标注，deepseek等大模型sft微调/奖励模型/强化学习训练，vllm/ollama/mindie大模型多机推理，私有知识库，AI模型市场，支持国产cpu/gpu/npu 昇腾生态，支持RDMA，支持pytorch/tf/mxnet/deepspeed/paddle/colossalai/horovod/ray/volcano等分布式 | ⭐ 4,687 | 2025-11-18 |
+| 741 | [mmocr](https://github.com/open-mmlab/mmocr) | OpenMMLab Text Detection, Recognition and Understanding Toolbox | ⭐ 4,682 | 2025-11-19 |
+| 742 | [aci](https://github.com/aipotheosis-labs/aci) | ACI.dev is the open source tool-calling platform that hooks up 600+ tools into any agentic IDE or custom AI agent through direct function calling or a unified MCP server. The birthplace of VibeOps. | ⭐ 4,673 | 2025-11-18 |
+| 743 | [deep-person-reid](https://github.com/KaiyangZhou/deep-person-reid) | Torchreid: Deep learning person re-identification in PyTorch. | ⭐ 4,669 | 2025-11-17 |
+| 744 | [pytorch-forecasting](https://github.com/sktime/pytorch-forecasting) | Time series forecasting with PyTorch | ⭐ 4,659 | 2025-11-18 |
+| 745 | [handwriting-synthesis](https://github.com/sjvasquez/handwriting-synthesis) | Handwriting Synthesis with RNNs ✏️ | ⭐ 4,656 | 2025-11-18 |
+| 746 | [DiffSinger](https://github.com/MoonInTheRiver/DiffSinger) | DiffSinger: Singing Voice Synthesis via Shallow Diffusion Mechanism (SVS & TTS); AAAI 2022; Official code | ⭐ 4,655 | 2025-11-18 |
+| 747 | [Deep-Learning-21-Examples](https://github.com/hzy46/Deep-Learning-21-Examples) | 《21个项目玩转深度学习———基于TensorFlow的实践详解》配套代码 | ⭐ 4,640 | 2025-11-19 |
+| 748 | [deep-learning-roadmap](https://github.com/instillai/deep-learning-roadmap) | :satellite: All You Need to Know About Deep Learning - A kick-starter | ⭐ 4,639 | 2025-11-18 |
+| 749 | [Awesome-PyTorch-Chinese](https://github.com/INTERMT/Awesome-PyTorch-Chinese) | 【干货】史上最全的PyTorch学习资源汇总 | ⭐ 4,633 | 2025-11-19 |
+| 750 | [stable-diffusion-videos](https://github.com/nateraw/stable-diffusion-videos) | Create 🔥 videos with Stable Diffusion by exploring the latent space and morphing between text prompts | ⭐ 4,630 | 2025-11-19 |
+| 751 | [adetailer](https://github.com/Bing-su/adetailer) | Auto detecting, masking and inpainting with detection model. | ⭐ 4,615 | 2025-11-19 |
+| 752 | [AnimeGAN](https://github.com/TachibanaYoshino/AnimeGAN) | A Tensorflow implementation of AnimeGAN for fast photo animation  ! This is the Open source of the paper 「AnimeGAN: a novel lightweight GAN for photo animation」, which uses the GAN framwork to transform real-world photos into anime images. | ⭐ 4,592 | 2025-11-18 |
+| 753 | [statsforecast](https://github.com/Nixtla/statsforecast) | Lightning ⚡️ fast forecasting with statistical and econometric models. | ⭐ 4,591 | 2025-11-18 |
+| 754 | [align-anything](https://github.com/PKU-Alignment/align-anything) | Align Anything: Training All-modality Model with Feedback | ⭐ 4,591 | 2025-11-19 |
+| 755 | [Pointnet_Pointnet2_pytorch](https://github.com/yanx27/Pointnet_Pointnet2_pytorch) | PointNet and PointNet++ implemented by pytorch (pure python) and on ModelNet, ShapeNet and S3DIS. | ⭐ 4,563 | 2025-11-19 |
+| 756 | [usbkill](https://github.com/hephaest0s/usbkill) | « usbkill » is an anti-forensic kill-switch that waits for a change on your USB ports and then immediately shuts down your computer. | ⭐ 4,563 | 2025-11-17 |
+| 757 | [hexstrike-ai](https://github.com/0x4m4/hexstrike-ai) | HexStrike AI MCP Agents is an advanced MCP server that lets AI agents (Claude, GPT, Copilot, etc.) autonomously run 150+ cybersecurity tools for automated pentesting, vulnerability discovery, bug bounty automation, and security research. Seamlessly bridge LLMs with real-world offensive security c... | ⭐ 4,558 | 2025-11-19 |
+| 758 | [TAICHI-flet](https://github.com/moshstudio/TAICHI-flet) | 基于flet的一款windows桌面应用，实现了浏览图片、音乐、小说、漫画、各种资源的功能。 | ⭐ 4,555 | 2025-11-19 |
+| 759 | [tree-of-thoughts](https://github.com/kyegomez/tree-of-thoughts) | Plug in and Play Implementation of Tree of Thoughts: Deliberate Problem Solving with Large Language Models that Elevates Model Reasoning by atleast 70%  | ⭐ 4,553 | 2025-11-18 |
+| 760 | [serenata-de-amor](https://github.com/okfn-brasil/serenata-de-amor) | 🕵 Artificial Intelligence for social control of public administration \| **This repository does not receive frequent updates. Check out the README** | ⭐ 4,549 | 2025-11-19 |
+| 761 | [disposable-email-domains](https://github.com/disposable-email-domains/disposable-email-domains) | a list of disposable email domains | ⭐ 4,545 | 2025-11-19 |
+| 762 | [transformerlab-app](https://github.com/transformerlab/transformerlab-app) | Open Source Application for Advanced LLM + Diffusion Engineering: interact, train, fine-tune, and evaluate large language models on your own computer. | ⭐ 4,530 | 2025-11-19 |
+| 763 | [pytorch-YOLOv4](https://github.com/Tianxiaomo/pytorch-YOLOv4) | PyTorch ,ONNX and TensorRT implementation of YOLOv4 | ⭐ 4,527 | 2025-11-16 |
+| 764 | [self-instruct](https://github.com/yizhongw/self-instruct) | Aligning pretrained language models with instruction data generated by themselves. | ⭐ 4,524 | 2025-11-19 |
+| 765 | [ml-road](https://github.com/yanshengjia/ml-road) | Machine Learning and Agentic AI Resources, Practice and Research | ⭐ 4,523 | 2025-11-18 |
+| 766 | [autotrain-advanced](https://github.com/huggingface/autotrain-advanced) | 🤗 AutoTrain Advanced | ⭐ 4,521 | 2025-11-16 |
+| 767 | [efficient-kan](https://github.com/Blealtan/efficient-kan) | An efficient pure-PyTorch implementation of Kolmogorov-Arnold Network (KAN). | ⭐ 4,513 | 2025-11-19 |
+| 768 | [TensorFlow-World](https://github.com/astorfi/TensorFlow-World) | :earth_americas: Simple and ready-to-use tutorials for TensorFlow | ⭐ 4,509 | 2025-11-10 |
+| 769 | [Deep-reinforcement-learning-with-pytorch](https://github.com/sweetice/Deep-reinforcement-learning-with-pytorch) | PyTorch implementation of DQN, AC,  ACER, A2C, A3C, PG,  DDPG, TRPO, PPO, SAC, TD3 and .... | ⭐ 4,503 | 2025-11-18 |
+| 770 | [datasets](https://github.com/tensorflow/datasets) | TFDS is a collection of datasets ready to use with TensorFlow, Jax, ... | ⭐ 4,499 | 2025-11-18 |
+| 771 | [Integuru](https://github.com/Integuru-AI/Integuru) | The first AI agent that builds permissionless integrations through reverse engineering platforms' internal APIs. | ⭐ 4,497 | 2025-11-17 |
+| 772 | [pyinfra](https://github.com/pyinfra-dev/pyinfra) | 🔧 pyinfra turns Python code into shell commands and runs them on your servers. Execute ad-hoc commands and write declarative operations. Target SSH servers, local machine and Docker containers. Fast and scales from one server to thousands. | ⭐ 4,484 | 2025-11-18 |
+| 773 | [DrQA](https://github.com/facebookresearch/DrQA) | Reading Wikipedia to Answer Open-Domain Questions | ⭐ 4,483 | 2025-11-14 |
+| 774 | [Merlion](https://github.com/salesforce/Merlion) | Merlion: A Machine Learning Framework for Time Series Intelligence | ⭐ 4,448 | 2025-11-17 |
+| 775 | [myGPTReader](https://github.com/myreader-io/myGPTReader) | A community-driven way to read and chat with AI bots - powered by chatGPT. | ⭐ 4,440 | 2025-11-17 |
+| 776 | [transformer](https://github.com/Kyubyong/transformer) | A TensorFlow Implementation of the Transformer: Attention Is All You Need | ⭐ 4,438 | 2025-11-17 |
+| 777 | [DouZero](https://github.com/kwai/DouZero) | [ICML 2021] DouZero: Mastering DouDizhu with Self-Play Deep Reinforcement Learning \| 斗地主AI | ⭐ 4,438 | 2025-11-19 |
+| 778 | [mlfinlab](https://github.com/hudson-and-thames/mlfinlab) | MlFinLab helps portfolio managers and traders who want to leverage the power of machine learning by providing reproducible, interpretable, and easy to use tools.  | ⭐ 4,431 | 2025-11-19 |
+| 779 | [basic-pitch](https://github.com/spotify/basic-pitch) | A lightweight yet powerful audio-to-MIDI converter with pitch bend detection | ⭐ 4,430 | 2025-11-18 |
+| 780 | [RT-DETR](https://github.com/lyuwenyu/RT-DETR) | [CVPR 2024] Official RT-DETR (RTDETR paddle pytorch), Real-Time DEtection TRansformer, DETRs Beat YOLOs on Real-time Object Detection. 🔥 🔥 🔥  | ⭐ 4,429 | 2025-11-19 |
+| 781 | [AiNiee](https://github.com/NEKOparapa/AiNiee) | 一款专注于Ai翻译的工具，一键自动翻译RPG SLG游戏，Epub TXT小说，Srt Vtt Lrc字幕，Word MD文档等等复杂长文本。 | ⭐ 4,429 | 2025-11-19 |
+| 782 | [LEANN](https://github.com/yichuan-w/LEANN) | RAG on Everything with LEANN. Enjoy 97% storage savings while running a fast, accurate, and 100% private RAG application on your personal device. | ⭐ 4,424 | 2025-11-19 |
+| 783 | [Kiln](https://github.com/Kiln-AI/Kiln) | Easily build AI systems with Evals, RAG, Agents, fine-tuning, synthetic data, and more. | ⭐ 4,404 | 2025-11-18 |
+| 784 | [keras-retinanet](https://github.com/fizyr/keras-retinanet) | Keras implementation of RetinaNet object detection. | ⭐ 4,394 | 2025-11-14 |
+| 785 | [stylegan2-ada-pytorch](https://github.com/NVlabs/stylegan2-ada-pytorch) | StyleGAN2-ADA - Official PyTorch implementation | ⭐ 4,391 | 2025-11-19 |
+| 786 | [yellowbrick](https://github.com/DistrictDataLabs/yellowbrick) | Visual analysis and diagnostic tools to facilitate machine learning model selection. | ⭐ 4,382 | 2025-11-18 |
+| 787 | [rf-detr](https://github.com/roboflow/rf-detr) | RF-DETR is a real-time object detection and segmentation model architecture developed by Roboflow, SOTA on COCO and designed for fine-tuning. | ⭐ 4,374 | 2025-11-19 |
+| 788 | [picard](https://github.com/metabrainz/picard) | Picard is a cross-platform music tagger powered by the MusicBrainz database | ⭐ 4,374 | 2025-11-18 |
+| 789 | [Person_reID_baseline_pytorch](https://github.com/layumi/Person_reID_baseline_pytorch) | :bouncing_ball_person: Pytorch ReID: A tiny, friendly, strong pytorch implement of person re-id / vehicle re-id baseline. Tutorial 👉https://github.com/layumi/Person_reID_baseline_pytorch/tree/master/tutorial | ⭐ 4,361 | 2025-11-18 |
+| 790 | [Ad-papers](https://github.com/wzhe06/Ad-papers) | Papers on Computational Advertising | ⭐ 4,359 | 2025-11-18 |
+| 791 | [llm-foundry](https://github.com/mosaicml/llm-foundry) | LLM training code for Databricks foundation models | ⭐ 4,355 | 2025-11-16 |
+| 792 | [whitelist](https://github.com/anudeepND/whitelist) | A simple tool to add commonly white listed domains to your Pi-Hole setup.  | ⭐ 4,352 | 2025-11-16 |
+| 793 | [Tensorflow-Tutorial](https://github.com/MorvanZhou/Tensorflow-Tutorial) | Tensorflow tutorial from basic to hard, 莫烦Python 中文AI教学 | ⭐ 4,350 | 2025-11-08 |
+| 794 | [Bert-Chinese-Text-Classification-Pytorch](https://github.com/649453932/Bert-Chinese-Text-Classification-Pytorch) | 使用Bert，ERNIE，进行中文文本分类 | ⭐ 4,349 | 2025-11-18 |
+| 795 | [sacred](https://github.com/IDSIA/sacred) | Sacred is a tool to help you configure, organize, log and reproduce experiments developed at IDSIA. | ⭐ 4,343 | 2025-11-15 |
+| 796 | [deep-daze](https://github.com/lucidrains/deep-daze) | Simple command line tool for text to image generation using OpenAI's CLIP and Siren (Implicit neural representation network). Technique was originally created by https://twitter.com/advadnoun | ⭐ 4,341 | 2025-11-17 |
+| 797 | [chronos-forecasting](https://github.com/amazon-science/chronos-forecasting) | Chronos: Pretrained Models for Time Series Forecasting | ⭐ 4,337 | 2025-11-19 |
+| 798 | [Efficient-AI-Backbones](https://github.com/huawei-noah/Efficient-AI-Backbones) | Efficient AI Backbones including GhostNet, TNT and MLP, developed by Huawei Noah's Ark Lab. | ⭐ 4,334 | 2025-11-18 |
+| 799 | [XianyuAutoAgent](https://github.com/shaxiu/XianyuAutoAgent) | 智能闲鱼客服机器人系统：专为闲鱼平台打造的AI值守解决方案，实现闲鱼平台7×24小时自动化值守，支持多专家协同决策、智能议价和上下文感知对话。 | ⭐ 4,333 | 2025-11-19 |
+| 800 | [Ghost-Downloader-3](https://github.com/XiaoYouChR/Ghost-Downloader-3) | A cross-platform QUIC AI-boost fluent-design multi-threaded downloader built with Python. | ⭐ 4,331 | 2025-11-18 |
+| 801 | [MedicalGPT](https://github.com/shibing624/MedicalGPT) | MedicalGPT: Training Your Own Medical GPT Model with ChatGPT Training Pipeline. 训练医疗大模型，实现了包括增量预训练(PT)、有监督微调(SFT)、RLHF、DPO、ORPO、GRPO。 | ⭐ 4,330 | 2025-11-19 |
+| 802 | [dm_control](https://github.com/google-deepmind/dm_control) | Google DeepMind's software stack for physics-based simulation and Reinforcement Learning environments, using MuJoCo. | ⭐ 4,327 | 2025-11-19 |
+| 803 | [open_model_zoo](https://github.com/openvinotoolkit/open_model_zoo) | Pre-trained Deep Learning models and demos (high quality and extremely fast) | ⭐ 4,312 | 2025-11-18 |
+| 804 | [preswald](https://github.com/StructuredLabs/preswald) | Preswald is a WASM packager for Python-based interactive data apps: bundle full complex data workflows, particularly visualizations, into single files, runnable completely in-browser, using Pyodide, DuckDB, Pandas, and Plotly, Matplotlib, etc. Build dashboards, reports, and notebooks that run off... | ⭐ 4,302 | 2025-11-18 |
+| 805 | [ida-pro-mcp](https://github.com/mrexodia/ida-pro-mcp) | AI-powered reverse engineering assistant that bridges IDA Pro with language models through MCP. | ⭐ 4,291 | 2025-11-19 |
+| 806 | [BallonsTranslator](https://github.com/dmMaze/BallonsTranslator) | 深度学习辅助漫画翻译工具, 支持一键机翻和简单的图像/文本编辑 \| Yet another computer-aided comic/manga translation tool powered by deeplearning | ⭐ 4,289 | 2025-11-18 |
+| 807 | [cognita](https://github.com/truefoundry/cognita) | RAG (Retrieval Augmented Generation) Framework for building modular, open source applications for production by TrueFoundry  | ⭐ 4,284 | 2025-11-19 |
+| 808 | [nanoVLM](https://github.com/huggingface/nanoVLM) | The simplest, fastest repository for training/finetuning small-sized VLMs. | ⭐ 4,284 | 2025-11-18 |
+| 809 | [text-classification-cnn-rnn](https://github.com/gaussic/text-classification-cnn-rnn) | CNN-RNN中文文本分类，基于TensorFlow | ⭐ 4,269 | 2025-11-18 |
+| 810 | [Villain](https://github.com/t3l3machus/Villain) | Villain is a high level stage 0/1 C2 framework that can handle multiple reverse TCP & HoaxShell-based shells, enhance their functionality with additional features (commands, utilities) and share them among connected sibling servers (Villain instances running on different machines). | ⭐ 4,265 | 2025-11-14 |
+| 811 | [ultravox](https://github.com/fixie-ai/ultravox) | A fast multimodal LLM for real-time voice | ⭐ 4,261 | 2025-11-18 |
+| 812 | [transformer](https://github.com/hyunwoongko/transformer) | Transformer: PyTorch Implementation of "Attention Is All You Need" | ⭐ 4,247 | 2025-11-19 |
+| 813 | [speech-to-speech](https://github.com/huggingface/speech-to-speech) | Speech To Speech: an effort for an open-sourced and modular GPT4-o | ⭐ 4,240 | 2025-11-19 |
+| 814 | [ElegantRL](https://github.com/AI4Finance-Foundation/ElegantRL) | Massively Parallel Deep Reinforcement Learning. 🔥 | ⭐ 4,231 | 2025-11-18 |
+| 815 | [simpletransformers](https://github.com/ThilinaRajapakse/simpletransformers) | Transformers for Information Retrieval, Text Classification, NER, QA, Language Modelling, Language Generation, T5, Multi-Modal, and Conversational AI | ⭐ 4,228 | 2025-11-17 |
+| 816 | [g1](https://github.com/build-with-groq/g1) | g1: Using Llama-3.1 70b on Groq to create o1-like reasoning chains | ⭐ 4,222 | 2025-11-18 |
+| 817 | [Skill_Seekers](https://github.com/yusufkaraaslan/Skill_Seekers) | Convert documentation websites, GitHub repositories, and PDFs into Claude AI skills with automatic conflict detection | ⭐ 4,219 | 2025-11-19 |
+| 818 | [img2dataset](https://github.com/rom1504/img2dataset) | Easily turn large sets of image urls to an image dataset. Can download, resize and package 100M urls in 20h on one machine. | ⭐ 4,211 | 2025-11-17 |
+| 819 | [CLUE](https://github.com/CLUEbenchmark/CLUE) | 中文语言理解测评基准 Chinese Language Understanding Evaluation Benchmark: datasets, baselines, pre-trained models, corpus and leaderboard   | ⭐ 4,205 | 2025-11-17 |
+| 820 | [neural_prophet](https://github.com/ourownstory/neural_prophet) | NeuralProphet: A simple forecasting package | ⭐ 4,203 | 2025-11-18 |
+| 821 | [DeepKE](https://github.com/zjunlp/DeepKE) | [EMNLP 2022] An Open Toolkit for Knowledge Graph Extraction and Construction | ⭐ 4,200 | 2025-11-18 |
+| 822 | [autosub](https://github.com/agermanidis/autosub) | [NO LONGER MAINTAINED] Command-line utility for auto-generating subtitles for any video file | ⭐ 4,199 | 2025-11-03 |
+| 823 | [metavoice-src](https://github.com/metavoiceio/metavoice-src) | Foundational model for human-like, expressive TTS | ⭐ 4,196 | 2025-11-17 |
+| 824 | [FairMOT](https://github.com/ifzhang/FairMOT) | [IJCV-2021] FairMOT: On the Fairness of Detection and Re-Identification in Multi-Object Tracking | ⭐ 4,194 | 2025-11-19 |
+| 825 | [MODNet](https://github.com/ZHKKKe/MODNet) | A Trimap-Free Portrait Matting Solution in Real Time [AAAI 2022] | ⭐ 4,194 | 2025-11-18 |
+| 826 | [LMOps](https://github.com/microsoft/LMOps) | General technology for enabling AI capabilities w/ LLMs and MLLMs | ⭐ 4,191 | 2025-11-19 |
+| 827 | [LightGlue](https://github.com/cvg/LightGlue) | LightGlue: Local Feature Matching at Light Speed (ICCV 2023) | ⭐ 4,181 | 2025-11-19 |
+| 828 | [watermark-removal](https://github.com/zuruoke/watermark-removal) | a machine learning image inpainting task that instinctively removes watermarks from image indistinguishable from the ground truth image  | ⭐ 4,172 | 2025-11-19 |
+| 829 | [BiliNote](https://github.com/JefferyHcool/BiliNote) | AI 视频笔记生成工具 让 AI 为你的视频做笔记 | ⭐ 4,170 | 2025-11-19 |
+| 830 | [AI-System](https://github.com/microsoft/AI-System) | System for AI Education Resource. | ⭐ 4,169 | 2025-11-17 |
+| 831 | [GreaterWMS](https://github.com/GreaterWMS/GreaterWMS) | This Inventory management system is the currently Ford Asia Pacific after-sales logistics warehousing supply chain process . After I leave Ford , I start this project . You can share your vacant warehouse space, use it for those in need, and generate income | ⭐ 4,166 | 2025-11-18 |
+| 832 | [mythril](https://github.com/ConsenSysDiligence/mythril) | Mythril is a symbolic-execution-based securty analysis tool for EVM bytecode. It detects security vulnerabilities in smart contracts built for Ethereum and other EVM-compatible blockchains. | ⭐ 4,152 | 2025-11-16 |
+| 833 | [Fengshenbang-LM](https://github.com/IDEA-CCNL/Fengshenbang-LM) | Fengshenbang-LM(封神榜大模型)是IDEA研究院认知计算与自然语言研究中心主导的大模型开源体系，成为中文AIGC和认知智能的基础设施。 | ⭐ 4,149 | 2025-11-14 |
+| 834 | [Windows-Exploit-Suggester](https://github.com/strozfriedberg/Windows-Exploit-Suggester) | This tool compares a targets patch levels against the Microsoft vulnerability database in order to detect potential missing patches on the target. It also notifies the user if there are public exploits and Metasploit modules available for the missing bulletins. | ⭐ 4,146 | 2025-11-18 |
+| 835 | [bot-on-anything](https://github.com/zhayujie/bot-on-anything) | A large model-based chatbot builder that can quickly integrate AI models (including ChatGPT, Claude, Gemini) into various software applications (such as Telegram, Gmail, Slack, and websites). | ⭐ 4,146 | 2025-11-18 |
+| 836 | [cs230-code-examples](https://github.com/cs230-stanford/cs230-code-examples) | Code examples in pyTorch and Tensorflow for CS230 | ⭐ 4,142 | 2025-11-19 |
+| 837 | [BEVFormer](https://github.com/fundamentalvision/BEVFormer) | [ECCV 2022] This is the official implementation of BEVFormer, a camera-only framework for autonomous driving perception, e.g., 3D object detection and semantic map segmentation. | ⭐ 4,140 | 2025-11-19 |
+| 838 | [Baichuan2](https://github.com/baichuan-inc/Baichuan2) | A series of large language models developed by Baichuan Intelligent Technology | ⭐ 4,123 | 2025-11-12 |
+| 839 | [PerceptualSimilarity](https://github.com/richzhang/PerceptualSimilarity) | LPIPS metric. pip install lpips | ⭐ 4,115 | 2025-11-19 |
+| 840 | [echomimic](https://github.com/antgroup/echomimic) | [AAAI 2025] EchoMimic: Lifelike Audio-Driven Portrait Animations through Editable Landmark Conditioning | ⭐ 4,108 | 2025-11-19 |
+| 841 | [LLMBook-zh.github.io](https://github.com/LLMBook-zh/LLMBook-zh.github.io) | 《大语言模型》作者：赵鑫，李军毅，周昆，唐天一，文继荣 | ⭐ 4,103 | 2025-11-19 |
+| 842 | [knock](https://github.com/guelfoweb/knock) | Knock Subdomain Scan | ⭐ 4,097 | 2025-11-16 |
+| 843 | [SpatialLM](https://github.com/manycore-research/SpatialLM) | [NeurIPS 2025] SpatialLM: Training Large Language Models for Structured Indoor Modeling | ⭐ 4,091 | 2025-11-18 |
+| 844 | [RecBole](https://github.com/RUCAIBox/RecBole) | A unified, comprehensive and efficient recommendation library | ⭐ 4,088 | 2025-11-19 |
+| 845 | [lmql](https://github.com/eth-sri/lmql) | A language for constraint-guided and efficient LLM programming. | ⭐ 4,085 | 2025-11-19 |
+| 846 | [EasyR1](https://github.com/hiyouga/EasyR1) | EasyR1: An Efficient, Scalable, Multi-Modality RL Training Framework based on veRL | ⭐ 4,084 | 2025-11-19 |
+| 847 | [imaginaire](https://github.com/NVlabs/imaginaire) | NVIDIA's Deep Imagination Team's PyTorch Library | ⭐ 4,069 | 2025-11-18 |
+| 848 | [learning-to-learn](https://github.com/google-deepmind/learning-to-learn) | Learning to Learn in TensorFlow | ⭐ 4,064 | 2025-10-22 |
+| 849 | [pytorch-summary](https://github.com/sksq96/pytorch-summary) | Model summary in PyTorch similar to `model.summary()` in Keras | ⭐ 4,063 | 2025-11-16 |
+| 850 | [PaddleRec](https://github.com/PaddlePaddle/PaddleRec) | Recommendation Algorithm大规模推荐算法库，包含推荐系统经典及最新算法LR、Wide&Deep、DSSM、TDM、MIND、Word2Vec、Bert4Rec、DeepWalk、SSR、AITM，DSIN，SIGN，IPREC、GRU4Rec、Youtube_dnn、NCF、GNN、FM、FFM、DeepFM、DCN、DIN、DIEN、DLRM、MMOE、PLE、ESMM、ESCMM, MAML、xDeepFM、DeepFEFM、NFM、AFM、RALM、DMR、GateNet、NAML、DIFM、Deep Crossing、PNN、BST、AutoInt、FGCN... | ⭐ 4,051 | 2025-11-19 |
+| 851 | [bigchaindb](https://github.com/bigchaindb/bigchaindb) | Meet BigchainDB. The blockchain database. | ⭐ 4,043 | 2025-10-31 |
+| 852 | [open_flamingo](https://github.com/mlfoundations/open_flamingo) | An open-source framework for training large multimodal models. | ⭐ 4,043 | 2025-11-18 |
+| 853 | [StarRailCopilot](https://github.com/LmeSzinc/StarRailCopilot) | 崩坏：星穹铁道脚本 \| Honkai: Star Rail auto bot (简体中文/繁體中文/English/Español) | ⭐ 4,042 | 2025-11-18 |
+| 854 | [zotero-arxiv-daily](https://github.com/TideDra/zotero-arxiv-daily) | Recommend new arxiv papers of your interest daily according to your Zotero libarary. | ⭐ 4,040 | 2025-11-19 |
+| 855 | [sdk-python](https://github.com/strands-agents/sdk-python) | A model-driven approach to building AI agents in just a few lines of code. | ⭐ 4,030 | 2025-11-19 |
+| 856 | [3D-ResNets-PyTorch](https://github.com/kenshohara/3D-ResNets-PyTorch) | 3D ResNets for Action Recognition (CVPR 2018) | ⭐ 4,026 | 2025-11-18 |
+| 857 | [gpustack](https://github.com/gpustack/gpustack) | Simple, scalable AI model deployment on GPU clusters | ⭐ 4,026 | 2025-11-19 |
+| 858 | [json_repair](https://github.com/mangiucugna/json_repair) | A python module to repair invalid JSON from LLMs | ⭐ 4,026 | 2025-11-19 |
+| 859 | [Paints-UNDO](https://github.com/lllyasviel/Paints-UNDO) | Understand Human Behavior to Align True Needs | ⭐ 4,023 | 2025-11-17 |
+| 860 | [photo2cartoon](https://github.com/minivision-ai/photo2cartoon) | 人像卡通化探索项目 (photo-to-cartoon translation project) | ⭐ 4,017 | 2025-11-14 |
+| 861 | [scylla](https://github.com/imWildCat/scylla) | Intelligent proxy pool for Humans™ to extract content from the internet and build your own Large Language Models in this new AI era | ⭐ 4,017 | 2025-11-17 |
+| 862 | [neutts-air](https://github.com/neuphonic/neutts-air) | On-device TTS model by Neuphonic | ⭐ 4,013 | 2025-11-19 |
+| 863 | [awesome-claude-skills](https://github.com/ComposioHQ/awesome-claude-skills) | A curated list of awesome Claude Skills, resources, and tools for customizing Claude AI workflows | ⭐ 4,012 | 2025-11-19 |
+| 864 | [iGAN](https://github.com/junyanz/iGAN) | Interactive Image Generation via Generative Adversarial Networks | ⭐ 4,006 | 2025-11-15 |
+| 865 | [pipelines](https://github.com/kubeflow/pipelines) | Machine Learning Pipelines for Kubeflow | ⭐ 3,998 | 2025-11-19 |
+| 866 | [speech-to-text-wavenet](https://github.com/buriburisuri/speech-to-text-wavenet) | Speech-to-Text-WaveNet : End-to-end sentence level English speech recognition based on DeepMind's WaveNet and tensorflow | ⭐ 3,997 | 2025-11-18 |
+| 867 | [White-box-Cartoonization](https://github.com/SystemErrorWang/White-box-Cartoonization) | Official tensorflow implementation for CVPR2020 paper “Learning to Cartoonize Using White-box Cartoon Representations” | ⭐ 3,996 | 2025-11-10 |
+| 868 | [TensorFlowTTS](https://github.com/TensorSpeech/TensorFlowTTS) | :stuck_out_tongue_closed_eyes: TensorFlowTTS: Real-Time State-of-the-art Speech Synthesis for Tensorflow 2 (supported including English, French, Korean, Chinese, German and Easy to adapt for other languages) | ⭐ 3,988 | 2025-11-17 |
+| 869 | [albert_zh](https://github.com/brightmart/albert_zh) | A LITE BERT FOR SELF-SUPERVISED LEARNING OF LANGUAGE REPRESENTATIONS, 海量中文预训练ALBERT模型 | ⭐ 3,987 | 2025-11-17 |
+| 870 | [darts](https://github.com/quark0/darts) | Differentiable architecture search for convolutional and recurrent networks | ⭐ 3,984 | 2025-11-18 |
+| 871 | [jupyter-ai](https://github.com/jupyterlab/jupyter-ai) | A generative AI extension for JupyterLab | ⭐ 3,982 | 2025-11-19 |
+| 872 | [mm-cot](https://github.com/amazon-science/mm-cot) | Official implementation for "Multimodal Chain-of-Thought Reasoning in Language Models" (stay tuned and more will be updated) | ⭐ 3,980 | 2025-11-18 |
+| 873 | [PINTO_model_zoo](https://github.com/PINTO0309/PINTO_model_zoo) | A repository for storing models that have been inter-converted between various frameworks. Supported frameworks are TensorFlow, PyTorch, ONNX, OpenVINO, TFJS, TFTRT, TensorFlowLite (Float32/16/INT8), EdgeTPU, CoreML. | ⭐ 3,980 | 2025-11-18 |
+| 874 | [FedML](https://github.com/FedML-AI/FedML) | FEDML - The unified and scalable ML library for large-scale distributed training, model serving, and federated learning. FEDML Launch, a cross-cloud scheduler, further enables running any AI jobs on any GPU cloud or on-premise cluster. Built on this library, TensorOpera AI (https://TensorOpera.ai... | ⭐ 3,974 | 2025-11-17 |
+| 875 | [PyTorchZeroToAll](https://github.com/hunkim/PyTorchZeroToAll) | Simple PyTorch Tutorials Zero to ALL! | ⭐ 3,962 | 2025-11-19 |
+| 876 | [Kokoro-FastAPI](https://github.com/remsky/Kokoro-FastAPI) | Dockerized FastAPI wrapper for Kokoro-82M text-to-speech model w/CPU ONNX and NVIDIA GPU PyTorch support, handling, and auto-stitching | ⭐ 3,962 | 2025-11-19 |
+| 877 | [nexent](https://github.com/ModelEngine-Group/nexent) | Nexent is a zero-code platform for auto-generating agents — no orchestration, no complex drag-and-drop required. Nexent also offers powerful capabilities for agent running control, data processing and MCP tools. | ⭐ 3,948 | 2025-11-19 |
+| 878 | [snips-nlu](https://github.com/snipsco/snips-nlu) | Snips Python library to extract meaning from text | ⭐ 3,946 | 2025-11-18 |
+| 879 | [wikiextractor](https://github.com/attardi/wikiextractor) | A tool for extracting plain text from Wikipedia dumps | ⭐ 3,944 | 2025-11-17 |
+| 880 | [deep-voice-conversion](https://github.com/andabi/deep-voice-conversion) | Deep neural networks for voice conversion (voice style transfer) in Tensorflow | ⭐ 3,938 | 2025-11-19 |
+| 881 | [Artificial-Intelligence-Deep-Learning-Machine-Learning-Tutorials](https://github.com/TarrySingh/Artificial-Intelligence-Deep-Learning-Machine-Learning-Tutorials) | A comprehensive list of Deep Learning / Artificial Intelligence and Machine Learning tutorials - rapidly expanding into areas of AI/Deep Learning / Machine Vision / NLP and industry specific areas such as Climate / Energy, Automotives, Retail, Pharma, Medicine, Healthcare, Policy, Ethics and more. | ⭐ 3,937 | 2025-11-18 |
+| 882 | [deepchecks](https://github.com/deepchecks/deepchecks) | Deepchecks: Tests for Continuous Validation of ML Models & Data. Deepchecks is a holistic open-source solution for all of your AI & ML validation needs, enabling to thoroughly test your data and models from research to production. | ⭐ 3,936 | 2025-11-18 |
+| 883 | [tensorflow-generative-model-collections](https://github.com/hwalsuklee/tensorflow-generative-model-collections) | Collection of generative models in Tensorflow | ⭐ 3,923 | 2025-11-06 |
+| 884 | [cloudflare-ddns](https://github.com/timothymiller/cloudflare-ddns) | 🎉🌩️ Dynamic DNS (DDNS) service based on Cloudflare! Access your home network remotely via a custom domain name without a static IP! | ⭐ 3,908 | 2025-11-19 |
+| 885 | [stablediffusion-infinity](https://github.com/lkwq007/stablediffusion-infinity) | Outpainting with Stable Diffusion on an infinite canvas | ⭐ 3,884 | 2025-11-17 |
+| 886 | [FlagAI](https://github.com/FlagAI-Open/FlagAI) | FlagAI (Fast LArge-scale General AI models) is a fast, easy-to-use and extensible toolkit for large-scale model. | ⭐ 3,883 | 2025-11-18 |
+| 887 | [unicorn](https://github.com/trustedsec/unicorn) | Unicorn is a simple tool for using a PowerShell downgrade attack and inject shellcode straight into memory. Based on Matthew Graeber's powershell attacks and the powershell bypass technique presented by David Kennedy (TrustedSec) and Josh Kelly at Defcon 18. | ⭐ 3,881 | 2025-11-19 |
+| 888 | [esm](https://github.com/facebookresearch/esm) | Evolutionary Scale Modeling (esm): Pretrained language models for proteins | ⭐ 3,879 | 2025-11-19 |
+| 889 | [AdalFlow](https://github.com/SylphAI-Inc/AdalFlow) | AdalFlow: The library to build & auto-optimize LLM applications. | ⭐ 3,875 | 2025-11-19 |
+| 890 | [livestreamer](https://github.com/chrippa/livestreamer) | Command-line utility that extracts streams from various services and pipes them into a video player of choice. No longer maintained, use streamlink or youtube-dl instead. | ⭐ 3,873 | 2025-11-16 |
+| 891 | [neon](https://github.com/NervanaSystems/neon) | Intel® Nervana™ reference deep learning framework committed to best performance on all hardware | ⭐ 3,868 | 2025-10-14 |
+| 892 | [TensorFlowOnSpark](https://github.com/yahoo/TensorFlowOnSpark) | TensorFlowOnSpark brings TensorFlow programs to Apache Spark clusters. | ⭐ 3,867 | 2025-11-04 |
+| 893 | [Lasagne](https://github.com/Lasagne/Lasagne) | Lightweight library to build and train neural networks in Theano | ⭐ 3,865 | 2025-11-01 |
+| 894 | [dl-docker](https://github.com/floydhub/dl-docker) | An all-in-one Docker image for deep learning. Contains all the popular DL frameworks (TensorFlow, Theano, Torch, Caffe, etc.) | ⭐ 3,863 | 2025-10-06 |
+| 895 | [SuperGluePretrainedNetwork](https://github.com/magicleap/SuperGluePretrainedNetwork) | SuperGlue: Learning Feature Matching with Graph Neural Networks (CVPR 2020, Oral) | ⭐ 3,860 | 2025-11-18 |
+| 896 | [python-sortedcontainers](https://github.com/grantjenks/python-sortedcontainers) | Python Sorted Container Types: Sorted List, Sorted Dict, and Sorted Set | ⭐ 3,857 | 2025-11-16 |
+| 897 | [Image-Super-Resolution-via-Iterative-Refinement](https://github.com/Janspiry/Image-Super-Resolution-via-Iterative-Refinement) | Unofficial implementation of Image Super-Resolution via Iterative Refinement by Pytorch | ⭐ 3,855 | 2025-11-17 |
+| 898 | [MatchZoo](https://github.com/NTMC-Community/MatchZoo) | Facilitating the design, comparison and sharing of deep text matching models. | ⭐ 3,851 | 2025-11-10 |
+| 899 | [pytorch-a2c-ppo-acktr-gail](https://github.com/ikostrikov/pytorch-a2c-ppo-acktr-gail) | PyTorch implementation of Advantage Actor Critic (A2C), Proximal Policy Optimization (PPO), Scalable trust-region method for deep reinforcement learning using Kronecker-factored approximation (ACKTR) and Generative Adversarial Imitation Learning (GAIL). | ⭐ 3,851 | 2025-11-18 |
+| 900 | [zvt](https://github.com/zvtvz/zvt) | modular quant framework. | ⭐ 3,845 | 2025-11-17 |
+| 901 | [pytorch-tutorial](https://github.com/xiaotudui/pytorch-tutorial) | PyTorch深度学习快速入门教程（绝对通俗易懂！） | ⭐ 3,844 | 2025-11-19 |
+| 902 | [Surface-Defect-Detection](https://github.com/Charmve/Surface-Defect-Detection) | 📈 目前最大的工业缺陷检测数据库及论文集 Constantly summarizing open source dataset and critical papers in the field of surface defect research which are of great importance.   | ⭐ 3,839 | 2025-11-19 |
+| 903 | [neuralforecast](https://github.com/Nixtla/neuralforecast) | Scalable and user friendly neural :brain: forecasting algorithms. | ⭐ 3,838 | 2025-11-18 |
+| 904 | [agent-service-toolkit](https://github.com/JoshuaC215/agent-service-toolkit) | Full toolkit for running an AI agent service built with LangGraph, FastAPI and Streamlit | ⭐ 3,835 | 2025-11-18 |
+| 905 | [Auto_Simulated_Universe](https://github.com/CHNZYX/Auto_Simulated_Universe) | 崩坏：星穹铁道 模拟宇宙自动化 （Honkai Star Rail - Auto Simulated Universe） | ⭐ 3,835 | 2025-11-17 |
+| 906 | [ag2](https://github.com/ag2ai/ag2) | AG2 (formerly AutoGen): The Open-Source AgentOS. Join us at: https://discord.gg/pAbnFJrkgZ | ⭐ 3,833 | 2025-11-19 |
+| 907 | [riffusion-hobby](https://github.com/riffusion/riffusion-hobby) | Stable diffusion for real-time music generation | ⭐ 3,827 | 2025-11-18 |
+| 908 | [KoboldAI-Client](https://github.com/KoboldAI/KoboldAI-Client) | For GGUF support, see KoboldCPP: https://github.com/LostRuins/koboldcpp | ⭐ 3,819 | 2025-11-17 |
+| 909 | [Transfer-Learning-Library](https://github.com/thuml/Transfer-Learning-Library) | Transfer Learning Library for Domain Adaptation, Task Adaptation, and Domain Generalization | ⭐ 3,808 | 2025-11-17 |
+| 910 | [MineContext](https://github.com/volcengine/MineContext) | MineContext is your proactive context-aware AI partner（Context-Engineering+ChatGPT Pulse） | ⭐ 3,804 | 2025-11-19 |
+| 911 | [pandarallel](https://github.com/nalepae/pandarallel) | A simple and efficient tool to parallelize Pandas operations on all available CPUs | ⭐ 3,797 | 2025-11-17 |
+| 912 | [gpytorch](https://github.com/cornellius-gp/gpytorch) | A highly efficient implementation of Gaussian Processes in PyTorch | ⭐ 3,796 | 2025-11-17 |
+| 913 | [CapsNet-Tensorflow](https://github.com/naturomics/CapsNet-Tensorflow) | A Tensorflow implementation of CapsNet(Capsules Net) in paper Dynamic Routing Between Capsules | ⭐ 3,795 | 2025-10-27 |
+| 914 | [stylegan2-pytorch](https://github.com/lucidrains/stylegan2-pytorch) | Simplest working implementation of Stylegan2, state of the art generative adversarial network, in Pytorch. Enabling everyone to experience disentanglement | ⭐ 3,790 | 2025-11-19 |
+| 915 | [Hierarchical-Localization](https://github.com/cvg/Hierarchical-Localization) | Visual localization made easy with hloc | ⭐ 3,789 | 2025-11-18 |
+| 916 | [toolong](https://github.com/Textualize/toolong) | A terminal application to view, tail, merge, and search log files (plus JSONL). | ⭐ 3,788 | 2025-11-18 |
+| 917 | [pytorch-fid](https://github.com/mseitzer/pytorch-fid) | Compute FID scores with PyTorch. | ⭐ 3,788 | 2025-11-18 |
+| 918 | [simpleRL-reason](https://github.com/hkust-nlp/simpleRL-reason) | Simple RL training for reasoning | ⭐ 3,787 | 2025-11-16 |
+| 919 | [zep](https://github.com/getzep/zep) | Zep \| Examples, Integrations, & More | ⭐ 3,773 | 2025-11-18 |
+| 920 | [RAGatouille](https://github.com/AnswerDotAI/RAGatouille) | Easily use and train state of the art late-interaction retrieval methods (ColBERT) in any RAG pipeline. Designed for modularity and ease-of-use, backed by research. | ⭐ 3,769 | 2025-11-19 |
+| 921 | [mmpretrain](https://github.com/open-mmlab/mmpretrain) | OpenMMLab Pre-training Toolbox and Benchmark | ⭐ 3,768 | 2025-11-16 |
+| 922 | [langroid](https://github.com/langroid/langroid) | Harness LLMs with Multi-Agent Programming | ⭐ 3,767 | 2025-11-19 |
+| 923 | [fast-reid](https://github.com/JDAI-CV/fast-reid) | SOTA Re-identification Methods and Toolbox | ⭐ 3,759 | 2025-11-18 |
+| 924 | [autoMate](https://github.com/yuruotong1/autoMate) | Like Manus, Computer Use Agent(CUA) and Omniparser, we are computer-using agents.AI-driven local automation assistant that uses natural language to make computers work by themselves | ⭐ 3,757 | 2025-11-17 |
+| 925 | [YaLM-100B](https://github.com/yandex/YaLM-100B) | Pretrained language model with 100B parameters | ⭐ 3,754 | 2025-11-03 |
+| 926 | [motion-diffusion-model](https://github.com/GuyTevet/motion-diffusion-model) | The official PyTorch implementation of the paper "Human Motion Diffusion Model" | ⭐ 3,752 | 2025-11-19 |
+| 927 | [flow_matching](https://github.com/facebookresearch/flow_matching) | A PyTorch library for implementing flow matching algorithms, featuring continuous and discrete flow matching implementations. It includes practical examples for both text and image modalities. | ⭐ 3,736 | 2025-11-19 |
+| 928 | [torchgeo](https://github.com/torchgeo/torchgeo) | TorchGeo: datasets, samplers, transforms, and pre-trained models for geospatial data | ⭐ 3,732 | 2025-11-18 |
+| 929 | [LightLLM](https://github.com/ModelTC/LightLLM) | LightLLM is a Python-based LLM (Large Language Model) inference and serving framework, notable for its lightweight design, easy scalability, and high-speed performance. | ⭐ 3,731 | 2025-11-19 |
+| 930 | [implicit](https://github.com/benfred/implicit) | Fast Python Collaborative Filtering for Implicit Feedback Datasets | ⭐ 3,731 | 2025-11-18 |
+| 931 | [ChatGLM-Efficient-Tuning](https://github.com/hiyouga/ChatGLM-Efficient-Tuning) | Fine-tuning ChatGLM-6B with PEFT \| 基于 PEFT 的高效 ChatGLM 微调 | ⭐ 3,725 | 2025-11-17 |
+| 932 | [byteps](https://github.com/bytedance/byteps) | A high performance and generic framework for distributed DNN training | ⭐ 3,713 | 2025-11-17 |
+| 933 | [LitServe](https://github.com/Lightning-AI/LitServe) | Build custom inference engines for models, agents, multi-modal systems, RAG, pipelines and more. | ⭐ 3,707 | 2025-11-18 |
+| 934 | [scenic](https://github.com/google-research/scenic) | Scenic: A Jax Library for Computer Vision Research and Beyond | ⭐ 3,707 | 2025-11-17 |
+| 935 | [vector-quantize-pytorch](https://github.com/lucidrains/vector-quantize-pytorch) | Vector (and Scalar) Quantization, in Pytorch | ⭐ 3,697 | 2025-11-19 |
+| 936 | [call-center-ai](https://github.com/microsoft/call-center-ai) | Send a phone call from AI agent, in an API call. Or, directly call the bot from the configured phone number! | ⭐ 3,696 | 2025-11-19 |
+| 937 | [document.ai](https://github.com/GanymedeNil/document.ai) | 基于向量数据库与GPT3.5的通用本地知识库方案(A universal local knowledge base solution based on vector database and GPT3.5) | ⭐ 3,681 | 2025-11-17 |
+| 938 | [3DDFA](https://github.com/cleardusk/3DDFA) | The PyTorch improved version of TPAMI 2017 paper: Face Alignment in Full Pose Range: A 3D Total Solution. | ⭐ 3,675 | 2025-11-13 |
+| 939 | [tensorflow-windows-wheel](https://github.com/fo40225/tensorflow-windows-wheel) | Tensorflow prebuilt binary for Windows | ⭐ 3,674 | 2025-11-06 |
+| 940 | [VILA](https://github.com/NVlabs/VILA) | VILA is a family of state-of-the-art vision language models (VLMs) for diverse multimodal AI tasks across the edge, data center, and cloud. | ⭐ 3,662 | 2025-11-19 |
+| 941 | [hallo2](https://github.com/fudan-generative-vision/hallo2) | [ICLR 2025] Hallo2: Long-Duration and High-Resolution Audio-driven Portrait Image Animation | ⭐ 3,662 | 2025-11-11 |
+| 942 | [tf-faster-rcnn](https://github.com/endernewton/tf-faster-rcnn) | Tensorflow Faster RCNN for Object Detection | ⭐ 3,662 | 2025-10-15 |
+| 943 | [tensorflow_poems](https://github.com/lucasjinreal/tensorflow_poems) | 中文古诗自动作诗机器人，x炸天，基于tensorflow1.10 api，正在积极维护升级中，快star，保持更新！ | ⭐ 3,653 | 2025-11-04 |
+| 944 | [ClearerVoice-Studio](https://github.com/modelscope/ClearerVoice-Studio) | An AI-Powered Speech Processing Toolkit and Open Source SOTA Pretrained Models, Supporting Speech Enhancement, Separation, and Target Speaker Extraction, etc. | ⭐ 3,646 | 2025-11-19 |
+| 945 | [vidgear](https://github.com/abhiTronix/vidgear) | A High-performance cross-platform Video Processing Python framework powerpacked with unique trailblazing features :fire: | ⭐ 3,638 | 2025-11-19 |
+| 946 | [Tensorflow-Project-Template](https://github.com/MrGemy95/Tensorflow-Project-Template) | A best practice for tensorflow project template architecture.  | ⭐ 3,633 | 2025-11-16 |
+| 947 | [ai-for-grant-writing](https://github.com/eseckel/ai-for-grant-writing) | A curated list of resources for using LLMs to develop more competitive grant applications. | ⭐ 3,630 | 2025-11-18 |
+| 948 | [tensorflow-yolov3](https://github.com/YunYang1994/tensorflow-yolov3) | 🔥 TensorFlow Code for technical report: "YOLOv3: An Incremental Improvement" | ⭐ 3,629 | 2025-11-12 |
+| 949 | [deepxde](https://github.com/lululxvi/deepxde) | A library for scientific machine learning and physics-informed learning | ⭐ 3,627 | 2025-11-19 |
+| 950 | [MaiBot](https://github.com/Mai-with-u/MaiBot) | 麦麦bot，一款专注于 群组聊天 的赛博网友（比较专注）多平台智能体 | ⭐ 3,626 | 2025-11-19 |
+| 951 | [torchchat](https://github.com/pytorch/torchchat) | Run PyTorch LLMs locally on servers, desktop and mobile | ⭐ 3,617 | 2025-11-15 |
+| 952 | [lightly](https://github.com/lightly-ai/lightly) | A python library for self-supervised learning on images. | ⭐ 3,617 | 2025-11-19 |
+| 953 | [gmvault](https://github.com/gaubert/gmvault) | gmail backup software | ⭐ 3,616 | 2025-11-19 |
+| 954 | [ploomber](https://github.com/ploomber/ploomber) | The fastest ⚡️ way to build data pipelines. Develop iteratively, deploy anywhere. ☁️ | ⭐ 3,605 | 2025-11-17 |
+| 955 | [stargan-v2](https://github.com/clovaai/stargan-v2) | StarGAN v2 - Official PyTorch Implementation (CVPR 2020) | ⭐ 3,604 | 2025-11-17 |
+| 956 | [reinforcement-learning](https://github.com/rlcode/reinforcement-learning) | Minimal and Clean Reinforcement Learning Examples | ⭐ 3,602 | 2025-11-16 |
+| 957 | [subDomainsBrute](https://github.com/lijiejie/subDomainsBrute) | A fast sub domain brute tool for pentesters | ⭐ 3,589 | 2025-11-17 |
+| 958 | [chatbot](https://github.com/zhaoyingjun/chatbot) | Chatbot继续沿着LLM前进，近期更新小参数量SLM的和训练脚本，支持本地训练。新增ChatAgent,实现各种有实际场景价值的Agent实现。 | ⭐ 3,589 | 2025-11-16 |
+| 959 | [WhisperLive](https://github.com/collabora/WhisperLive) | A nearly-live implementation of OpenAI's Whisper. | ⭐ 3,587 | 2025-11-19 |
+| 960 | [AI-Researcher](https://github.com/HKUDS/AI-Researcher) | [NeurIPS2025] "AI-Researcher: Autonomous Scientific Innovation" -- A production-ready version: https://novix.science/chat | ⭐ 3,586 | 2025-11-19 |
+| 961 | [dataherald](https://github.com/Dataherald/dataherald) | Interact with your SQL database, Natural Language to SQL using LLMs | ⭐ 3,586 | 2025-11-18 |
+| 962 | [gpt-code-ui](https://github.com/ricklamers/gpt-code-ui) | An open source implementation of OpenAI's ChatGPT Code interpreter | ⭐ 3,580 | 2025-11-18 |
+| 963 | [face.evoLVe](https://github.com/ZhaoJ9014/face.evoLVe) | 🔥🔥High-Performance Face Recognition Library on PaddlePaddle & PyTorch🔥🔥 | ⭐ 3,566 | 2025-11-16 |
+| 964 | [text](https://github.com/pytorch/text) | Models, data loaders and abstractions for language processing, powered by PyTorch | ⭐ 3,559 | 2025-11-10 |
+| 965 | [deepvariant](https://github.com/google/deepvariant) | DeepVariant is an analysis pipeline that uses a deep neural network to call genetic variants from next-generation DNA sequencing data. | ⭐ 3,554 | 2025-11-19 |
+| 966 | [AlphaZero_Gomoku](https://github.com/junxiaosong/AlphaZero_Gomoku) | An implementation of the AlphaZero algorithm for Gomoku (also called Gobang or Five in a Row)  | ⭐ 3,550 | 2025-11-17 |
+| 967 | [pointnet2](https://github.com/charlesq34/pointnet2) | PointNet++: Deep Hierarchical Feature Learning on Point Sets in a Metric Space | ⭐ 3,549 | 2025-11-19 |
+| 968 | [DI-engine](https://github.com/opendilab/DI-engine) | OpenDILab Decision AI Engine. The Most Comprehensive Reinforcement Learning Framework B.P. | ⭐ 3,546 | 2025-11-18 |
+| 969 | [rainbowstream](https://github.com/orakaro/rainbowstream) | A smart and nice Twitter client on terminal written in Python. | ⭐ 3,534 | 2025-11-15 |
+| 970 | [OML-1.0-Fingerprinting](https://github.com/sentient-agi/OML-1.0-Fingerprinting) | OML 1.0 via Fingerprinting: Open, Monetizable, and Loyal AI | ⭐ 3,533 | 2025-11-14 |
+| 971 | [lorax](https://github.com/predibase/lorax) | Multi-LoRA inference server that scales to 1000s of fine-tuned LLMs | ⭐ 3,533 | 2025-11-14 |
+| 972 | [SiamMask](https://github.com/foolwood/SiamMask) | [CVPR19/TPAMI23] SiamMask: A Framework for Fast Online Object Tracking and Segmentation | ⭐ 3,530 | 2025-11-16 |
+| 973 | [astron-rpa](https://github.com/iflytek/astron-rpa) | Agent-ready RPA suite with out-of-the-box automation tools. Built for individuals and enterprises. | ⭐ 3,528 | 2025-11-19 |
+| 974 | [ALAE](https://github.com/podgorskiy/ALAE) | [CVPR2020] Adversarial Latent Autoencoders  | ⭐ 3,524 | 2025-11-13 |
+| 975 | [DeepFilterNet](https://github.com/Rikorose/DeepFilterNet) | Noise supression using deep filtering | ⭐ 3,523 | 2025-11-19 |
+| 976 | [Search-R1](https://github.com/PeterGriffinJin/Search-R1) | Search-R1: An Efficient, Scalable RL Training Framework for Reasoning & Search Engine Calling interleaved LLM based on veRL | ⭐ 3,523 | 2025-11-18 |
+| 977 | [executorch](https://github.com/pytorch/executorch) | On-device AI across mobile, embedded and edge for PyTorch | ⭐ 3,522 | 2025-11-19 |
+| 978 | [hub](https://github.com/tensorflow/hub) | A library for transfer learning by reusing parts of TensorFlow models. | ⭐ 3,521 | 2025-11-15 |
+| 979 | [simpleaichat](https://github.com/minimaxir/simpleaichat) | Python package for easily interfacing with chat apps, with robust features and minimal code complexity. | ⭐ 3,519 | 2025-11-05 |
+| 980 | [pytorchvideo](https://github.com/facebookresearch/pytorchvideo) | A deep learning library for video understanding research. | ⭐ 3,503 | 2025-11-19 |
+| 981 | [hummingbird](https://github.com/microsoft/hummingbird) | Hummingbird compiles trained ML models into tensor computation for faster inference. | ⭐ 3,499 | 2025-11-15 |
+| 982 | [vispy](https://github.com/vispy/vispy) | Main repository for Vispy | ⭐ 3,498 | 2025-11-18 |
+| 983 | [pomegranate](https://github.com/jmschrei/pomegranate) | Fast, flexible and easy to use probabilistic modelling in Python. | ⭐ 3,491 | 2025-11-17 |
+| 984 | [min-dalle](https://github.com/kuprel/min-dalle) | min(DALL·E) is a fast, minimal port of DALL·E Mini to PyTorch | ⭐ 3,491 | 2025-10-26 |
+| 985 | [ComfyUI-3D-Pack](https://github.com/MrForExample/ComfyUI-3D-Pack) | An extensive node suite that enables ComfyUI to process 3D inputs (Mesh & UV Texture, etc) using cutting edge algorithms (3DGS, NeRF, etc.) | ⭐ 3,490 | 2025-11-18 |
+| 986 | [Binance-volatility-trading-bot](https://github.com/CyberPunkMetalHead/Binance-volatility-trading-bot) | This is a fully functioning Binance trading bot that measures the volatility of every coin on Binance and places trades with the highest gaining coins If you like this project consider donating though the Brave browser to allow me to continuously improve the script. | ⭐ 3,488 | 2025-11-10 |
+| 987 | [Bombers](https://github.com/bhattsameer/Bombers) | SMS/Email/Whatsapp/Twitter/Instagram bombers Collection :bomb::bomb::bomb: :boom: Also added collection of some Fake SMS utilities which helps in skip phone number based SMS verification by using a temporary phone number that acts like a proxy. | ⭐ 3,486 | 2025-11-18 |
+| 988 | [ai-cookbook](https://github.com/daveebbelaar/ai-cookbook) | Examples and tutorials to help developers build AI systems | ⭐ 3,485 | 2025-11-18 |
+| 989 | [act-plus-plus](https://github.com/MarkFzp/act-plus-plus) | Imitation learning algorithms with Co-training for Mobile ALOHA: ACT, Diffusion Policy, VINN | ⭐ 3,482 | 2025-11-19 |
+| 990 | [feapder](https://github.com/Boris-code/feapder) | 🚀🚀🚀feapder is an easy to use, powerful crawler framework \| feapder是一款上手简单，功能强大的Python爬虫框架。内置AirSpider、Spider、TaskSpider、BatchSpider四种爬虫解决不同场景的需求。且支持断点续爬、监控报警、浏览器渲染、海量数据去重等功能。更有功能强大的爬虫管理系统feaplat为其提供方便的部署及调度 | ⭐ 3,482 | 2025-11-18 |
+| 991 | [scikit-llm](https://github.com/BeastByteAI/scikit-llm) | Seamlessly integrate LLMs into scikit-learn. | ⭐ 3,481 | 2025-11-19 |
+| 992 | [PyTorch-StudioGAN](https://github.com/POSTECH-CVLab/PyTorch-StudioGAN) | StudioGAN is a Pytorch library providing implementations of representative Generative Adversarial Networks (GANs) for conditional/unconditional image generation. | ⭐ 3,479 | 2025-11-17 |
+| 993 | [toutatis](https://github.com/megadose/toutatis) | Toutatis is a tool that allows you to extract information from instagrams accounts such as e-mails, phone numbers and more | ⭐ 3,476 | 2025-11-18 |
+| 994 | [subbrute](https://github.com/TheRook/subbrute) | A DNS meta-query spider that enumerates DNS records, and subdomains. | ⭐ 3,474 | 2025-11-16 |
+| 995 | [AppInfoScanner](https://github.com/kelvinBen/AppInfoScanner) | 一款适用于以HW行动/红队/渗透测试团队为场景的移动端(Android、iOS、WEB、H5、静态网站)信息收集扫描工具，可以帮助渗透测试工程师、攻击队成员、红队成员快速收集到移动端或者静态WEB站点中关键的资产信息并提供基本的信息输出,如：Title、Domain、CDN、指纹信息、状态信息等。 | ⭐ 3,469 | 2025-11-18 |
+| 996 | [AdelaiDet](https://github.com/aim-uofa/AdelaiDet) | AdelaiDet is an open source toolbox for multiple instance-level detection and recognition tasks. | ⭐ 3,464 | 2025-11-17 |
+| 997 | [AI-Optimizer](https://github.com/TJU-DRL-LAB/AI-Optimizer) | The next generation deep reinforcement learning tookit | ⭐ 3,461 | 2025-11-17 |
+| 998 | [malwoverview](https://github.com/alexandreborges/malwoverview) | Malwoverview is a first response tool used for threat hunting and offers intel information from Virus Total, Hybrid Analysis, URLHaus, Polyswarm, Malshare, Alien Vault, Malpedia, Malware Bazaar, ThreatFox, Triage, InQuest, VxExchange and IPInfo, and it is also able to scan Android devices against... | ⭐ 3,461 | 2025-11-16 |
+| 999 | [GAT](https://github.com/PetarV-/GAT) | Graph Attention Networks (https://arxiv.org/abs/1710.10903) | ⭐ 3,458 | 2025-11-18 |
+| 1000 | [colorization](https://github.com/richzhang/colorization) | Automatic colorization using deep neural networks. "Colorful Image Colorization." In ECCV, 2016. | ⭐ 3,457 | 2025-11-15 |
+| 1001 | [Devon](https://github.com/entropy-research/Devon) | Devon: An open-source pair programmer | ⭐ 3,457 | 2025-11-16 |
+| 1002 | [pytracking](https://github.com/visionml/pytracking) | Visual tracking library based on PyTorch. | ⭐ 3,455 | 2025-11-19 |
+| 1003 | [Windows-MCP](https://github.com/CursorTouch/Windows-MCP) | MCP Server for Computer Use in Windows | ⭐ 3,452 | 2025-11-19 |
+| 1004 | [Reco-papers](https://github.com/wzhe06/Reco-papers) | Classic papers and resources on recommendation | ⭐ 3,448 | 2025-11-18 |
+| 1005 | [segment-geospatial](https://github.com/opengeos/segment-geospatial) | A Python package for segmenting geospatial data with the Segment Anything Model (SAM) | ⭐ 3,446 | 2025-11-19 |
+| 1006 | [SRGAN](https://github.com/tensorlayer/SRGAN) | Photo-Realistic Single Image Super-Resolution Using a Generative Adversarial Network | ⭐ 3,446 | 2025-11-18 |
+| 1007 | [text-detection-ctpn](https://github.com/eragonruan/text-detection-ctpn) | text detection mainly based on ctpn model in tensorflow, id card detect, connectionist text proposal network | ⭐ 3,443 | 2025-11-04 |
+| 1008 | [generative_inpainting](https://github.com/JiahuiYu/generative_inpainting) | DeepFill v1/v2 with Contextual Attention and Gated Convolution, CVPR 2018, and ICCV 2019 Oral | ⭐ 3,438 | 2025-11-19 |
+| 1009 | [towhee](https://github.com/towhee-io/towhee) | Towhee is a framework that is dedicated to making neural data processing pipelines simple and fast. | ⭐ 3,435 | 2025-11-19 |
+| 1010 | [RepVGG](https://github.com/DingXiaoH/RepVGG) | RepVGG: Making VGG-style ConvNets Great Again | ⭐ 3,434 | 2025-11-19 |
+| 1011 | [chatgpt-telegram-bot](https://github.com/n3d1117/chatgpt-telegram-bot) | 🤖 A Telegram bot that integrates with OpenAI's official ChatGPT APIs to provide answers, written in Python | ⭐ 3,434 | 2025-11-19 |
+| 1012 | [Squirrel-RIFE](https://github.com/Justin62628/Squirrel-RIFE) | 效果更好的补帧软件，显存占用更小，是DAIN速度的10-25倍，包含抽帧处理，去除动漫卡顿感 | ⭐ 3,430 | 2025-11-19 |
+| 1013 | [PARL](https://github.com/PaddlePaddle/PARL) | A high-performance distributed training framework for Reinforcement Learning  | ⭐ 3,428 | 2025-11-18 |
+| 1014 | [YAYI2](https://github.com/wenge-research/YAYI2) | YAYI 2 是中科闻歌研发的新一代开源大语言模型，采用了超过 2 万亿 Tokens 的高质量、多语言语料进行预训练。(Repo for YaYi 2 Chinese LLMs) | ⭐ 3,426 | 2025-11-06 |
+| 1015 | [picoGPT](https://github.com/jaymody/picoGPT) | An unnecessarily tiny implementation of GPT-2 in NumPy. | ⭐ 3,423 | 2025-11-17 |
+| 1016 | [pytorch-semseg](https://github.com/meetps/pytorch-semseg) | Semantic Segmentation Architectures Implemented in PyTorch | ⭐ 3,422 | 2025-10-29 |
+| 1017 | [the-backdoor-factory](https://github.com/secretsquirrel/the-backdoor-factory) | Patch PE, ELF, Mach-O binaries with shellcode new version in development, available only to sponsors | ⭐ 3,420 | 2025-11-18 |
+| 1018 | [PyTorch-BigGraph](https://github.com/facebookresearch/PyTorch-BigGraph) | Generate embeddings from large-scale graph-structured data. | ⭐ 3,416 | 2025-11-18 |
+| 1019 | [Bilibili_video_download](https://github.com/Henryhaohao/Bilibili_video_download) | :rainbow:Bilibili_video_download-B站视频下载 | ⭐ 3,406 | 2025-11-18 |
+| 1020 | [gpt-2-simple](https://github.com/minimaxir/gpt-2-simple) | Python package to easily retrain OpenAI's GPT-2 text-generating model on new texts | ⭐ 3,404 | 2025-11-10 |
+| 1021 | [AI-Writer](https://github.com/BlinkDL/AI-Writer) | AI 写小说，生成玄幻和言情网文等等。中文预训练生成模型。采用我的 RWKV 模型，类似 GPT-2 。AI写作。RWKV for Chinese novel generation. | ⭐ 3,398 | 2025-11-19 |
+| 1022 | [flocker](https://github.com/ClusterHQ/flocker) | Container data volume manager for your Dockerized application | ⭐ 3,396 | 2025-10-26 |
+| 1023 | [VLMEvalKit](https://github.com/open-compass/VLMEvalKit) | Open-source evaluation toolkit of large multi-modality models (LMMs), support 220+ LMMs, 80+ benchmarks | ⭐ 3,387 | 2025-11-19 |
+| 1024 | [fairscale](https://github.com/facebookresearch/fairscale) | PyTorch extensions for high performance and large scale training. | ⭐ 3,385 | 2025-11-16 |
+| 1025 | [modoboa](https://github.com/modoboa/modoboa) | Mail hosting made simple | ⭐ 3,382 | 2025-11-18 |
+| 1026 | [SupContrast](https://github.com/HobbitLong/SupContrast) | PyTorch implementation of "Supervised Contrastive Learning"  (and SimCLR incidentally) | ⭐ 3,382 | 2025-11-19 |
+| 1027 | [langchain-hub](https://github.com/hwchase17/langchain-hub) | No description provided | ⭐ 3,380 | 2025-11-11 |
+| 1028 | [DeepRL](https://github.com/ShangtongZhang/DeepRL) | Modularized Implementation of Deep RL Algorithms in PyTorch | ⭐ 3,375 | 2025-11-17 |
+| 1029 | [markovify](https://github.com/jsvine/markovify) | A simple, extensible Markov chain generator. | ⭐ 3,370 | 2025-11-15 |
+| 1030 | [morphik-core](https://github.com/morphik-org/morphik-core) | The most accurate document search and store for building AI apps | ⭐ 3,369 | 2025-11-18 |
+| 1031 | [ciso-assistant-community](https://github.com/intuitem/ciso-assistant-community) | CISO Assistant is a one-stop-shop for GRC, covering Risk, AppSec, Compliance/Audit Management, Privacy and supporting +100 frameworks worldwide with auto-mapping: NIST CSF, ISO 27001, SOC2, CIS, PCI DSS, NIS2, CMMC, PSPF, GDPR, HIPAA, Essential Eight, NYDFS-500, DORA, NIST AI RMF, 800-53, CyFun, ... | ⭐ 3,365 | 2025-11-19 |
+| 1032 | [catalyst](https://github.com/catalyst-team/catalyst) | Accelerated deep learning R&D | ⭐ 3,364 | 2025-11-12 |
+| 1033 | [comfyui_LLM_party](https://github.com/heshengtao/comfyui_LLM_party) | LLM Agent Framework in ComfyUI includes MCP sever, Omost,GPT-sovits, ChatTTS,GOT-OCR2.0, and FLUX prompt nodes,access to Feishu,discord,and adapts to all llms with similar openai / aisuite interfaces, such as o1,ollama, gemini, grok, qwen, GLM, deepseek, kimi,doubao. Adapted to local llms, vlm, g... | ⭐ 1,996 | 2025-11-18 |
+| 1034 | [DIG](https://github.com/divelab/DIG) | A library for graph deep learning research | ⭐ 1,996 | 2025-11-09 |
+| 1035 | [vulnx](https://github.com/anouarbensaad/vulnx) | vulnx 🕷️ an intelligent Bot, Shell can achieve automatic injection, and help researchers detect security vulnerabilities CMS system. It can perform a quick CMS security detection, information collection (including sub-domain name, ip address, country information, organizational information and ti... | ⭐ 1,996 | 2025-11-17 |
+| 1036 | [nsfw_model](https://github.com/GantMan/nsfw_model) | Keras model of NSFW detector | ⭐ 1,996 | 2025-11-18 |
+| 1037 | [SadTalker-Video-Lip-Sync](https://github.com/Zz-ww/SadTalker-Video-Lip-Sync) | 本项目基于SadTalkers实现视频唇形合成的Wav2lip。通过以视频文件方式进行语音驱动生成唇形，设置面部区域可配置的增强方式进行合成唇形（人脸）区域画面增强，提高生成唇形的清晰度。使用DAIN 插帧的DL算法对生成视频进行补帧，补充帧间合成唇形的动作过渡，使合成的唇形更为流畅、真实以及自然。 | ⭐ 1,995 | 2025-11-19 |
+| 1038 | [spark-deep-learning](https://github.com/databricks/spark-deep-learning) | Deep Learning Pipelines for Apache Spark | ⭐ 1,995 | 2025-11-13 |
+| 1039 | [PFLlib](https://github.com/TsingZ0/PFLlib) | Master Federated Learning in 2 Hours—Run It on Your PC! | ⭐ 1,994 | 2025-11-18 |
+| 1040 | [PyContrast](https://github.com/HobbitLong/PyContrast) | PyTorch implementation of Contrastive Learning methods | ⭐ 1,994 | 2025-10-17 |
+| 1041 | [theMLbook](https://github.com/aburkov/theMLbook) | The Python code to reproduce the illustrations from The Hundred-Page Machine Learning Book. | ⭐ 1,994 | 2025-11-13 |
+| 1042 | [Senta](https://github.com/baidu/Senta) | Baidu's open-source Sentiment Analysis System. | ⭐ 1,993 | 2025-11-18 |
+| 1043 | [privacy](https://github.com/tensorflow/privacy) | Library for training machine learning models with privacy for training data | ⭐ 1,993 | 2025-11-10 |
+| 1044 | [genai-processors](https://github.com/google-gemini/genai-processors) | GenAI Processors is a lightweight Python library that enables efficient, parallel content processing. | ⭐ 1,992 | 2025-11-18 |
+| 1045 | [datapizza-ai](https://github.com/datapizza-labs/datapizza-ai) | Build reliable Gen AI solutions without overhead 🍕 | ⭐ 1,991 | 2025-11-18 |
+| 1046 | [TD3](https://github.com/sfujim/TD3) | Author's PyTorch implementation of TD3 for OpenAI gym tasks | ⭐ 1,991 | 2025-11-17 |
+| 1047 | [intel-extension-for-pytorch](https://github.com/intel/intel-extension-for-pytorch) | A Python package for extending the official PyTorch that can easily obtain performance on Intel platform | ⭐ 1,990 | 2025-11-17 |
+| 1048 | [ucupaint](https://github.com/ucupumar/ucupaint) | Ucupaint is Blender addon to manage texture layers for Eevee and Cycles renderer. | ⭐ 1,990 | 2025-11-18 |
+| 1049 | [FaceX-Zoo](https://github.com/JDAI-CV/FaceX-Zoo) | A PyTorch Toolbox for Face Recognition | ⭐ 1,989 | 2025-11-18 |
+| 1050 | [recommenders](https://github.com/tensorflow/recommenders) | TensorFlow Recommenders is a library for building recommender system models using TensorFlow. | ⭐ 1,989 | 2025-11-18 |
+| 1051 | [GANimation](https://github.com/albertpumarola/GANimation) | GANimation: Anatomically-aware Facial Animation from a Single Image (ECCV'18 Oral) [PyTorch] | ⭐ 1,986 | 2025-11-03 |
+| 1052 | [MoBA](https://github.com/MoonshotAI/MoBA) | MoBA: Mixture of Block Attention for Long-Context LLMs | ⭐ 1,986 | 2025-11-19 |
+| 1053 | [PerfKitBenchmarker](https://github.com/GoogleCloudPlatform/PerfKitBenchmarker) | PerfKit Benchmarker (PKB) contains a set of benchmarks to measure and compare cloud offerings. The benchmarks use default settings to reflect what most users will see. PerfKit Benchmarker is licensed under the Apache 2 license terms. Please make sure to read, understand and agree to the terms of ... | ⭐ 1,985 | 2025-11-19 |
+| 1054 | [Openaibot](https://github.com/LlmKira/Openaibot) | ⚡️ Build Your Own chatgpt Bot\|🧀 Discord/Slack/Kook/Telegram \|⛓ ToolCall\|🔖 Plugin Support \| 🌻 out-of-box \| gpt-4o | ⭐ 1,985 | 2025-11-17 |
+| 1055 | [keras-tcn](https://github.com/philipperemy/keras-tcn) | Keras Temporal Convolutional Network. Supports Python and R. | ⭐ 1,985 | 2025-11-17 |
+| 1056 | [awd-lstm-lm](https://github.com/salesforce/awd-lstm-lm) | LSTM and QRNN Language Model Toolkit for PyTorch | ⭐ 1,983 | 2025-11-06 |
+| 1057 | [make-a-video-pytorch](https://github.com/lucidrains/make-a-video-pytorch) | Implementation of Make-A-Video, new SOTA text to video generator from Meta AI, in Pytorch | ⭐ 1,983 | 2025-11-18 |
+| 1058 | [deepvoice3_pytorch](https://github.com/r9y9/deepvoice3_pytorch) | PyTorch implementation of convolutional neural networks-based text-to-speech synthesis models | ⭐ 1,983 | 2025-11-16 |
+| 1059 | [musegan](https://github.com/salu133445/musegan) | An AI for Music Generation | ⭐ 1,981 | 2025-11-16 |
+| 1060 | [avalanche](https://github.com/ContinualAI/avalanche) | Avalanche: an End-to-End Library for Continual Learning based on PyTorch. | ⭐ 1,981 | 2025-11-16 |
+| 1061 | [Ultra-Fast-Lane-Detection](https://github.com/cfzd/Ultra-Fast-Lane-Detection) | Ultra Fast Structure-aware Deep Lane Detection (ECCV 2020) | ⭐ 1,981 | 2025-11-17 |
+| 1062 | [FindMyFlipper](https://github.com/MatthewKuKanich/FindMyFlipper) | The FindMy Flipper app turns your FlipperZero into an AirTag or other tracking device, compatible with Apple AirTags and Samsung SmartTag and Tile Trackers. It uses the BLE beacon to broadcast, allowing users to clone existing tags, generate OpenHaystack key pairs for Apple's FindMy network, and ... | ⭐ 1,980 | 2025-11-16 |
+| 1063 | [transparent_latent_gan](https://github.com/SummitKwan/transparent_latent_gan) | Use supervised learning to illuminate the latent space of GAN for controlled generation and edit | ⭐ 1,978 | 2025-11-12 |
+| 1064 | [ReconDog](https://github.com/s0md3v/ReconDog) | Reconnaissance Swiss Army Knife | ⭐ 1,977 | 2025-11-18 |
+| 1065 | [MoGe](https://github.com/microsoft/MoGe) | [CVPR'25 Oral] MoGe: Unlocking Accurate Monocular Geometry Estimation for Open-Domain Images with Optimal Training Supervision | ⭐ 1,976 | 2025-11-19 |
+| 1066 | [evalscope](https://github.com/modelscope/evalscope) | A streamlined and customizable framework for efficient large model (LLM, VLM, AIGC) evaluation and performance benchmarking. | ⭐ 1,973 | 2025-11-19 |
+| 1067 | [knowledge-distillation-pytorch](https://github.com/haitongli/knowledge-distillation-pytorch) | A PyTorch implementation for exploring deep and shallow knowledge distillation (KD) experiments with flexibility | ⭐ 1,971 | 2025-11-17 |
+| 1068 | [AnimeGANv3](https://github.com/TachibanaYoshino/AnimeGANv3) | Use AnimeGANv3 to make your own animation works, including turning photos or videos into anime. | ⭐ 1,971 | 2025-11-18 |
+| 1069 | [elyra](https://github.com/elyra-ai/elyra) | Elyra extends JupyterLab with an AI centric approach. | ⭐ 1,971 | 2025-11-19 |
+| 1070 | [RecLearn](https://github.com/ZiyaoGeng/RecLearn) | Recommender Learning with Tensorflow2.x | ⭐ 1,970 | 2025-11-11 |
+| 1071 | [ml-fastvit](https://github.com/apple/ml-fastvit) | This repository contains the official implementation of the research paper, "FastViT: A Fast Hybrid Vision Transformer using Structural Reparameterization" ICCV 2023 | ⭐ 1,968 | 2025-11-15 |
+| 1072 | [custom-diffusion](https://github.com/adobe-research/custom-diffusion) | Custom Diffusion: Multi-Concept Customization of Text-to-Image Diffusion (CVPR 2023) | ⭐ 1,968 | 2025-11-08 |
+| 1073 | [theseus](https://github.com/facebookresearch/theseus) | A library for differentiable nonlinear optimization | ⭐ 1,967 | 2025-11-18 |
+| 1074 | [robin_stocks](https://github.com/jmfernandes/robin_stocks) | This is a library to use with Robinhood Financial App. It currently supports trading crypto-currencies, options, and stocks. In addition, it can be used to get real time ticker information, assess the performance of your portfolio, and can also get tax documents, total dividends paid, and more. M... | ⭐ 1,964 | 2025-11-19 |
+| 1075 | [Agentless](https://github.com/OpenAutoCoder/Agentless) | Agentless🐱:  an agentless approach to automatically solve software development problems | ⭐ 1,963 | 2025-11-19 |
+| 1076 | [benchmark_VAE](https://github.com/clementchadebec/benchmark_VAE) | Unifying Variational Autoencoder (VAE) implementations in Pytorch (NeurIPS 2022) | ⭐ 1,963 | 2025-11-18 |
+| 1077 | [MMAudio](https://github.com/hkchengrex/MMAudio) | [CVPR 2025] MMAudio: Taming Multimodal Joint Training for High-Quality Video-to-Audio Synthesis | ⭐ 1,959 | 2025-11-18 |
+| 1078 | [Advanced-Deep-Learning-with-Keras](https://github.com/PacktPublishing/Advanced-Deep-Learning-with-Keras) |  Advanced Deep Learning with Keras, published by Packt | ⭐ 1,959 | 2025-11-18 |
+| 1079 | [dstack](https://github.com/dstackai/dstack) | dstack is an open-source control plane for running development, training, and inference jobs on GPUs—across hyperscalers, neoclouds, or on-prem. | ⭐ 1,958 | 2025-11-19 |
+| 1080 | [mailin](https://github.com/Flolagale/mailin) | Artisanal inbound emails for every web app | ⭐ 1,958 | 2025-10-02 |
+| 1081 | [masr](https://github.com/nobody132/masr) | 中文语音识别; Mandarin Automatic Speech Recognition; | ⭐ 1,957 | 2025-11-18 |
+| 1082 | [uncertainty-toolbox](https://github.com/uncertainty-toolbox/uncertainty-toolbox) | Uncertainty Toolbox: a Python toolbox for predictive uncertainty quantification, calibration, metrics, and visualization | ⭐ 1,955 | 2025-11-18 |
+| 1083 | [tensorflow-1.4-billion-password-analysis](https://github.com/philipperemy/tensorflow-1.4-billion-password-analysis) | Deep Learning model to analyze a large corpus of clear text passwords. | ⭐ 1,955 | 2025-11-08 |
+| 1084 | [EvalAI](https://github.com/Cloud-CV/EvalAI) | :cloud: :rocket: :bar_chart: :chart_with_upwards_trend: Evaluating state of the art in AI | ⭐ 1,954 | 2025-11-18 |
+| 1085 | [sequence_tagging](https://github.com/guillaumegenthial/sequence_tagging) | Named Entity Recognition (LSTM + CRF) - Tensorflow | ⭐ 1,953 | 2025-10-22 |
+| 1086 | [OpenDAN-Personal-AI-OS](https://github.com/fiatrete/OpenDAN-Personal-AI-OS) | OpenDAN is an open source Personal AI OS , which consolidates various AI modules in one place for your personal use. | ⭐ 1,951 | 2025-11-18 |
+| 1087 | [IsaacSim](https://github.com/isaac-sim/IsaacSim) | NVIDIA Isaac Sim™ is an open-source application on NVIDIA Omniverse for developing, simulating, and testing AI-driven robots in realistic virtual environments. | ⭐ 1,949 | 2025-11-19 |
+| 1088 | [tldextract](https://github.com/john-kurkowski/tldextract) | Accurately separates a URL’s subdomain, domain, and public suffix, using the Public Suffix List (PSL). | ⭐ 1,947 | 2025-11-18 |
+| 1089 | [AgentStack](https://github.com/agentstack-ai/AgentStack) | The fastest way to build robust AI agents | ⭐ 1,946 | 2025-11-13 |
+| 1090 | [pytorch-ssim](https://github.com/Po-Hsun-Su/pytorch-ssim) | pytorch structural similarity (SSIM) loss | ⭐ 1,945 | 2025-11-14 |
+| 1091 | [sam](https://github.com/davda54/sam) | SAM: Sharpness-Aware Minimization (PyTorch) | ⭐ 1,938 | 2025-11-19 |
+| 1092 | [once-for-all](https://github.com/mit-han-lab/once-for-all) | [ICLR 2020] Once for All: Train One Network and Specialize it for Efficient Deployment | ⭐ 1,938 | 2025-11-17 |
+| 1093 | [PassGAN](https://github.com/brannondorsey/PassGAN) | A Deep Learning Approach for Password Guessing (https://arxiv.org/abs/1709.00440) | ⭐ 1,934 | 2025-11-18 |
+| 1094 | [DB-GPT-Hub](https://github.com/eosphoros-ai/DB-GPT-Hub) | A repository that contains models, datasets, and fine-tuning techniques for DB-GPT, with the purpose of enhancing model performance  in Text-to-SQL | ⭐ 1,932 | 2025-11-15 |
+| 1095 | [AudioNotes](https://github.com/harry0703/AudioNotes) | 快速提取音视频内容，整理成一份结构化的markdown笔记 | ⭐ 1,932 | 2025-11-19 |
+| 1096 | [Qwen2-Audio](https://github.com/QwenLM/Qwen2-Audio) | The official repo of Qwen2-Audio chat & pretrained large audio language model proposed by Alibaba Cloud. | ⭐ 1,930 | 2025-11-18 |
+| 1097 | [ml-cvnets](https://github.com/apple/ml-cvnets) | CVNets: A library for training computer vision networks | ⭐ 1,929 | 2025-11-19 |
+| 1098 | [gigagan-pytorch](https://github.com/lucidrains/gigagan-pytorch) | Implementation of GigaGAN, new SOTA GAN out of Adobe. Culmination of nearly a decade of research into GANs | ⭐ 1,927 | 2025-11-15 |
+| 1099 | [EasyCV](https://github.com/alibaba/EasyCV) | An all-in-one toolkit for computer vision | ⭐ 1,925 | 2025-11-14 |
+| 1100 | [Facial-Expression-Recognition.Pytorch](https://github.com/WuJie1010/Facial-Expression-Recognition.Pytorch) | A CNN based pytorch implementation on facial expression recognition (FER2013 and CK+), achieving 73.112% (state-of-the-art) in FER2013 and 94.64% in CK+ dataset | ⭐ 1,925 | 2025-11-16 |
+| 1101 | [photonix](https://github.com/photonixapp/photonix) | A modern, web-based photo management server. Run it on your home server and it will let you find the right photo from your collection on any device. Smart filtering is made possible by object recognition, face recognition, location awareness, color analysis and other ML algorithms. | ⭐ 1,925 | 2025-11-17 |
+| 1102 | [PhySO](https://github.com/WassimTenachi/PhySO) | Physical Symbolic Optimization | ⭐ 1,923 | 2025-11-18 |
+| 1103 | [XMem](https://github.com/hkchengrex/XMem) | [ECCV 2022] XMem: Long-Term Video Object Segmentation with an Atkinson-Shiffrin Memory Model | ⭐ 1,922 | 2025-11-17 |
+| 1104 | [aioquic](https://github.com/aiortc/aioquic) | QUIC and HTTP/3 implementation in Python | ⭐ 1,917 | 2025-11-17 |
+| 1105 | [mathematics_dataset](https://github.com/google-deepmind/mathematics_dataset) | This dataset code generates mathematical question and answer pairs, from a range of question types at roughly school-level difficulty. | ⭐ 1,916 | 2025-11-15 |
+| 1106 | [pykeen](https://github.com/pykeen/pykeen) | 🤖 A Python library for learning and evaluating knowledge graph embeddings  | ⭐ 1,915 | 2025-11-18 |
+| 1107 | [libra](https://github.com/Palashio/libra) | Ergonomic machine learning for everyone. | ⭐ 1,914 | 2025-10-30 |
+| 1108 | [PyTorch_YOLOv4](https://github.com/WongKinYiu/PyTorch_YOLOv4) | PyTorch implementation of YOLOv4 | ⭐ 1,914 | 2025-11-19 |
+| 1109 | [aiomultiprocess](https://github.com/omnilib/aiomultiprocess) | Take a modern Python codebase to the next level of performance. | ⭐ 1,912 | 2025-11-11 |
+| 1110 | [tf_unet](https://github.com/jakeret/tf_unet) | Generic U-Net Tensorflow implementation for image segmentation | ⭐ 1,912 | 2025-11-10 |
+| 1111 | [CDial-GPT](https://github.com/thu-coai/CDial-GPT) |  A Large-scale Chinese Short-Text Conversation Dataset and Chinese pre-training dialog models  | ⭐ 1,909 | 2025-11-18 |
+| 1112 | [sample-app-aoai-chatGPT](https://github.com/microsoft/sample-app-aoai-chatGPT) | Sample code for a simple web chat experience through Azure OpenAI, including Azure OpenAI On Your Data. | ⭐ 1,905 | 2025-11-18 |
+| 1113 | [MachineLearningStocks](https://github.com/robertmartin8/MachineLearningStocks) | Using python and scikit-learn to make stock predictions | ⭐ 1,905 | 2025-11-17 |
+| 1114 | [model2vec](https://github.com/MinishLab/model2vec) | Fast State-of-the-Art Static Embeddings | ⭐ 1,903 | 2025-11-17 |
+| 1115 | [CLAP](https://github.com/LAION-AI/CLAP) | Contrastive Language-Audio Pretraining | ⭐ 1,899 | 2025-11-18 |
+| 1116 | [diamond](https://github.com/eloialonso/diamond) | DIAMOND (DIffusion As a Model Of eNvironment Dreams) is a reinforcement learning agent trained in a diffusion world model. NeurIPS 2024 Spotlight. | ⭐ 1,897 | 2025-11-19 |
+| 1117 | [agentUniverse](https://github.com/agentuniverse-ai/agentUniverse) | agentUniverse is a LLM multi-agent framework that allows developers to easily build multi-agent applications.  | ⭐ 1,897 | 2025-11-19 |
+| 1118 | [diffgram](https://github.com/diffgram/diffgram) | The AI Datastore for Schemas, BLOBs, and Predictions. Use with your apps or integrate built-in Human Supervision, Data Workflow, and UI Catalog to get the most value out of your AI Data. | ⭐ 1,896 | 2025-11-11 |
+| 1119 | [NCRFpp](https://github.com/jiesutd/NCRFpp) | NCRF++, a Neural Sequence Labeling Toolkit. Easy use to any sequence labeling tasks (e.g. NER, POS, Segmentation). It includes character LSTM/CNN, word LSTM/CNN and softmax/CRF components.  | ⭐ 1,896 | 2025-11-07 |
+| 1120 | [lip-reading-deeplearning](https://github.com/astorfi/lip-reading-deeplearning) | :unlock: Lip Reading - Cross Audio-Visual Recognition using 3D Architectures | ⭐ 1,896 | 2025-11-14 |
+| 1121 | [GPflow](https://github.com/GPflow/GPflow) | Gaussian processes in TensorFlow | ⭐ 1,894 | 2025-11-18 |
+| 1122 | [BitNet](https://github.com/kyegomez/BitNet) | Implementation of "BitNet: Scaling 1-bit Transformers for Large Language Models" in pytorch | ⭐ 1,894 | 2025-11-18 |
+| 1123 | [shiv](https://github.com/linkedin/shiv) | shiv is a command line utility for building fully self contained Python zipapps as outlined in PEP 441, but with all their dependencies included. | ⭐ 1,893 | 2025-11-18 |
+| 1124 | [picotron](https://github.com/huggingface/picotron) | Minimalistic 4D-parallelism distributed training framework for education purpose | ⭐ 1,892 | 2025-11-14 |
+| 1125 | [nerfies](https://github.com/google/nerfies) | This is the code for Deformable Neural Radiance Fields, a.k.a. Nerfies. | ⭐ 1,891 | 2025-11-17 |
+| 1126 | [CyberScraper-2077](https://github.com/itsOwen/CyberScraper-2077) | A Powerful web scraper powered by LLM \| OpenAI, Gemini & Ollama | ⭐ 1,890 | 2025-11-18 |
+| 1127 | [tunix](https://github.com/google/tunix) | A JAX-native LLM Post-Training Library | ⭐ 1,889 | 2025-11-19 |
+| 1128 | [MedicalZooPytorch](https://github.com/black0017/MedicalZooPytorch) | A pytorch-based deep learning framework for multi-modal 2D/3D medical image segmentation | ⭐ 1,887 | 2025-11-13 |
+| 1129 | [bytewax](https://github.com/bytewax/bytewax) | Python Stream Processing | ⭐ 1,886 | 2025-11-18 |
 
 </details>
 
@@ -1675,7 +2449,7 @@ This repository contains a carefully curated list of the most popular and influe
 | 10 | [OpenBB](https://github.com/OpenBB-finance/OpenBB) | Financial data platform for analysts, quants and AI agents. | ⭐ 54,638 | 2025-11-19 |
 
 <details>
-<summary>Show 245 more Database repositories...</summary>
+<summary>Show 342 more Database repositories...</summary>
 
 | # | Repository | Description | Stars | Last Update |
 |---|------------|-------------|-------|-------------|
@@ -1691,9 +2465,9 @@ This repository contains a carefully curated list of the most popular and influe
 | 20 | [interview_internal_reference](https://github.com/0voice/interview_internal_reference) | 2025年最新总结，阿里，腾讯，百度，美团，头条等技术面试题目，以及答案，专家出题人分析汇总。 | ⭐ 37,058 | 2025-11-19 |
 | 21 | [Langchain-Chatchat](https://github.com/chatchat-space/Langchain-Chatchat) | Langchain-Chatchat（原Langchain-ChatGLM）基于 Langchain 与 ChatGLM, Qwen 与 Llama 等语言模型的 RAG 与 Agent 应用 \| Langchain-Chatchat (formerly langchain-ChatGLM), local knowledge based LLM (like ChatGLM, Qwen and Llama) RAG and Agent app with langchain  | ⭐ 36,588 | 2025-11-19 |
 | 22 | [sqlmap](https://github.com/sqlmapproject/sqlmap) | Automatic SQL injection and database takeover tool | ⭐ 35,867 | 2025-11-19 |
-| 23 | [pytorch-image-models](https://github.com/huggingface/pytorch-image-models) | The largest collection of PyTorch image encoders / backbones. Including train, eval, inference, export scripts, and pretrained weights -- ResNet, ResNeXT, EfficientNet, NFNet, Vision Transformer (ViT), MobileNetV4, MobileNet-V3 & V2, RegNet, DPN, CSPNet, Swin Transformer, MaxViT, CoAtNet, ConvNeXt, and more | ⭐ 35,798 | 2025-11-19 |
+| 23 | [pytorch-image-models](https://github.com/huggingface/pytorch-image-models) | The largest collection of PyTorch image encoders / backbones. Including train, eval, inference, export scripts, and pretrained weights -- ResNet, ResNeXT, EfficientNet, NFNet, Vision Transformer (ViT), MobileNetV4, MobileNet-V3 & V2, RegNet, DPN, CSPNet, Swin Transformer, MaxViT, CoAtNet, ConvNeX... | ⭐ 35,798 | 2025-11-19 |
 | 24 | [jax](https://github.com/jax-ml/jax) | Composable transformations of Python+NumPy programs: differentiate, vectorize, JIT to GPU/TPU, and more | ⭐ 34,006 | 2025-11-19 |
-| 25 | [qlib](https://github.com/microsoft/qlib) | Qlib is an AI-oriented Quant investment platform that aims to use AI tech to empower Quant Research, from exploring ideas to implementing productions. Qlib supports diverse ML modeling paradigms, including supervised learning, market dynamics modeling, and RL, and is now equipped with https://github.com/microsoft/RD-Agent to automate R&D process. | ⭐ 33,846 | 2025-11-19 |
+| 25 | [qlib](https://github.com/microsoft/qlib) | Qlib is an AI-oriented Quant investment platform that aims to use AI tech to empower Quant Research, from exploring ideas to implementing productions. Qlib supports diverse ML modeling paradigms, including supervised learning, market dynamics modeling, and RL, and is now equipped with https://git... | ⭐ 33,846 | 2025-11-19 |
 | 26 | [detectron2](https://github.com/facebookresearch/detectron2) | Detectron2 is a platform for object detection, segmentation and other visual recognition tasks. | ⭐ 33,685 | 2025-11-19 |
 | 27 | [Hello-Python](https://github.com/mouredev/Hello-Python) | Curso para aprender el lenguaje de programación Python desde cero y para principiantes. 100 clases, 44 horas en vídeo, código, proyectos y grupo de chat. Fundamentos, frontend, backend, testing, IA... | ⭐ 32,942 | 2025-11-18 |
 | 28 | [litellm](https://github.com/BerriAI/litellm) | Python SDK, Proxy Server (AI Gateway) to call 100+ LLM APIs in OpenAI (or native) format, with cost tracking, guardrails, loadbalancing and logging. [Bedrock, Azure, OpenAI, VertexAI, Cohere, Anthropic, Sagemaker, HuggingFace, VLLM, NVIDIA NIM] | ⭐ 31,289 | 2025-11-19 |
@@ -1744,8 +2518,8 @@ This repository contains a carefully curated list of the most popular and influe
 | 73 | [docs](https://github.com/suitenumerique/docs) | A collaborative note taking, wiki and documentation platform that scales. Built with Django and React.  | ⭐ 14,809 | 2025-11-19 |
 | 74 | [dagster](https://github.com/dagster-io/dagster) | An orchestration platform for the development, production, and observation of data assets. | ⭐ 14,441 | 2025-11-19 |
 | 75 | [Megatron-LM](https://github.com/NVIDIA/Megatron-LM) | Ongoing research training transformer models at scale | ⭐ 14,230 | 2025-11-19 |
-| 76 | [RWKV-LM](https://github.com/BlinkDL/RWKV-LM) | RWKV (pronounced RwaKuv) is an RNN with great LLM performance, which can also be directly trained like a GPT transformer (parallelizable). We are at RWKV-7 "Goose". So it's combining the best of RNN and transformer - great performance, linear time, constant space (no kv-cache), fast training, infinite ctx_len, and free sentence embedding. | ⭐ 14,148 | 2025-11-18 |
-| 77 | [LangBot](https://github.com/langbot-app/LangBot) | 🤩 Easy-to-use global IM bot platform designed for LLM era / 简单易用的大模型即时通信机器人开发平台 ⚡️ Bots for QQ / QQ频道 / Discord / LINE / WeChat(微信, 企业微信)/ Telegram / 飞书 / 钉钉 / Slack 🧩 Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Google Gemini, Kimi, PPIO, Ollama, MiniMax, SiliconFlow, Qwen, Moonshot, MCP etc. LLM & Agent & RAG | ⭐ 14,039 | 2025-11-19 |
+| 76 | [RWKV-LM](https://github.com/BlinkDL/RWKV-LM) | RWKV (pronounced RwaKuv) is an RNN with great LLM performance, which can also be directly trained like a GPT transformer (parallelizable). We are at RWKV-7 "Goose". So it's combining the best of RNN and transformer - great performance, linear time, constant space (no kv-cache), fast training, inf... | ⭐ 14,148 | 2025-11-18 |
+| 77 | [LangBot](https://github.com/langbot-app/LangBot) | 🤩 Easy-to-use global IM bot platform designed for LLM era / 简单易用的大模型即时通信机器人开发平台 ⚡️ Bots for QQ / QQ频道 / Discord / LINE / WeChat(微信, 企业微信)/ Telegram / 飞书 / 钉钉 / Slack 🧩 Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Google Gemini, Kimi, PPIO, Ollama, MiniMax, SiliconFlo... | ⭐ 14,039 | 2025-11-19 |
 | 78 | [yapf](https://github.com/google/yapf) | A formatter for Python files | ⭐ 13,967 | 2025-11-18 |
 | 79 | [gel](https://github.com/geldata/gel) | Gel supercharges Postgres with a modern data model, graph queries, Auth & AI solutions, and much more. | ⭐ 13,945 | 2025-11-18 |
 | 80 | [PySimpleGUI](https://github.com/PySimpleGUI/PySimpleGUI) | Python GUIs for Humans! PySimpleGUI is the top-rated Python application development environment. Launched in 2018 and actively developed, maintained, and supported in 2024. Transforms tkinter, Qt, WxPython, and Remi into a simple, intuitive, and fun experience for both hobbyists and expert users. | ⭐ 13,689 | 2025-11-18 |
@@ -1756,7 +2530,7 @@ This repository contains a carefully curated list of the most popular and influe
 | 85 | [pgcli](https://github.com/dbcli/pgcli) | Postgres CLI with autocompletion and syntax highlighting | ⭐ 12,815 | 2025-11-18 |
 | 86 | [fashion-mnist](https://github.com/zalandoresearch/fashion-mnist) | A MNIST-like fashion product database. Benchmark :point_down:  | ⭐ 12,531 | 2025-11-19 |
 | 87 | [pytorch-grad-cam](https://github.com/jacobgil/pytorch-grad-cam) | Advanced AI Explainability for computer vision.  Support for CNNs, Vision Transformers, Classification, Object detection, Segmentation, Image similarity and more. | ⭐ 12,355 | 2025-11-19 |
-| 88 | [ComfyUI-Manager](https://github.com/Comfy-Org/ComfyUI-Manager) | ComfyUI-Manager is an extension designed to enhance the usability of ComfyUI. It offers management functions to install, remove, disable, and enable various custom nodes of ComfyUI. Furthermore, this extension provides a hub feature and convenience functions to access a wide range of information within ComfyUI. | ⭐ 12,239 | 2025-11-19 |
+| 88 | [ComfyUI-Manager](https://github.com/Comfy-Org/ComfyUI-Manager) | ComfyUI-Manager is an extension designed to enhance the usability of ComfyUI. It offers management functions to install, remove, disable, and enable various custom nodes of ComfyUI. Furthermore, this extension provides a hub feature and convenience functions to access a wide range of information ... | ⭐ 12,239 | 2025-11-19 |
 | 89 | [pyautogui](https://github.com/asweigart/pyautogui) | A cross-platform GUI automation Python module for human beings. Used to programmatically control the mouse & keyboard. | ⭐ 12,074 | 2025-11-18 |
 | 90 | [dbt-core](https://github.com/dbt-labs/dbt-core) | dbt enables data analysts and engineers to transform their data using the same practices that software engineers use to build applications. | ⭐ 11,859 | 2025-11-19 |
 | 91 | [Osintgram](https://github.com/Datalux/Osintgram) | Osintgram is a OSINT tool on Instagram. It offers an interactive shell to perform analysis on Instagram account of any users by its nickname | ⭐ 11,784 | 2025-11-19 |
@@ -1770,7 +2544,7 @@ This repository contains a carefully curated list of the most popular and influe
 | 99 | [psutil](https://github.com/giampaolo/psutil) | Cross-platform lib for process and system monitoring in Python | ⭐ 10,918 | 2025-11-18 |
 | 100 | [dolly](https://github.com/databrickslabs/dolly) | Databricks’ Dolly, a large language model trained on the Databricks Machine Learning Platform | ⭐ 10,795 | 2025-11-18 |
 | 101 | [Gymnasium](https://github.com/Farama-Foundation/Gymnasium) | An API standard for single-agent reinforcement learning environments, with popular reference environments and related utilities (formerly Gym) | ⭐ 10,669 | 2025-11-19 |
-| 102 | [mealie](https://github.com/mealie-recipes/mealie) | Mealie is a self hosted recipe manager and meal planner with a RestAPI backend and a reactive frontend application built in Vue for a pleasant user experience for the whole family. Easily add recipes into your database by providing the url and mealie will automatically import the relevant data or add a family recipe with the UI editor | ⭐ 10,588 | 2025-11-19 |
+| 102 | [mealie](https://github.com/mealie-recipes/mealie) | Mealie is a self hosted recipe manager and meal planner with a RestAPI backend and a reactive frontend application built in Vue for a pleasant user experience for the whole family. Easily add recipes into your database by providing the url and mealie will automatically import the relevant data or... | ⭐ 10,588 | 2025-11-19 |
 | 103 | [wandb](https://github.com/wandb/wandb) | The AI developer platform. Use Weights & Biases to train and fine-tune models, and manage models from experimentation to production. | ⭐ 10,549 | 2025-11-19 |
 | 104 | [datasette](https://github.com/simonw/datasette) | An open source multi-tool for exploring and publishing data | ⭐ 10,527 | 2025-11-18 |
 | 105 | [rq](https://github.com/rq/rq) | Simple job queues for Python | ⭐ 10,453 | 2025-11-18 |
@@ -1803,7 +2577,7 @@ This repository contains a carefully curated list of the most popular and influe
 | 132 | [optimate](https://github.com/nebuly-ai/optimate) | A collection of libraries to optimise AI model performances | ⭐ 8,363 | 2025-11-17 |
 | 133 | [angr](https://github.com/angr/angr) | A powerful and user-friendly binary analysis platform! | ⭐ 8,319 | 2025-11-19 |
 | 134 | [django-debug-toolbar](https://github.com/django-commons/django-debug-toolbar) | A configurable set of panels that display various debug information about the current request/response. | ⭐ 8,310 | 2025-11-18 |
-| 135 | [KAG](https://github.com/OpenSPG/KAG) | KAG is a logical form-guided reasoning and retrieval framework based on OpenSPG engine and LLMs.  It is used to build logical reasoning and factual Q&A solutions for professional domain knowledge bases. It can effectively overcome the shortcomings of the traditional RAG vector similarity calculation model. | ⭐ 8,254 | 2025-11-19 |
+| 135 | [KAG](https://github.com/OpenSPG/KAG) | KAG is a logical form-guided reasoning and retrieval framework based on OpenSPG engine and LLMs.  It is used to build logical reasoning and factual Q&A solutions for professional domain knowledge bases. It can effectively overcome the shortcomings of the traditional RAG vector similarity calculat... | ⭐ 8,254 | 2025-11-19 |
 | 136 | [Scrapling](https://github.com/D4Vinci/Scrapling) | 🕷️ An undetectable, powerful, flexible, high-performance Python library to make Web Scraping Easy and Effortless as it should be! | ⭐ 8,169 | 2025-11-19 |
 | 137 | [DiT](https://github.com/facebookresearch/DiT) | Official PyTorch Implementation of "Scalable Diffusion Models with Transformers" | ⭐ 8,041 | 2025-11-19 |
 | 138 | [umap](https://github.com/lmcinnes/umap) | Uniform Manifold Approximation and Projection | ⭐ 7,996 | 2025-11-16 |
@@ -1813,7 +2587,7 @@ This repository contains a carefully curated list of the most popular and influe
 | 142 | [patroni](https://github.com/patroni/patroni) | A template for PostgreSQL High Availability with Etcd, Consul, ZooKeeper, or Kubernetes | ⭐ 7,872 | 2025-11-19 |
 | 143 | [PyMySQL](https://github.com/PyMySQL/PyMySQL) | MySQL client library for Python | ⭐ 7,837 | 2025-11-16 |
 | 144 | [GPTCache](https://github.com/zilliztech/GPTCache) | Semantic cache for LLMs. Fully integrated with LangChain and llama_index.  | ⭐ 7,829 | 2025-11-18 |
-| 145 | [Context-Engineering](https://github.com/davidkimai/Context-Engineering) | "Context engineering is the delicate art and science of filling the context window with just the right information for the next step." — Andrej Karpathy. A frontier, first-principles handbook inspired by Karpathy and 3Blue1Brown for moving beyond prompt engineering to the wider discipline of context design, orchestration, and optimization. | ⭐ 7,714 | 2025-11-19 |
+| 145 | [Context-Engineering](https://github.com/davidkimai/Context-Engineering) | "Context engineering is the delicate art and science of filling the context window with just the right information for the next step." — Andrej Karpathy. A frontier, first-principles handbook inspired by Karpathy and 3Blue1Brown for moving beyond prompt engineering to the wider discipline of cont... | ⭐ 7,714 | 2025-11-19 |
 | 146 | [asyncpg](https://github.com/MagicStack/asyncpg) | A fast PostgreSQL Database Client Library for Python/asyncio. | ⭐ 7,694 | 2025-11-19 |
 | 147 | [universe](https://github.com/openai/universe) | Universe: a software platform for measuring and training an AI's general intelligence across the world's supply of games, websites and other applications. | ⭐ 7,514 | 2025-11-16 |
 | 148 | [tinydb](https://github.com/msiemens/tinydb) | TinyDB is a lightweight document oriented database optimized for your happiness :) | ⭐ 7,375 | 2025-11-18 |
@@ -1836,7 +2610,7 @@ This repository contains a carefully curated list of the most popular and influe
 | 165 | [mycroft-core](https://github.com/MycroftAI/mycroft-core) | Mycroft Core, the Mycroft Artificial Intelligence platform.  | ⭐ 6,609 | 2025-11-18 |
 | 166 | [caldera](https://github.com/mitre/caldera) | Automated Adversary Emulation Platform | ⭐ 6,561 | 2025-11-19 |
 | 167 | [text-to-text-transfer-transformer](https://github.com/google-research/text-to-text-transfer-transformer) | Code for the paper "Exploring the Limits of Transfer Learning with a Unified Text-to-Text Transformer" | ⭐ 6,448 | 2025-11-17 |
-| 168 | [st2](https://github.com/StackStorm/st2) | StackStorm (aka "IFTTT for Ops") is event-driven automation for auto-remediation, incident responses, troubleshooting, deployments, and more for DevOps and SREs. Includes rules engine, workflow, 160 integration packs with 6000+ actions (see https://exchange.stackstorm.org) and ChatOps. Installer at https://docs.stackstorm.com/install/index.html | ⭐ 6,372 | 2025-11-19 |
+| 168 | [st2](https://github.com/StackStorm/st2) | StackStorm (aka "IFTTT for Ops") is event-driven automation for auto-remediation, incident responses, troubleshooting, deployments, and more for DevOps and SREs. Includes rules engine, workflow, 160 integration packs with 6000+ actions (see https://exchange.stackstorm.org) and ChatOps. Installer ... | ⭐ 6,372 | 2025-11-19 |
 | 169 | [ProPainter](https://github.com/sczhou/ProPainter) | [ICCV 2023] ProPainter: Improving Propagation and Transformer for Video Inpainting | ⭐ 6,361 | 2025-11-18 |
 | 170 | [nupic-legacy](https://github.com/numenta/nupic-legacy) | Numenta Platform for Intelligent Computing is an implementation of Hierarchical Temporal Memory (HTM), a theory of intelligence based strictly on the neuroscience of the neocortex. | ⭐ 6,353 | 2025-11-17 |
 | 171 | [mesh-transformer-jax](https://github.com/kingoflolz/mesh-transformer-jax) | Model parallel transformers in JAX and Haiku | ⭐ 6,351 | 2025-11-17 |
@@ -1845,7 +2619,7 @@ This repository contains a carefully curated list of the most popular and influe
 | 174 | [Informer2020](https://github.com/zhouhaoyi/Informer2020) | The GitHub repository for the paper "Informer" accepted by AAAI 2021. | ⭐ 6,308 | 2025-11-19 |
 | 175 | [csvkit](https://github.com/wireservice/csvkit) | A suite of utilities for converting to and working with CSV, the king of tabular file formats. | ⭐ 6,281 | 2025-11-18 |
 | 176 | [oppia](https://github.com/oppia/oppia) | A free, online learning platform to make quality education accessible for all. | ⭐ 6,279 | 2025-11-19 |
-| 177 | [dev-setup](https://github.com/donnemartin/dev-setup) | macOS development environment setup:  Easy-to-understand instructions with automated setup scripts for developer tools like Vim, Sublime Text, Bash, iTerm, Python data analysis, Spark, Hadoop MapReduce, AWS, Heroku, JavaScript web development, Android development, common data stores, and dev-based OS X defaults. | ⭐ 6,241 | 2025-11-17 |
+| 177 | [dev-setup](https://github.com/donnemartin/dev-setup) | macOS development environment setup:  Easy-to-understand instructions with automated setup scripts for developer tools like Vim, Sublime Text, Bash, iTerm, Python data analysis, Spark, Hadoop MapReduce, AWS, Heroku, JavaScript web development, Android development, common data stores, and dev-base... | ⭐ 6,241 | 2025-11-17 |
 | 178 | [Kats](https://github.com/facebookresearch/Kats) | Kats, a kit to analyze time series data, a lightweight, easy-to-use, generalizable, and extendable framework to perform time series analysis, from understanding the key statistics and characteristics, detecting change points and anomalies, to forecasting future trends.  | ⭐ 6,232 | 2025-11-18 |
 | 179 | [ibis](https://github.com/ibis-project/ibis) | the portable Python dataframe library | ⭐ 6,216 | 2025-11-18 |
 | 180 | [gpt-fast](https://github.com/meta-pytorch/gpt-fast) | Simple and efficient pytorch-native transformer text generation in <1000 LOC of python. | ⭐ 6,151 | 2025-11-18 |
@@ -1876,7 +2650,7 @@ This repository contains a carefully curated list of the most popular and influe
 | 205 | [TaskingAI](https://github.com/TaskingAI/TaskingAI) | The open source platform for AI-native application development. | ⭐ 5,349 | 2025-11-18 |
 | 206 | [ToolBench](https://github.com/OpenBMB/ToolBench) | [ICLR'24 spotlight] An open platform for training, serving, and evaluating large language model for tool learning. | ⭐ 5,341 | 2025-11-19 |
 | 207 | [PINNs](https://github.com/maziarraissi/PINNs) | Physics Informed Deep Learning: Data-driven Solutions and Discovery of Nonlinear Partial Differential Equations | ⭐ 5,279 | 2025-11-19 |
-| 208 | [Bjorn](https://github.com/infinition/Bjorn) | Bjorn is a powerful network scanning and offensive security tool for the Raspberry Pi with a 2.13-inch e-Paper HAT. It discovers network targets, identifies open ports, exposed services, and potential vulnerabilities. Bjorn can perform brute force attacks, file stealing, host zombification, and supports custom attack scripts. | ⭐ 5,257 | 2025-11-19 |
+| 208 | [Bjorn](https://github.com/infinition/Bjorn) | Bjorn is a powerful network scanning and offensive security tool for the Raspberry Pi with a 2.13-inch e-Paper HAT. It discovers network targets, identifies open ports, exposed services, and potential vulnerabilities. Bjorn can perform brute force attacks, file stealing, host zombification, and s... | ⭐ 5,257 | 2025-11-19 |
 | 209 | [harlequin](https://github.com/tconbeer/harlequin) | The SQL IDE for Your Terminal. | ⭐ 5,228 | 2025-11-19 |
 | 210 | [superduper](https://github.com/superduper-io/superduper) | Superduper: End-to-end framework for building custom AI applications and agents. | ⭐ 5,227 | 2025-11-18 |
 | 211 | [airweave](https://github.com/airweave-ai/airweave) | Context retrieval for AI agents across apps and databases | ⭐ 5,217 | 2025-11-19 |
@@ -1924,160 +2698,103 @@ This repository contains a carefully curated list of the most popular and influe
 | 253 | [picard](https://github.com/metabrainz/picard) | Picard is a cross-platform music tagger powered by the MusicBrainz database | ⭐ 4,374 | 2025-11-18 |
 | 254 | [mongoengine](https://github.com/MongoEngine/mongoengine) | A Python Object-Document-Mapper for working with MongoDB | ⭐ 4,348 | 2025-11-17 |
 | 255 | [sacred](https://github.com/IDSIA/sacred) | Sacred is a tool to help you configure, organize, log and reproduce experiments developed at IDSIA. | ⭐ 4,343 | 2025-11-15 |
-
-</details>
-
-
-## Data Science & Analytics
-
-| # | Repository | Description | Stars | Last Update |
-|---|------------|-------------|-------|-------------|
-| 1 | [pytorch](https://github.com/pytorch/pytorch) | Tensors and Dynamic neural networks in Python with strong GPU acceleration | ⭐ 95,200 | 2025-11-19 |
-| 2 | [scikit-learn](https://github.com/scikit-learn/scikit-learn) | scikit-learn: machine learning in Python | ⭐ 64,064 | 2025-11-19 |
-| 3 | [keras](https://github.com/keras-team/keras) | Deep Learning for humans | ⭐ 63,570 | 2025-11-19 |
-| 4 | [30-Days-Of-Python](https://github.com/Asabeneh/30-Days-Of-Python) | 30 days of Python programming challenge is a step-by-step guide to learn the Python programming l... | ⭐ 52,347 | 2025-11-19 |
-| 5 | [pathway](https://github.com/pathwaycom/pathway) | Python ETL framework for stream processing, real-time analytics, LLM pipelines, and RAG. | ⭐ 50,043 | 2025-11-19 |
-| 6 | [pandas](https://github.com/pandas-dev/pandas) | Flexible and powerful data analysis / manipulation library for Python, providing labeled data str... | ⭐ 47,138 | 2025-11-19 |
-| 7 | [airflow](https://github.com/apache/airflow) | Apache Airflow - A platform to programmatically author, schedule, and monitor workflows | ⭐ 43,243 | 2025-11-19 |
-| 8 | [streamlit](https://github.com/streamlit/streamlit) | Streamlit — A faster way to build and share data apps. | ⭐ 42,278 | 2025-11-19 |
-| 9 | [gradio](https://github.com/gradio-app/gradio) | Build and share delightful machine learning apps, all in Python. 🌟 Star to support our work! | ⭐ 40,561 | 2025-11-19 |
-| 10 | [ray](https://github.com/ray-project/ray) | Ray is an AI compute engine. Ray consists of a core distributed runtime and a set of AI Libraries... | ⭐ 39,900 | 2025-11-19 |
-
-<details>
-<summary>Show 130 more Data Science & Analytics repositories...</summary>
-
-| # | Repository | Description | Stars | Last Update |
-|---|------------|-------------|-------|-------------|
-| 11 | [mindsdb](https://github.com/mindsdb/mindsdb) | Federated query engine for AI - The only MCP Server you'll ever need | ⭐ 37,348 | 2025-11-19 |
-| 12 | [jax](https://github.com/jax-ml/jax) | Composable transformations of Python+NumPy programs: differentiate, vectorize, JIT to GPU/TPU, and more | ⭐ 34,006 | 2025-11-19 |
-| 13 | [spaCy](https://github.com/explosion/spaCy) | 💫 Industrial-strength Natural Language Processing (NLP) in Python | ⭐ 32,837 | 2025-11-18 |
-| 14 | [numpy](https://github.com/numpy/numpy) | The fundamental package for scientific computing with Python. | ⭐ 30,850 | 2025-11-19 |
-| 15 | [tqdm](https://github.com/tqdm/tqdm) | :zap: A Fast, Extensible Progress Bar for Python and CLI | ⭐ 30,677 | 2025-11-19 |
-| 16 | [pytorch-lightning](https://github.com/Lightning-AI/pytorch-lightning) | Pretrain, finetune ANY AI model of ANY size on 1 or 10,000+ GPUs with zero code changes. | ⭐ 30,467 | 2025-11-19 |
-| 17 | [posthog](https://github.com/PostHog/posthog) | 🦔 PostHog provides open-source web & product analytics, session recording, feature flagging and A/B testing that you can self-host. Get started - free. | ⭐ 30,104 | 2025-11-19 |
-| 18 | [ML-From-Scratch](https://github.com/eriklindernoren/ML-From-Scratch) | Machine Learning From Scratch. Bare bones NumPy implementations of machine learning models and algorithms with a focus on accessibility. Aims to cover everything from linear regression to deep learning. | ⭐ 29,213 | 2025-11-19 |
-| 19 | [data-science-ipython-notebooks](https://github.com/donnemartin/data-science-ipython-notebooks) | Data science Python notebooks: Deep learning (TensorFlow, Theano, Caffe, Keras), scikit-learn, Kaggle, big data (Spark, Hadoop MapReduce, HDFS), matplotlib, pandas, NumPy, SciPy, Python essentials, AWS, and various command lines. | ⭐ 28,690 | 2025-11-19 |
-| 20 | [BettaFish](https://github.com/666ghj/BettaFish) | 微舆：人人可用的多Agent舆情分析助手，打破信息茧房，还原舆情原貌，预测未来走向，辅助决策！从0实现，不依赖任何框架。 | ⭐ 28,218 | 2025-11-19 |
-| 21 | [redash](https://github.com/getredash/redash) | Make Your Company Data Driven. Connect to any data source, easily visualize, dashboard and share your data. | ⭐ 27,988 | 2025-11-19 |
-| 22 | [d2l-en](https://github.com/d2l-ai/d2l-en) | Interactive deep learning book with multi-framework code, math, and discussions. Adopted at 500 universities from 70 countries including Stanford, MIT, Harvard, and Cambridge. | ⭐ 27,365 | 2025-11-19 |
-| 23 | [dash](https://github.com/plotly/dash) | Data Apps & Dashboards for Python. No JavaScript Required. | ⭐ 24,259 | 2025-11-19 |
-| 24 | [pandas-ai](https://github.com/sinaptik-ai/pandas-ai) | Chat with your database or your datalake (SQL, CSV, parquet). PandasAI makes data analysis conversational using LLMs and RAG. | ⭐ 22,598 | 2025-11-19 |
-| 25 | [matplotlib](https://github.com/matplotlib/matplotlib) | matplotlib: plotting with Python | ⭐ 22,013 | 2025-11-19 |
-| 26 | [vanna](https://github.com/vanna-ai/vanna) | 🤖 Chat with your SQL database 📊. Accurate Text-to-SQL Generation via LLMs using Agentic Retrieval 🔄. | ⭐ 21,651 | 2025-11-19 |
-| 27 | [recommenders](https://github.com/recommenders-team/recommenders) | Best Practices on Recommendation Systems | ⭐ 21,147 | 2025-11-19 |
-| 28 | [datasets](https://github.com/huggingface/datasets) | 🤗 The largest hub of ready-to-use datasets for AI models with fast, easy-to-use and efficient data manipulation tools | ⭐ 20,870 | 2025-11-19 |
-| 29 | [prefect](https://github.com/PrefectHQ/prefect) | Prefect is a workflow orchestration framework for building resilient data pipelines in Python. | ⭐ 20,864 | 2025-11-19 |
-| 30 | [airbyte](https://github.com/airbytehq/airbyte) | The leading data integration platform for ETL / ELT data pipelines from APIs, databases & files to data warehouses, data lakes & data lakehouses. Both self-hosted and Cloud-hosted. | ⭐ 20,057 | 2025-11-19 |
-| 31 | [yfinance](https://github.com/ranaroussi/yfinance) | Download market data from Yahoo! Finance's API | ⭐ 19,894 | 2025-11-19 |
-| 32 | [TrendRadar](https://github.com/sansan0/TrendRadar) | 🎯 告别信息过载，AI 助你看懂新闻资讯热点，简单的舆情监控分析 - 多平台热点聚合+基于 MCP 的AI分析工具。监控35个平台（抖音、知乎、B站、华尔街见闻、财联社等），智能筛选+自动推送+AI对话分析（用自然语言深度挖掘新闻：趋势追踪、情感分析、相似检索等13种工具）。支持企业微信/飞书/钉钉/Telegram/邮件/ntfy推送，30秒网页部署，1分钟手机通知，无需编程。支持Docker部署⭐ 让算法为你服务，用AI理解热点 | ⭐ 19,633 | 2025-11-19 |
-| 33 | [taipy](https://github.com/Avaiga/taipy) | Turns Data and AI algorithms into production-ready web applications in no time. | ⭐ 18,890 | 2025-11-19 |
-| 34 | [marimo](https://github.com/marimo-team/marimo) | A reactive notebook for Python — run reproducible experiments, query with SQL, execute as a script, deploy as an app, and version with git. Stored as pure Python. All in a modern, AI-native editor. | ⭐ 17,291 | 2025-11-19 |
-| 35 | [ipython](https://github.com/ipython/ipython) | Official repository for IPython itself. Other repos in the IPython organization contain things like the website, documentation builds, etc. | ⭐ 16,614 | 2025-11-18 |
-| 36 | [gensim](https://github.com/piskvorky/gensim) | Topic Modelling for Humans | ⭐ 16,270 | 2025-11-19 |
-| 37 | [numpy-ml](https://github.com/ddbourgin/numpy-ml) | Machine learning, in numpy | ⭐ 16,192 | 2025-11-17 |
-| 38 | [codon](https://github.com/exaloop/codon) | A high-performance, zero-overhead, extensible Python compiler with built-in NumPy support | ⭐ 16,147 | 2025-11-19 |
-| 39 | [RagaAI-Catalyst](https://github.com/raga-ai-hub/RagaAI-Catalyst) | Python SDK for Agent AI Observability, Monitoring and Evaluation Framework. Includes features like agent, llm and tools tracing, debugging multi-agentic system, self-hosted dashboard and advanced analytics with timeline and execution graph view  | ⭐ 16,065 | 2025-11-18 |
-| 40 | [activitywatch](https://github.com/ActivityWatch/activitywatch) | The best free and open-source automated time tracker. Cross-platform, extensible, privacy-focused. | ⭐ 15,857 | 2025-11-19 |
-| 41 | [pygwalker](https://github.com/Kanaries/pygwalker) | PyGWalker: Turn your dataframe into an interactive UI for visual analysis | ⭐ 15,434 | 2025-11-19 |
-| 42 | [abu](https://github.com/bbfamily/abu) | 阿布量化交易系统(股票，期权，期货，比特币，机器学习) 基于python的开源量化交易，量化投资架构 | ⭐ 15,363 | 2025-11-19 |
-| 43 | [jupyter](https://github.com/jupyter/jupyter) | Jupyter metapackage for installation and documentation | ⭐ 15,255 | 2025-11-19 |
-| 44 | [dvc](https://github.com/iterative/dvc) | 🦉 Data Versioning and ML Experiments | ⭐ 15,108 | 2025-11-18 |
-| 45 | [akshare](https://github.com/akfamily/akshare) | AKShare is an elegant and simple financial data interface library for Python, built for human beings! 开源财经数据接口库 | ⭐ 14,446 | 2025-11-19 |
-| 46 | [dagster](https://github.com/dagster-io/dagster) | An orchestration platform for the development, production, and observation of data assets. | ⭐ 14,441 | 2025-11-19 |
-| 47 | [nni](https://github.com/microsoft/nni) | An open source AutoML toolkit for automate machine learning lifecycle, including feature engineering, neural architecture search, model compression and hyper-parameter tuning. | ⭐ 14,292 | 2025-11-17 |
-| 48 | [ivy](https://github.com/ivy-llc/ivy) | Convert Machine Learning Code Between Frameworks | ⭐ 14,233 | 2025-11-17 |
-| 49 | [tushare](https://github.com/waditu/tushare) | TuShare is a utility for crawling historical data of China stocks | ⭐ 14,099 | 2025-11-19 |
-| 50 | [dask](https://github.com/dask/dask) | Parallel computing with task scheduling | ⭐ 13,603 | 2025-11-19 |
-| 51 | [seaborn](https://github.com/mwaskom/seaborn) | Statistical data visualization in Python | ⭐ 13,569 | 2025-11-18 |
-| 52 | [numpy-100](https://github.com/rougier/numpy-100) | 100 numpy exercises (with solutions) | ⭐ 13,465 | 2025-11-19 |
-| 53 | [ydata-profiling](https://github.com/ydataai/ydata-profiling) | 1 Line of code data quality profiling & exploratory data analysis for Pandas and Spark DataFrames.  | ⭐ 13,261 | 2025-11-18 |
-| 54 | [tutorials](https://github.com/MorvanZhou/tutorials) | 机器学习相关教程 | ⭐ 12,693 | 2025-11-18 |
-| 55 | [allennlp](https://github.com/allenai/allennlp) | An open-source NLP research library, built on PyTorch. | ⭐ 11,882 | 2025-11-17 |
-| 56 | [dbt-core](https://github.com/dbt-labs/dbt-core) | dbt enables data analysts and engineers to transform their data using the same practices that software engineers use to build applications. | ⭐ 11,859 | 2025-11-19 |
-| 57 | [ludwig](https://github.com/ludwig-ai/ludwig) | Low-code framework for building custom LLMs, neural networks, and other AI models | ⭐ 11,614 | 2025-11-19 |
-| 58 | [scientific-visualization-book](https://github.com/rougier/scientific-visualization-book) | An open access book on scientific visualization using python and matplotlib | ⭐ 11,109 | 2025-11-18 |
-| 59 | [statsmodels](https://github.com/statsmodels/statsmodels) | Statsmodels: statistical modeling and econometrics in Python | ⭐ 11,092 | 2025-11-18 |
-| 60 | [cleanlab](https://github.com/cleanlab/cleanlab) | Cleanlab's open-source library is the standard data-centric AI package for data quality and machine learning with messy, real-world data and labels. | ⭐ 11,091 | 2025-11-18 |
-| 61 | [great_expectations](https://github.com/great-expectations/great_expectations) | Always know what to expect from your data. | ⭐ 10,930 | 2025-11-19 |
-| 62 | [numba](https://github.com/numba/numba) | NumPy aware dynamic Python compiler using LLVM | ⭐ 10,731 | 2025-11-18 |
-| 63 | [cupy](https://github.com/cupy/cupy) | NumPy & SciPy for GPU | ⭐ 10,622 | 2025-11-18 |
-| 64 | [wandb](https://github.com/wandb/wandb) | The AI developer platform. Use Weights & Biases to train and fine-tune models, and manage models from experimentation to production. | ⭐ 10,549 | 2025-11-19 |
-| 65 | [mlcourse.ai](https://github.com/Yorko/mlcourse.ai) | Open Machine Learning Course | ⭐ 10,332 | 2025-11-18 |
-| 66 | [modin](https://github.com/modin-project/modin) | Modin: Scale your Pandas workflows by changing a single line of code | ⭐ 10,331 | 2025-11-19 |
-| 67 | [visdom](https://github.com/fossasia/visdom) | A flexible tool for creating, organizing, and sharing visualizations of live, rich data. Supports Torch and Numpy. | ⭐ 10,192 | 2025-11-18 |
-| 68 | [fiftyone](https://github.com/voxel51/fiftyone) | Refine high-quality datasets and visual AI models | ⭐ 10,041 | 2025-11-19 |
-| 69 | [tflearn](https://github.com/tflearn/tflearn) | Deep learning library featuring a higher-level API for TensorFlow. | ⭐ 9,619 | 2025-11-13 |
-| 70 | [autogluon](https://github.com/autogluon/autogluon) | Fast and Accurate ML in 3 Lines of Code | ⭐ 9,599 | 2025-11-18 |
-| 71 | [pyod](https://github.com/yzhao062/pyod) | A Python Library for Outlier and Anomaly Detection, Integrating Classical and Deep Learning Techniques | ⭐ 9,589 | 2025-11-19 |
-| 72 | [RD-Agent](https://github.com/microsoft/RD-Agent) | Research and development (R&D) is crucial for the enhancement of industrial productivity, especially in the AI era, where the core aspects of R&D are mainly focused on data and models. We are committed to automating these high-value generic R&D processes through R&D-Agent, which lets AI drive data-driven AI. 🔗https://aka.ms/RD-Agent-Tech-Report | ⭐ 9,501 | 2025-11-19 |
-| 73 | [cookiecutter-data-science](https://github.com/drivendataorg/cookiecutter-data-science) | A logical, reasonably standardized, but flexible project structure for doing and sharing data science work. | ⭐ 9,437 | 2025-11-18 |
-| 74 | [sktime](https://github.com/sktime/sktime) | A unified framework for machine learning with time series | ⭐ 9,357 | 2025-11-18 |
-| 75 | [data-science-from-scratch](https://github.com/joelgrus/data-science-from-scratch) | code for Data Science From Scratch book | ⭐ 9,354 | 2025-11-18 |
-| 76 | [einops](https://github.com/arogozhnikov/einops) | Flexible and powerful tensor operations for readable and reliable code (for pytorch, jax, TF and others) | ⭐ 9,275 | 2025-11-18 |
-| 77 | [darts](https://github.com/unit8co/darts) | A python library for user-friendly forecasting and anomaly detection on time series. | ⭐ 9,028 | 2025-11-19 |
-| 78 | [skypilot](https://github.com/skypilot-org/skypilot) | Run, manage, and scale AI workloads on any AI infrastructure. Use one system to access & manage all AI compute (Kubernetes, 20+ clouds, or on-prem). | ⭐ 8,973 | 2025-11-19 |
-| 79 | [deeplake](https://github.com/activeloopai/deeplake) | Database for AI. Store Vectors, Images, Texts, Videos, etc. Use with LLMs/LangChain. Store, query, version, & visualize any AI data. Stream data in real-time to PyTorch/TensorFlow. https://activeloop.ai | ⭐ 8,900 | 2025-11-19 |
-| 80 | [machine_learning_examples](https://github.com/lazyprogrammer/machine_learning_examples) | A collection of machine learning examples and tutorials. | ⭐ 8,743 | 2025-11-19 |
-| 81 | [visidata](https://github.com/saulpw/visidata) | A terminal spreadsheet multitool for discovering and arranging data | ⭐ 8,592 | 2025-11-19 |
-| 82 | [mage-ai](https://github.com/mage-ai/mage-ai) | 🧙 Build, run, and manage data pipelines for integrating and transforming data. | ⭐ 8,558 | 2025-11-19 |
-| 83 | [PyMuPDF](https://github.com/pymupdf/PyMuPDF) | PyMuPDF is a high performance Python library for data extraction, analysis, conversion & manipulation of PDF (and other) documents. | ⭐ 8,496 | 2025-11-19 |
-| 84 | [vaex](https://github.com/vaexio/vaex) | Out-of-Core hybrid Apache Arrow/NumPy DataFrame for Python, ML, visualization and exploration of big tabular data at a billion rows per second 🚀 | ⭐ 8,450 | 2025-11-19 |
-| 85 | [SciencePlots](https://github.com/garrettj403/SciencePlots) | Matplotlib styles for scientific plotting | ⭐ 8,384 | 2025-11-19 |
-| 86 | [docker-stacks](https://github.com/jupyter/docker-stacks) | Ready-to-run Docker images containing Jupyter applications | ⭐ 8,374 | 2025-11-18 |
-| 87 | [optimate](https://github.com/nebuly-ai/optimate) | A collection of libraries to optimise AI model performances | ⭐ 8,363 | 2025-11-17 |
-| 88 | [The-Grand-Complete-Data-Science-Materials](https://github.com/krishnaik06/The-Grand-Complete-Data-Science-Materials) | No description provided | ⭐ 8,302 | 2025-11-19 |
-| 89 | [trax](https://github.com/google/trax) | Trax — Deep Learning with Clear Code and Speed | ⭐ 8,292 | 2025-11-18 |
-| 90 | [jupyterhub](https://github.com/jupyterhub/jupyterhub) | Multi-user server for Jupyter notebooks | ⭐ 8,186 | 2025-11-19 |
-| 91 | [python-small-examples](https://github.com/jackzhenguo/python-small-examples) | 告别枯燥，致力于打造 Python 实用小例子，更多Python良心教程见  https://ai-jupyter.com | ⭐ 8,116 | 2025-11-18 |
-| 92 | [tensorboardX](https://github.com/lanpa/tensorboardX) | tensorboard for pytorch (and chainer, mxnet, numpy, ...) | ⭐ 7,975 | 2025-11-17 |
-| 93 | [dowhy](https://github.com/py-why/dowhy) | DoWhy is a Python library for causal inference that supports explicit modeling and testing of causal assumptions. DoWhy is based on a unified language for causal inference, combining causal graphical models and potential outcomes frameworks.  | ⭐ 7,822 | 2025-11-19 |
-| 94 | [orjson](https://github.com/ijl/orjson) | Fast, correct Python JSON library supporting dataclasses, datetimes, and numpy | ⭐ 7,599 | 2025-11-19 |
-| 95 | [cheatsheets](https://github.com/matplotlib/cheatsheets) | Official Matplotlib cheat sheets | ⭐ 7,593 | 2025-11-19 |
-| 96 | [featuretools](https://github.com/alteryx/featuretools) | An open source python library for automated feature engineering | ⭐ 7,573 | 2025-11-18 |
-| 97 | [autograd](https://github.com/HIPS/autograd) | Efficiently computes derivatives of NumPy code. | ⭐ 7,397 | 2025-11-18 |
-| 98 | [folium](https://github.com/python-visualization/folium) | Python Data. Leaflet.js Maps.  | ⭐ 7,273 | 2025-11-19 |
-| 99 | [imbalanced-learn](https://github.com/scikit-learn-contrib/imbalanced-learn) |  A Python Package to Tackle the Curse of Imbalanced Datasets in Machine Learning | ⭐ 7,064 | 2025-11-18 |
-| 100 | [jupytext](https://github.com/mwouts/jupytext) | Jupyter Notebooks as Markdown Documents, Julia, Python or R scripts | ⭐ 7,040 | 2025-11-18 |
-| 101 | [boltons](https://github.com/mahmoud/boltons) | 🔩 Like builtins, but boltons. 250+ constructs, recipes, and snippets which extend (and rely on nothing but) the Python standard library.  Nothing like Michael Bolton. | ⭐ 6,776 | 2025-11-18 |
-| 102 | [feast](https://github.com/feast-dev/feast) | The Open Source Feature Store for AI/ML | ⭐ 6,489 | 2025-11-18 |
-| 103 | [quantstats](https://github.com/ranaroussi/quantstats) | Portfolio analytics for quants, written in Python | ⭐ 6,412 | 2025-11-19 |
-| 104 | [data-science-blogs](https://github.com/rushter/data-science-blogs) | A curated list of data science blogs | ⭐ 6,379 | 2025-11-18 |
-| 105 | [papermill](https://github.com/nteract/papermill) | 📚 Parameterize, execute, and analyze notebooks | ⭐ 6,314 | 2025-11-18 |
-| 106 | [deepo](https://github.com/ufoym/deepo) | Setup and customize deep learning environment in seconds. | ⭐ 6,284 | 2025-11-06 |
-| 107 | [ibis](https://github.com/ibis-project/ibis) | the portable Python dataframe library | ⭐ 6,216 | 2025-11-18 |
-| 108 | [Tautulli](https://github.com/Tautulli/Tautulli) | A Python based monitoring and tracking tool for Plex Media Server. | ⭐ 6,205 | 2025-11-18 |
-| 109 | [vectorbt](https://github.com/polakowo/vectorbt) | Find your trading edge, using the fastest engine for backtesting, algorithmic trading, and research.  | ⭐ 6,107 | 2025-11-19 |
-| 110 | [TaskWeaver](https://github.com/microsoft/TaskWeaver) | A code-first agent framework for seamlessly planning and executing data analytics tasks.  | ⭐ 5,995 | 2025-11-19 |
-| 111 | [snorkel](https://github.com/snorkel-team/snorkel) | A system for quickly generating training data with weak supervision | ⭐ 5,923 | 2025-11-17 |
-| 112 | [chainer](https://github.com/chainer/chainer) | A flexible framework of neural networks for deep learning | ⭐ 5,909 | 2025-11-17 |
-| 113 | [aim](https://github.com/aimhubio/aim) | Aim 💫 — An easy-to-use & supercharged open-source experiment tracker. | ⭐ 5,865 | 2025-11-18 |
-| 114 | [voila](https://github.com/voila-dashboards/voila) | Voilà turns Jupyter notebooks into standalone web applications | ⭐ 5,857 | 2025-11-18 |
-| 115 | [AidLearning-FrameWork](https://github.com/aidlearning/AidLearning-FrameWork) | 🔥🔥🔥AidLearning is a powerful AIOT development platform, AidLearning builds a linux env supporting GUI, deep learning and visual IDE on Android...Now Aid supports CPU+GPU+NPU for inference with high performance acceleration...Linux on Android or HarmonyOS  | ⭐ 5,729 | 2025-11-18 |
-| 116 | [Claude-Code-Usage-Monitor](https://github.com/Maciek-roboblog/Claude-Code-Usage-Monitor) | Real-time Claude Code usage monitor with predictions and warnings | ⭐ 5,727 | 2025-11-19 |
-| 117 | [DataSciencePython](https://github.com/ujjwalkarn/DataSciencePython) | common data analysis and machine learning tasks using python | ⭐ 5,645 | 2025-11-19 |
-| 118 | [river](https://github.com/online-ml/river) | 🌊 Online machine learning in Python | ⭐ 5,606 | 2025-11-18 |
-| 119 | [knowledge-repo](https://github.com/airbnb/knowledge-repo) | A next-generation curated knowledge sharing platform for data scientists and other technical professions. | ⭐ 5,536 | 2025-11-18 |
-| 120 | [data-juicer](https://github.com/datajuicer/data-juicer) | Data processing for and with foundation models!  🍎 🍋 🌽 ➡️ ➡️🍸 🍹 🍷 | ⭐ 5,528 | 2025-11-19 |
-| 121 | [panel](https://github.com/holoviz/panel) | Panel: The powerful data exploration & web app framework for Python | ⭐ 5,522 | 2025-11-19 |
-| 122 | [orange3](https://github.com/biolab/orange3) | 🍊 :bar_chart: :bulb: Orange: Interactive data analysis | ⭐ 5,469 | 2025-11-19 |
-| 123 | [neuraltalk](https://github.com/karpathy/neuraltalk) | NeuralTalk is a Python+numpy project for learning Multimodal Recurrent Neural Networks that describe images with sentences. | ⭐ 5,447 | 2025-11-16 |
-| 124 | [Azure-Sentinel](https://github.com/Azure/Azure-Sentinel) | Cloud-native SIEM for intelligent security analytics for your entire enterprise. | ⭐ 5,358 | 2025-11-19 |
-| 125 | [lux](https://github.com/lux-org/lux) | Automatically visualize your pandas dataframe via a single print! 📊 💡 | ⭐ 5,328 | 2025-11-18 |
-| 126 | [mlxtend](https://github.com/rasbt/mlxtend) | A library of extension and helper modules for Python's data analysis and machine learning libraries. | ⭐ 5,085 | 2025-11-18 |
-| 127 | [gluonts](https://github.com/awslabs/gluonts) | Probabilistic time series modeling in Python | ⭐ 5,060 | 2025-11-18 |
-| 128 | [zenml](https://github.com/zenml-io/zenml) | ZenML 🙏: One AI Platform from Pipelines to Agents. https://zenml.io. | ⭐ 5,020 | 2025-11-19 |
-| 129 | [geopandas](https://github.com/geopandas/geopandas) | Python tools for geographic data | ⭐ 4,960 | 2025-11-18 |
-| 130 | [awesome-mlops](https://github.com/kelvins/awesome-mlops) | :sunglasses: A curated list of awesome MLOps tools | ⭐ 4,853 | 2025-11-18 |
-| 131 | [weibospider](https://github.com/SpiderClub/weibospider) | :zap: A distributed crawler for weibo, building with celery and requests. | ⭐ 4,813 | 2025-11-18 |
-| 132 | [alpha_vantage](https://github.com/RomelTorres/alpha_vantage) | A python wrapper for Alpha Vantage API for financial data. | ⭐ 4,662 | 2025-11-18 |
-| 133 | [pytorch-forecasting](https://github.com/sktime/pytorch-forecasting) | Time series forecasting with PyTorch | ⭐ 4,659 | 2025-11-18 |
-| 134 | [mimesis](https://github.com/lk-geimfari/mimesis) | Mimesis is a robust data generator for Python that can produce a wide range of fake data in multiple languages. | ⭐ 4,636 | 2025-11-15 |
-| 135 | [statsforecast](https://github.com/Nixtla/statsforecast) | Lightning ⚡️ fast forecasting with statistical and econometric models. | ⭐ 4,591 | 2025-11-18 |
-| 136 | [imutils](https://github.com/PyImageSearch/imutils) | A series of convenience functions to make basic image processing operations such as translation, rotation, resizing, skeletonization, and displaying Matplotlib images easier with OpenCV and Python. | ⭐ 4,584 | 2025-11-18 |
-| 137 | [serenata-de-amor](https://github.com/okfn-brasil/serenata-de-amor) | 🕵 Artificial Intelligence for social control of public administration \| **This repository does not receive frequent updates. Check out the README** | ⭐ 4,549 | 2025-11-19 |
-| 138 | [datasets](https://github.com/tensorflow/datasets) | TFDS is a collection of datasets ready to use with TensorFlow, Jax, ... | ⭐ 4,499 | 2025-11-18 |
-| 139 | [plotnine](https://github.com/has2k1/plotnine) | A Grammar of Graphics for Python | ⭐ 4,412 | 2025-11-18 |
-| 140 | [yellowbrick](https://github.com/DistrictDataLabs/yellowbrick) | Visual analysis and diagnostic tools to facilitate machine learning model selection. | ⭐ 4,382 | 2025-11-18 |
+| 256 | [Ghost-Downloader-3](https://github.com/XiaoYouChR/Ghost-Downloader-3) | A cross-platform QUIC AI-boost fluent-design multi-threaded downloader built with Python. | ⭐ 4,331 | 2025-11-18 |
+| 257 | [flask-sqlalchemy](https://github.com/pallets-eco/flask-sqlalchemy) | Adds SQLAlchemy support to Flask | ⭐ 4,312 | 2025-11-16 |
+| 258 | [ROPgadget](https://github.com/JonathanSalwan/ROPgadget) | This tool lets you search your gadgets on your binaries to facilitate your ROP exploitation. ROPgadget supports ELF, PE and Mach-O format on x86, x64, ARM, ARM64, PowerPC, SPARC, MIPS, RISC-V 64, and RISC-V Compressed architectures.  | ⭐ 4,300 | 2025-11-19 |
+| 259 | [mongo-python-driver](https://github.com/mongodb/mongo-python-driver) | PyMongo - the Official MongoDB Python driver | ⭐ 4,299 | 2025-11-16 |
+| 260 | [P4wnP1](https://github.com/RoganDawes/P4wnP1) | P4wnP1 is a highly customizable USB attack platform, based on a low cost Raspberry Pi Zero or Raspberry Pi Zero W. | ⭐ 4,289 | 2025-11-18 |
+| 261 | [transformer](https://github.com/hyunwoongko/transformer) | Transformer: PyTorch Implementation of "Attention Is All You Need" | ⭐ 4,247 | 2025-11-19 |
+| 262 | [simpletransformers](https://github.com/ThilinaRajapakse/simpletransformers) | Transformers for Information Retrieval, Text Classification, NER, QA, Language Modelling, Language Generation, T5, Multi-Modal, and Conversational AI | ⭐ 4,228 | 2025-11-17 |
+| 263 | [asciimatics](https://github.com/peterbrittain/asciimatics) | A cross platform package to do curses-like operations, plus higher level APIs and widgets to create text UIs and ASCII art animations | ⭐ 4,209 | 2025-11-17 |
+| 264 | [Windows-Exploit-Suggester](https://github.com/strozfriedberg/Windows-Exploit-Suggester) | This tool compares a targets patch levels against the Microsoft vulnerability database in order to detect potential missing patches on the target. It also notifies the user if there are public exploits and Metasploit modules available for the missing bulletins. | ⭐ 4,146 | 2025-11-18 |
+| 265 | [BEVFormer](https://github.com/fundamentalvision/BEVFormer) | [ECCV 2022] This is the official implementation of BEVFormer, a camera-only framework for autonomous driving perception, e.g., 3D object detection and semantic map segmentation. | ⭐ 4,140 | 2025-11-19 |
+| 266 | [nevergrad](https://github.com/facebookresearch/nevergrad) | A Python toolbox for performing gradient-free optimization | ⭐ 4,124 | 2025-11-15 |
+| 267 | [transformer-debugger](https://github.com/openai/transformer-debugger) | No description provided | ⭐ 4,108 | 2025-11-19 |
+| 268 | [star-vector](https://github.com/joanrod/star-vector) | StarVector is a foundation model for SVG generation that transforms vectorization into a code generation task. Using a vision-language modeling architecture, StarVector processes both visual and textual inputs to produce high-quality SVG code with remarkable precision. | ⭐ 4,101 | 2025-11-19 |
+| 269 | [Deformable-ConvNets](https://github.com/msracver/Deformable-ConvNets) | Deformable Convolutional Networks | ⭐ 4,100 | 2025-11-18 |
+| 270 | [aws-sdk-pandas](https://github.com/aws/aws-sdk-pandas) | pandas on AWS - Easy integration with Athena, Glue, Redshift, Timestream, Neptune, OpenSearch, QuickSight, Chime, CloudWatchLogs, DynamoDB, EMR, SecretManager, PostgreSQL, MySQL, SQLServer and S3 (Parquet, CSV, JSON and EXCEL). | ⭐ 4,078 | 2025-11-18 |
+| 271 | [ProxyBroker](https://github.com/constverum/ProxyBroker) | Proxy [Finder \| Checker \| Server]. HTTP(S) & SOCKS :performing_arts: | ⭐ 4,069 | 2025-11-18 |
+| 272 | [bigchaindb](https://github.com/bigchaindb/bigchaindb) | Meet BigchainDB. The blockchain database. | ⭐ 4,043 | 2025-10-31 |
+| 273 | [fake-useragent](https://github.com/fake-useragent/fake-useragent) | Up-to-date simple useragent faker with real world database | ⭐ 4,011 | 2025-11-18 |
+| 274 | [FedML](https://github.com/FedML-AI/FedML) | FEDML - The unified and scalable ML library for large-scale distributed training, model serving, and federated learning. FEDML Launch, a cross-cloud scheduler, further enables running any AI jobs on any GPU cloud or on-premise cluster. Built on this library, TensorOpera AI (https://TensorOpera.ai... | ⭐ 3,974 | 2025-11-17 |
+| 275 | [sqlparse](https://github.com/andialbrecht/sqlparse) | A non-validating SQL parser module for Python | ⭐ 3,957 | 2025-11-19 |
+| 276 | [nexent](https://github.com/ModelEngine-Group/nexent) | Nexent is a zero-code platform for auto-generating agents — no orchestration, no complex drag-and-drop required. Nexent also offers powerful capabilities for agent running control, data processing and MCP tools. | ⭐ 3,948 | 2025-11-19 |
+| 277 | [RedisJSON](https://github.com/RedisJSON/RedisJSON) | RedisJSON - a JSON data type for Redis | ⭐ 3,945 | 2025-11-17 |
+| 278 | [databases](https://github.com/encode/databases) | Async database support for Python. 🗄 | ⭐ 3,932 | 2025-11-16 |
+| 279 | [storm](https://github.com/emre/storm) | Manage your SSH like a boss. | ⭐ 3,927 | 2025-11-17 |
+| 280 | [sqlite-web](https://github.com/coleifer/sqlite-web) | Web-based SQLite database browser written in Python | ⭐ 3,925 | 2025-11-18 |
+| 281 | [neon](https://github.com/NervanaSystems/neon) | Intel® Nervana™ reference deep learning framework committed to best performance on all hardware | ⭐ 3,868 | 2025-10-14 |
+| 282 | [stellar](https://github.com/fastmonkeys/stellar) | Fast database snapshot and restore tool for development | ⭐ 3,853 | 2025-11-11 |
+| 283 | [Doctor-Dignity](https://github.com/llSourcell/Doctor-Dignity) | Doctor Dignity is an LLM that can pass the US Medical Licensing Exam. It works offline, it's cross-platform, & your health data stays private. | ⭐ 3,851 | 2025-11-18 |
+| 284 | [ag2](https://github.com/ag2ai/ag2) | AG2 (formerly AutoGen): The Open-Source AgentOS. Join us at: https://discord.gg/pAbnFJrkgZ | ⭐ 3,833 | 2025-11-19 |
+| 285 | [pony](https://github.com/ponyorm/pony) | Pony Object Relational Mapper | ⭐ 3,811 | 2025-11-18 |
+| 286 | [Deformable-DETR](https://github.com/fundamentalvision/Deformable-DETR) | Deformable DETR: Deformable Transformers for End-to-End Object Detection. | ⭐ 3,790 | 2025-11-19 |
+| 287 | [ghauri](https://github.com/r0oth3x49/ghauri) | An advanced cross-platform tool that automates the process of detecting and exploiting SQL injection security flaws | ⭐ 3,779 | 2025-11-18 |
+| 288 | [alembic](https://github.com/sqlalchemy/alembic) | A database migrations tool for SQLAlchemy. | ⭐ 3,764 | 2025-11-19 |
+| 289 | [colorama](https://github.com/tartley/colorama) | Simple cross-platform colored terminal text in Python | ⭐ 3,745 | 2025-11-17 |
+| 290 | [coq_nvim](https://github.com/ms-jpq/coq_nvim) | Fast as FUCK nvim completion. SQLite, concurrent scheduler, hundreds of hours of optimization. | ⭐ 3,745 | 2025-11-18 |
+| 291 | [securedrop](https://github.com/freedomofpress/securedrop) | GitHub repository for the SecureDrop whistleblower platform. Do not submit tips here! | ⭐ 3,744 | 2025-11-18 |
+| 292 | [cinder](https://github.com/facebookincubator/cinder) | Cinder is Meta's internal performance-oriented production version of CPython. | ⭐ 3,736 | 2025-11-19 |
+| 293 | [torchgeo](https://github.com/torchgeo/torchgeo) | TorchGeo: datasets, samplers, transforms, and pre-trained models for geospatial data | ⭐ 3,732 | 2025-11-18 |
+| 294 | [LightLLM](https://github.com/ModelTC/LightLLM) | LightLLM is a Python-based LLM (Large Language Model) inference and serving framework, notable for its lightweight design, easy scalability, and high-speed performance. | ⭐ 3,731 | 2025-11-19 |
+| 295 | [factory_boy](https://github.com/FactoryBoy/factory_boy) | A test fixtures replacement for Python | ⭐ 3,721 | 2025-11-15 |
+| 296 | [byteps](https://github.com/bytedance/byteps) | A high performance and generic framework for distributed DNN training | ⭐ 3,713 | 2025-11-17 |
+| 297 | [Lenia](https://github.com/Chakazul/Lenia) | Lenia - Mathematical Life Forms | ⭐ 3,695 | 2025-11-15 |
+| 298 | [Fast-F1](https://github.com/theOehrly/Fast-F1) | FastF1 is a python package for accessing and analyzing Formula 1 results, schedules, timing data and telemetry | ⭐ 3,689 | 2025-11-18 |
+| 299 | [document.ai](https://github.com/GanymedeNil/document.ai) | 基于向量数据库与GPT3.5的通用本地知识库方案(A universal local knowledge base solution based on vector database and GPT3.5) | ⭐ 3,681 | 2025-11-17 |
+| 300 | [transformer-xl](https://github.com/kimiyoung/transformer-xl) | No description provided | ⭐ 3,678 | 2025-11-19 |
+| 301 | [finmarketpy](https://github.com/cuemacro/finmarketpy) | Python library for backtesting trading strategies & analyzing financial markets (formerly pythalesians) | ⭐ 3,673 | 2025-11-18 |
+| 302 | [ReAgent](https://github.com/facebookresearch/ReAgent) | A platform for Reasoning systems (Reinforcement Learning, Contextual Bandits, etc.) | ⭐ 3,670 | 2025-11-18 |
+| 303 | [vidgear](https://github.com/abhiTronix/vidgear) | A High-performance cross-platform Video Processing Python framework powerpacked with unique trailblazing features :fire: | ⭐ 3,638 | 2025-11-19 |
+| 304 | [remi](https://github.com/rawpython/remi) | Python REMote Interface library. Platform independent. In about 100 Kbytes, perfect for your diet. | ⭐ 3,638 | 2025-11-16 |
+| 305 | [cartography](https://github.com/cartography-cncf/cartography) | Cartography is a Python tool that consolidates infrastructure assets and the relationships between them in an intuitive graph view powered by a Neo4j database. | ⭐ 3,627 | 2025-11-19 |
+| 306 | [deepxde](https://github.com/lululxvi/deepxde) | A library for scientific machine learning and physics-informed learning | ⭐ 3,627 | 2025-11-19 |
+| 307 | [python-build-standalone](https://github.com/astral-sh/python-build-standalone) | Produce redistributable builds of Python | ⭐ 3,609 | 2025-11-19 |
+| 308 | [dataherald](https://github.com/Dataherald/dataherald) | Interact with your SQL database, Natural Language to SQL using LLMs | ⭐ 3,586 | 2025-11-18 |
+| 309 | [FastDeploy](https://github.com/PaddlePaddle/FastDeploy) | High-performance Inference and Deployment Toolkit for LLMs and VLMs based on PaddlePaddle | ⭐ 3,580 | 2025-11-19 |
+| 310 | [OpsManage](https://github.com/welliamcao/OpsManage) | 自动化运维平台: 代码及应用部署CI/CD、资产管理CMDB、计划任务管理平台、SQL审核\|回滚、任务调度、站内WIKI | ⭐ 3,570 | 2025-11-18 |
+| 311 | [face.evoLVe](https://github.com/ZhaoJ9014/face.evoLVe) | 🔥🔥High-Performance Face Recognition Library on PaddlePaddle & PyTorch🔥🔥 | ⭐ 3,566 | 2025-11-16 |
+| 312 | [awesome-devops](https://github.com/wmariuss/awesome-devops) | A curated list of awesome DevOps platforms, tools, practices and resources | ⭐ 3,529 | 2025-11-19 |
+| 313 | [fastapi-admin](https://github.com/fastapi-admin/fastapi-admin) | A fast admin dashboard based on FastAPI and TortoiseORM with tabler ui, inspired by Django admin | ⭐ 3,521 | 2025-11-18 |
+| 314 | [binlog2sql](https://github.com/danfengcao/binlog2sql) | Parse MySQL binlog to SQL you want | ⭐ 3,499 | 2025-11-17 |
+| 315 | [toutatis](https://github.com/megadose/toutatis) | Toutatis is a tool that allows you to extract information from instagrams accounts such as e-mails, phone numbers and more | ⭐ 3,476 | 2025-11-18 |
+| 316 | [wal-e](https://github.com/wal-e/wal-e) | Continuous Archiving for Postgres | ⭐ 3,470 | 2025-11-08 |
+| 317 | [sqlalchemy](https://github.com/zzzeek/sqlalchemy) | THIS IS NOT THE OFFICIAL REPO - PLEASE SUBMIT PRs ETC AT: http://github.com/sqlalchemy/sqlalchemy | ⭐ 3,462 | 2025-11-18 |
+| 318 | [malwoverview](https://github.com/alexandreborges/malwoverview) | Malwoverview is a first response tool used for threat hunting and offers intel information from Virus Total, Hybrid Analysis, URLHaus, Polyswarm, Malshare, Alien Vault, Malpedia, Malware Bazaar, ThreatFox, Triage, InQuest, VxExchange and IPInfo, and it is also able to scan Android devices against... | ⭐ 3,461 | 2025-11-16 |
+| 319 | [PARL](https://github.com/PaddlePaddle/PARL) | A high-performance distributed training framework for Reinforcement Learning  | ⭐ 3,428 | 2025-11-18 |
+| 320 | [ytmdl](https://github.com/deepjyoti30/ytmdl) | A simple app to get songs from YouTube in mp3 format with artist name, album name etc from sources like iTunes, Spotify, LastFM, Deezer, Gaana etc. | ⭐ 3,405 | 2025-11-18 |
+| 321 | [agenta](https://github.com/Agenta-AI/agenta) | The open-source LLMOps platform: prompt playground, prompt management, LLM evaluation, and LLM observability all in one place. | ⭐ 3,386 | 2025-11-19 |
+| 322 | [fairscale](https://github.com/facebookresearch/fairscale) | PyTorch extensions for high performance and large scale training. | ⭐ 3,385 | 2025-11-16 |
+| 323 | [morphik-core](https://github.com/morphik-org/morphik-core) | The most accurate document search and store for building AI apps | ⭐ 3,369 | 2025-11-18 |
+| 324 | [vulnx](https://github.com/anouarbensaad/vulnx) | vulnx 🕷️ an intelligent Bot, Shell can achieve automatic injection, and help researchers detect security vulnerabilities CMS system. It can perform a quick CMS security detection, information collection (including sub-domain name, ip address, country information, organizational information and ti... | ⭐ 1,996 | 2025-11-17 |
+| 325 | [intel-extension-for-pytorch](https://github.com/intel/intel-extension-for-pytorch) | A Python package for extending the official PyTorch that can easily obtain performance on Intel platform | ⭐ 1,990 | 2025-11-17 |
+| 326 | [maxtext](https://github.com/AI-Hypercomputer/maxtext) | A simple, performant and scalable Jax LLM! | ⭐ 1,990 | 2025-11-19 |
+| 327 | [pyserini](https://github.com/castorini/pyserini) | Pyserini is a Python toolkit for reproducible information retrieval research with sparse and dense representations. | ⭐ 1,980 | 2025-11-16 |
+| 328 | [indico](https://github.com/indico/indico) | Indico - A feature-rich event management system, made @ CERN, the place where the Web was born. | ⭐ 1,977 | 2025-11-18 |
+| 329 | [evalscope](https://github.com/modelscope/evalscope) | A streamlined and customizable framework for efficient large model (LLM, VLM, AIGC) evaluation and performance benchmarking. | ⭐ 1,973 | 2025-11-19 |
+| 330 | [ml-fastvit](https://github.com/apple/ml-fastvit) | This repository contains the official implementation of the research paper, "FastViT: A Fast Hybrid Vision Transformer using Structural Reparameterization" ICCV 2023 | ⭐ 1,968 | 2025-11-15 |
+| 331 | [robin_stocks](https://github.com/jmfernandes/robin_stocks) | This is a library to use with Robinhood Financial App. It currently supports trading crypto-currencies, options, and stocks. In addition, it can be used to get real time ticker information, assess the performance of your portfolio, and can also get tax documents, total dividends paid, and more. M... | ⭐ 1,964 | 2025-11-19 |
+| 332 | [production-stack](https://github.com/vllm-project/production-stack) | vLLM’s reference system for K8S-native cluster-wide deployment with community-driven performance optimization | ⭐ 1,961 | 2025-11-19 |
+| 333 | [lm-format-enforcer](https://github.com/noamgat/lm-format-enforcer) | Enforce the output format (JSON Schema, Regex etc) of a language model | ⭐ 1,956 | 2025-11-19 |
+| 334 | [django-rules](https://github.com/dfunckt/django-rules) | Awesome Django authorization, without the database | ⭐ 1,947 | 2025-11-14 |
+| 335 | [DeepIE](https://github.com/loujie0822/DeepIE) | DeepIE: Deep Learning for Information Extraction | ⭐ 1,945 | 2025-11-04 |
+| 336 | [vidcutter](https://github.com/ozmartian/vidcutter) | A modern yet simple multi-platform video cutter and joiner. | ⭐ 1,937 | 2025-11-18 |
+| 337 | [djongo](https://github.com/doableware/djongo) | Django and MongoDB database connector | ⭐ 1,934 | 2025-11-13 |
+| 338 | [DB-GPT-Hub](https://github.com/eosphoros-ai/DB-GPT-Hub) | A repository that contains models, datasets, and fine-tuning techniques for DB-GPT, with the purpose of enhancing model performance  in Text-to-SQL | ⭐ 1,932 | 2025-11-15 |
+| 339 | [mtools](https://github.com/rueckstiess/mtools) | A collection of scripts to set up MongoDB test environments and parse and visualize MongoDB log files. | ⭐ 1,927 | 2025-11-11 |
+| 340 | [sqlite-utils](https://github.com/simonw/sqlite-utils) | Python CLI utility and library for manipulating SQLite databases | ⭐ 1,921 | 2025-11-19 |
+| 341 | [aiomultiprocess](https://github.com/omnilib/aiomultiprocess) | Take a modern Python codebase to the next level of performance. | ⭐ 1,912 | 2025-11-11 |
+| 342 | [django-rq](https://github.com/rq/django-rq) | A simple app that provides django integration for RQ (Redis Queue) | ⭐ 1,912 | 2025-11-18 |
+| 343 | [3270font](https://github.com/rbanffy/3270font) | A 3270 font in a modern format | ⭐ 1,908 | 2025-11-17 |
+| 344 | [mist-ce](https://github.com/mistio/mist-ce) | Mist is an open source, multicloud management platform | ⭐ 1,900 | 2025-11-18 |
+| 345 | [BitNet](https://github.com/kyegomez/BitNet) | Implementation of "BitNet: Scaling 1-bit Transformers for Large Language Models" in pytorch | ⭐ 1,894 | 2025-11-18 |
+| 346 | [log4shell](https://github.com/NCSC-NL/log4shell) | Operational information regarding the log4shell vulnerabilities in the Log4j logging library. | ⭐ 1,892 | 2025-11-13 |
+| 347 | [nerfies](https://github.com/google/nerfies) | This is the code for Deformable Neural Radiance Fields, a.k.a. Nerfies. | ⭐ 1,891 | 2025-11-17 |
+| 348 | [Latte](https://github.com/Vchitect/Latte) | [TMLR 2025] Latte: Latent Diffusion Transformer for Video Generation.  | ⭐ 1,887 | 2025-11-17 |
+| 349 | [NSC_BUILDER](https://github.com/julesontheroad/NSC_BUILDER) | Nintendo Switch Cleaner and Builder. A batchfile, python and html script based in hacbuild and Nut's python libraries. Designed initially to erase titlerights encryption from nsp files and make multicontent nsp/xci files, nowadays is a multicontent tool specialized in batch processing and file in... | ⭐ 1,887 | 2025-11-19 |
+| 350 | [Moriarty-Project](https://github.com/AzizKpln/Moriarty-Project) | This tool gives information about the phone number that you entered. | ⭐ 1,884 | 2025-11-18 |
+| 351 | [ctrl](https://github.com/salesforce/ctrl) | Conditional Transformer Language Model for Controllable Generation | ⭐ 1,884 | 2025-11-16 |
+| 352 | [kapitan](https://github.com/kapicorp/kapitan) | Generic templated configuration management for Kubernetes, Terraform and other things | ⭐ 1,884 | 2025-11-05 |
 
 </details>
 
@@ -2098,7 +2815,7 @@ This repository contains a carefully curated list of the most popular and influe
 | 10 | [cli](https://github.com/httpie/cli) | 🥧 HTTPie CLI  — modern, user-friendly command-line HTTP client for the API era. JSON support, col... | ⭐ 37,042 | 2025-11-19 |
 
 <details>
-<summary>Show 123 more DevOps & Automation repositories...</summary>
+<summary>Show 175 more DevOps & Automation repositories...</summary>
 
 | # | Repository | Description | Stars | Last Update |
 |---|------------|-------------|-------|-------------|
@@ -2131,11 +2848,11 @@ This repository contains a carefully curated list of the most popular and influe
 | 37 | [salt](https://github.com/saltstack/salt) | Software to automate the management and configuration of infrastructure and applications at scale. | ⭐ 14,918 | 2025-11-18 |
 | 38 | [playwright-python](https://github.com/microsoft/playwright-python) | Python version of the Playwright testing and automation library. | ⭐ 13,938 | 2025-11-19 |
 | 39 | [docker-android](https://github.com/budtmo/docker-android) | Android in docker solution with noVNC supported and video recording | ⭐ 13,522 | 2025-11-19 |
-| 40 | [AstrBot](https://github.com/AstrBotDevs/AstrBot) | ✨ Agentic IM ChatBot Infrastructure ✨ Integration with multiple IMs, easy-to-use plugin system, supports OpenAI, Gemini, Anthropic, Dify, Coze, built-in Knowledge Base, Agent. ✨ 一站式大模型聊天机器人平台及开发框架 ✨ 多消息平台（QQ, Telegram, 企微, 飞书, 钉钉等）集成，易用的插件系统，支持接入 OpenAI, Gemini, Anthropic, Dify, Coze, 阿里云百炼应用等平台，内置知识库、Agent 智能体 | ⭐ 13,446 | 2025-11-19 |
+| 40 | [AstrBot](https://github.com/AstrBotDevs/AstrBot) | ✨ Agentic IM ChatBot Infrastructure ✨ Integration with multiple IMs, easy-to-use plugin system, supports OpenAI, Gemini, Anthropic, Dify, Coze, built-in Knowledge Base, Agent. ✨ 一站式大模型聊天机器人平台及开发框架 ✨ 多消息平台（QQ, Telegram, 企微, 飞书, 钉钉等）集成，易用的插件系统，支持接入 OpenAI, Gemini, Anthropic, Dify, Coze, 阿里云百炼应用等平台，... | ⭐ 13,446 | 2025-11-19 |
 | 41 | [cookiecutter-django](https://github.com/cookiecutter/cookiecutter-django) | Cookiecutter Django is a framework for jumpstarting production-ready Django projects quickly. | ⭐ 13,258 | 2025-11-19 |
 | 42 | [MoneyPrinterV2](https://github.com/FujiwaraChoki/MoneyPrinterV2) | Automate the process of making money online. | ⭐ 12,727 | 2025-11-19 |
 | 43 | [TikTokDownloader](https://github.com/JoeanAmier/TikTokDownloader) | TikTok 发布/喜欢/合辑/直播/视频/图集/音乐；抖音发布/喜欢/收藏/收藏夹/视频/图集/实况/直播/音乐/合集/评论/账号/搜索/热榜数据采集工具/下载工具 | ⭐ 12,344 | 2025-11-18 |
-| 44 | [prowler](https://github.com/prowler-cloud/prowler) | Prowler is the Open Cloud Security for AWS, Azure, GCP, Kubernetes, M365 and more. As agent-less, it helps for continuous monitoring, security assessments & audits, incident response, compliance, hardening and forensics readiness. Includes CIS, NIST 800, NIST CSF, CISA, FedRAMP, PCI-DSS, GDPR, HIPAA, FFIEC, SOC2, ENS and more | ⭐ 12,328 | 2025-11-19 |
+| 44 | [prowler](https://github.com/prowler-cloud/prowler) | Prowler is the Open Cloud Security for AWS, Azure, GCP, Kubernetes, M365 and more. As agent-less, it helps for continuous monitoring, security assessments & audits, incident response, compliance, hardening and forensics readiness. Includes CIS, NIST 800, NIST CSF, CISA, FedRAMP, PCI-DSS, GDPR, HI... | ⭐ 12,328 | 2025-11-19 |
 | 45 | [MoneyPrinter](https://github.com/FujiwaraChoki/MoneyPrinter) | Automate Creation of YouTube Shorts using MoviePy. | ⭐ 12,324 | 2025-11-18 |
 | 46 | [pyautogui](https://github.com/asweigart/pyautogui) | A cross-platform GUI automation Python module for human beings. Used to programmatically control the mouse & keyboard. | ⭐ 12,074 | 2025-11-18 |
 | 47 | [walle-web](https://github.com/meolu/walle-web) | walle - 瓦力 Devops开源项目代码部署平台 | ⭐ 12,045 | 2025-11-14 |
@@ -2155,7 +2872,7 @@ This repository contains a carefully curated list of the most popular and influe
 | 61 | [metaflow](https://github.com/Netflix/metaflow) | Build, Manage and Deploy AI/ML Systems | ⭐ 9,632 | 2025-11-18 |
 | 62 | [healthchecks](https://github.com/healthchecks/healthchecks) | Open-source cron job and background task monitoring service, written in Python & Django | ⭐ 9,610 | 2025-11-19 |
 | 63 | [linkding](https://github.com/sissbruecker/linkding) | Self-hosted bookmark manager that is designed be to be minimal, fast, and easy to set up using Docker. | ⭐ 9,545 | 2025-11-18 |
-| 64 | [RD-Agent](https://github.com/microsoft/RD-Agent) | Research and development (R&D) is crucial for the enhancement of industrial productivity, especially in the AI era, where the core aspects of R&D are mainly focused on data and models. We are committed to automating these high-value generic R&D processes through R&D-Agent, which lets AI drive data-driven AI. 🔗https://aka.ms/RD-Agent-Tech-Report | ⭐ 9,501 | 2025-11-19 |
+| 64 | [RD-Agent](https://github.com/microsoft/RD-Agent) | Research and development (R&D) is crucial for the enhancement of industrial productivity, especially in the AI era, where the core aspects of R&D are mainly focused on data and models. We are committed to automating these high-value generic R&D processes through R&D-Agent, which lets AI drive dat... | ⭐ 9,501 | 2025-11-19 |
 | 65 | [ansible-for-devops](https://github.com/geerlingguy/ansible-for-devops) | Ansible for DevOps examples. | ⭐ 9,456 | 2025-11-18 |
 | 66 | [bunkerweb](https://github.com/bunkerity/bunkerweb) | 🛡️ Open-source and next-generation Web Application Firewall (WAF) | ⭐ 9,422 | 2025-11-19 |
 | 67 | [XHS-Downloader](https://github.com/JoeanAmier/XHS-Downloader) | 小红书（XiaoHongShu、RedNote）链接提取/作品采集工具：提取账号发布、收藏、点赞、专辑作品链接；提取搜索结果作品、用户链接；采集小红书作品信息；提取小红书作品下载地址；下载小红书无水印作品文件 | ⭐ 9,201 | 2025-11-19 |
@@ -2194,7 +2911,7 @@ This repository contains a carefully curated list of the most popular and influe
 | 100 | [piku](https://github.com/piku/piku) | The tiniest PaaS you've ever seen. Piku allows you to do git push deployments to your own servers. | ⭐ 6,508 | 2025-11-18 |
 | 101 | [operating-system](https://github.com/home-assistant/operating-system) | :beginner: Home Assistant Operating System | ⭐ 6,461 | 2025-11-18 |
 | 102 | [OnlineJudge](https://github.com/QingdaoU/OnlineJudge) | Open source online judge based on Vue, Django and Docker. \| 青岛大学开源 Online Judge \| QQ群 496710125 \| admin@qduoj.com | ⭐ 6,441 | 2025-11-19 |
-| 103 | [st2](https://github.com/StackStorm/st2) | StackStorm (aka "IFTTT for Ops") is event-driven automation for auto-remediation, incident responses, troubleshooting, deployments, and more for DevOps and SREs. Includes rules engine, workflow, 160 integration packs with 6000+ actions (see https://exchange.stackstorm.org) and ChatOps. Installer at https://docs.stackstorm.com/install/index.html | ⭐ 6,372 | 2025-11-19 |
+| 103 | [st2](https://github.com/StackStorm/st2) | StackStorm (aka "IFTTT for Ops") is event-driven automation for auto-remediation, incident responses, troubleshooting, deployments, and more for DevOps and SREs. Includes rules engine, workflow, 160 integration packs with 6000+ actions (see https://exchange.stackstorm.org) and ChatOps. Installer ... | ⭐ 6,372 | 2025-11-19 |
 | 104 | [clearml](https://github.com/clearml/clearml) | ClearML - Auto-Magical CI/CD to streamline your AI workload. Experiment Management, Data Management, Pipeline, Orchestration, Scheduling & Serving in one MLOps/LLMOps solution | ⭐ 6,364 | 2025-11-19 |
 | 105 | [MobileAgent](https://github.com/X-PLUG/MobileAgent) |  Mobile-Agent: The Powerful GUI Agent Family | ⭐ 6,274 | 2025-11-19 |
 | 106 | [pydoll](https://github.com/autoscrape-labs/pydoll) | Pydoll is a library for automating chromium-based browsers without a WebDriver, offering realistic interactions.  | ⭐ 6,071 | 2025-11-19 |
@@ -2217,7 +2934,7 @@ This repository contains a carefully curated list of the most popular and influe
 | 123 | [image-super-resolution](https://github.com/idealo/image-super-resolution) | 🔎 Super-scale your images and run experiments with Residual Dense and Adversarial Networks. | ⭐ 4,796 | 2025-11-19 |
 | 124 | [cube-studio](https://github.com/tencentmusic/cube-studio) | cube studio开源云原生一站式机器学习/深度学习/大模型AI平台，mlops算法链路全流程，算力租赁平台，notebook在线开发，拖拉拽任务流pipeline编排，多机多卡分布式训练，超参搜索，推理服务VGPU虚拟化，边缘计算，标注平台自动化标注，deepseek等大模型sft微调/奖励模型/强化学习训练，vllm/ollama/mindie大模型多机推理，私有知识库，AI模型市场，支持国产cpu/gpu/npu 昇腾生态，支持RDMA，支持pytorch/tf/mxnet/deepspeed/paddle/colossalai/horovod/ray/volcano等分布式 | ⭐ 4,687 | 2025-11-18 |
 | 125 | [Nettacker](https://github.com/OWASP/Nettacker) | Automated Penetration Testing Framework - Open-Source Vulnerability Scanner - Vulnerability Management | ⭐ 4,599 | 2025-11-18 |
-| 126 | [hexstrike-ai](https://github.com/0x4m4/hexstrike-ai) | HexStrike AI MCP Agents is an advanced MCP server that lets AI agents (Claude, GPT, Copilot, etc.) autonomously run 150+ cybersecurity tools for automated pentesting, vulnerability discovery, bug bounty automation, and security research. Seamlessly bridge LLMs with real-world offensive security capabilities. | ⭐ 4,558 | 2025-11-19 |
+| 126 | [hexstrike-ai](https://github.com/0x4m4/hexstrike-ai) | HexStrike AI MCP Agents is an advanced MCP server that lets AI agents (Claude, GPT, Copilot, etc.) autonomously run 150+ cybersecurity tools for automated pentesting, vulnerability discovery, bug bounty automation, and security research. Seamlessly bridge LLMs with real-world offensive security c... | ⭐ 4,558 | 2025-11-19 |
 | 127 | [ipv6-hosts](https://github.com/lennylxx/ipv6-hosts) | Fork of https://code.google.com/archive/p/ipv6-hosts/, focusing on automation | ⭐ 4,502 | 2025-11-17 |
 | 128 | [Integuru](https://github.com/Integuru-AI/Integuru) | The first AI agent that builds permissionless integrations through reverse engineering platforms' internal APIs. | ⭐ 4,497 | 2025-11-17 |
 | 129 | [pyinfra](https://github.com/pyinfra-dev/pyinfra) | 🔧 pyinfra turns Python code into shell commands and runs them on your servers. Execute ad-hoc commands and write declarative operations. Target SSH servers, local machine and Docker containers. Fast and scales from one server to thousands. | ⭐ 4,484 | 2025-11-18 |
@@ -2225,150 +2942,58 @@ This repository contains a carefully curated list of the most popular and influe
 | 131 | [ok-wuthering-waves](https://github.com/ok-oldking/ok-wuthering-waves) | 鸣潮 后台自动战斗 自动刷声骸 一键日常  Automation for Wuthering Waves | ⭐ 4,433 | 2025-11-19 |
 | 132 | [AutoRAG](https://github.com/Marker-Inc-Korea/AutoRAG) | AutoRAG: An Open-Source Framework for Retrieval-Augmented Generation (RAG) Evaluation & Optimization with AutoML-Style Automation | ⭐ 4,412 | 2025-11-19 |
 | 133 | [sacred](https://github.com/IDSIA/sacred) | Sacred is a tool to help you configure, organize, log and reproduce experiments developed at IDSIA. | ⭐ 4,343 | 2025-11-15 |
-
-</details>
-
-
-## CLI Tools
-
-| # | Repository | Description | Stars | Last Update |
-|---|------------|-------------|-------|-------------|
-| 1 | [youtube-dl](https://github.com/ytdl-org/youtube-dl) | Command-line program to download videos from YouTube.com and other video sites | ⭐ 138,844 | 2025-11-19 |
-| 2 | [yt-dlp](https://github.com/yt-dlp/yt-dlp) | A feature-rich command-line audio/video downloader | ⭐ 135,577 | 2025-11-19 |
-| 3 | [thefuck](https://github.com/nvbn/thefuck) | Magnificent app which corrects your previous console command. | ⭐ 94,690 | 2025-11-19 |
-| 4 | [Deep-Live-Cam](https://github.com/hacksider/Deep-Live-Cam) | real time face swap and one-click video deepfake with only a single image | ⭐ 75,828 | 2025-11-19 |
-| 5 | [sherlock](https://github.com/sherlock-project/sherlock) | Hunt down social media accounts by username across social networks | ⭐ 70,388 | 2025-11-19 |
-| 6 | [OpenHands](https://github.com/OpenHands/OpenHands) | 🙌 OpenHands: Code Less, Make More | ⭐ 65,082 | 2025-11-19 |
-| 7 | [gpt-engineer](https://github.com/AntonOsika/gpt-engineer) | CLI platform to experiment with codegen. Precursor to: https://lovable.dev | ⭐ 55,037 | 2025-11-18 |
-| 8 | [rich](https://github.com/Textualize/rich) | Rich is a Python library for rich text and beautiful formatting in the terminal. | ⭐ 54,460 | 2025-11-19 |
-| 9 | [ultralytics](https://github.com/ultralytics/ultralytics) | Ultralytics YOLO 🚀 | ⭐ 48,849 | 2025-11-19 |
-| 10 | [MoneyPrinterTurbo](https://github.com/harry0703/MoneyPrinterTurbo) | 利用AI大模型，一键生成高清短视频 Generate short videos with one click using AI LLM. | ⭐ 47,824 | 2025-11-19 |
-
-<details>
-<summary>Show 120 more CLI Tools repositories...</summary>
-
-| # | Repository | Description | Stars | Last Update |
-|---|------------|-------------|-------|-------------|
-| 11 | [docling](https://github.com/docling-project/docling) | Get your documents ready for gen AI | ⭐ 44,268 | 2025-11-19 |
-| 12 | [cheat.sh](https://github.com/chubin/cheat.sh) | the only cheat sheet you need | ⭐ 40,477 | 2025-11-19 |
-| 13 | [aider](https://github.com/Aider-AI/aider) | aider is AI pair programming in your terminal | ⭐ 38,464 | 2025-11-19 |
-| 14 | [cli](https://github.com/httpie/cli) | 🥧 HTTPie CLI  — modern, user-friendly command-line HTTP client for the API era. JSON support, colors, sessions, downloads, plugins & more. | ⭐ 37,042 | 2025-11-19 |
-| 15 | [certbot](https://github.com/certbot/certbot) | Certbot is EFF's tool to obtain certs from Let's Encrypt and (optionally) auto-enable HTTPS on your server.  It can also act as a client for any other CA that uses the ACME protocol. | ⭐ 32,615 | 2025-11-19 |
-| 16 | [textual](https://github.com/Textualize/textual) | The lean application framework for Python.  Build sophisticated user interfaces with a simple Python API. Run your apps in the terminal and a web browser. | ⭐ 32,299 | 2025-11-19 |
-| 17 | [tqdm](https://github.com/tqdm/tqdm) | :zap: A Fast, Extensible Progress Bar for Python and CLI | ⭐ 30,677 | 2025-11-19 |
-| 18 | [glances](https://github.com/nicolargo/glances) | Glances an Eye on your system. A top/htop alternative for GNU/Linux, BSD, Mac OS and Windows operating systems. | ⭐ 30,602 | 2025-11-19 |
-| 19 | [roop](https://github.com/s0md3v/roop) | one-click face swap | ⭐ 30,370 | 2025-11-19 |
-| 20 | [PDFMathTranslate](https://github.com/PDFMathTranslate/PDFMathTranslate) | [EMNLP 2025 Demo] PDF scientific paper translation with preserved formats - 基于 AI 完整保留排版的 PDF 文档全文双语翻译，支持 Google/DeepL/Ollama/OpenAI 等服务，提供 CLI/GUI/MCP/Docker/Zotero | ⭐ 29,930 | 2025-11-19 |
-| 21 | [kitty](https://github.com/kovidgoyal/kitty) | If you live in the terminal, kitty is made for you! Cross-platform, fast, feature-rich, GPU based. | ⭐ 29,850 | 2025-11-19 |
-| 22 | [jumpserver](https://github.com/jumpserver/jumpserver) | JumpServer is an open-source Privileged Access Management (PAM) platform that provides DevOps and IT teams with on-demand and secure access to SSH, RDP, Kubernetes, Database and RemoteApp endpoints through a web browser. | ⭐ 29,036 | 2025-11-19 |
-| 23 | [wttr.in](https://github.com/chubin/wttr.in) | :partly_sunny: The right way to check the weather | ⭐ 28,083 | 2025-11-19 |
-| 24 | [ChatGPT](https://github.com/acheong08/ChatGPT) | Reverse engineered ChatGPT API | ⭐ 28,023 | 2025-11-17 |
-| 25 | [python-fire](https://github.com/google/python-fire) | Python Fire is a library for automatically generating command line interfaces (CLIs) from absolutely any Python object. | ⭐ 27,979 | 2025-11-19 |
-| 26 | [cascadia-code](https://github.com/microsoft/cascadia-code) | This is a fun, new monospaced font that includes programming ligatures and is designed to enhance the modern look and feel of the Windows Terminal. | ⭐ 27,315 | 2025-11-19 |
-| 27 | [cookiecutter](https://github.com/cookiecutter/cookiecutter) | A cross-platform command-line utility that creates projects from cookiecutters (project templates), e.g. Python package projects, C projects. | ⭐ 24,322 | 2025-11-18 |
-| 28 | [maple-font](https://github.com/subframe7536/maple-font) | Maple Mono: Open source monospace font with round corner, ligatures and Nerd-Font icons for IDE and terminal, fine-grained customization options. 带连字和控制台图标的圆角等宽字体，中英文宽度完美2:1，细粒度的自定义选项 | ⭐ 20,761 | 2025-11-19 |
-| 29 | [fastmcp](https://github.com/jlowin/fastmcp) | 🚀 The fast, Pythonic way to build MCP servers and clients | ⭐ 20,400 | 2025-11-19 |
-| 30 | [python-sdk](https://github.com/modelcontextprotocol/python-sdk) | The official Python SDK for Model Context Protocol servers and clients | ⭐ 20,146 | 2025-11-19 |
-| 31 | [typer](https://github.com/fastapi/typer) | Typer, build great CLIs. Easy to code. Based on Python type hints. | ⭐ 18,308 | 2025-11-19 |
-| 32 | [maigret](https://github.com/soxoj/maigret) | 🕵️‍♂️ Collect a dossier on a person by username from thousands of sites | ⭐ 17,943 | 2025-11-19 |
-| 33 | [click](https://github.com/pallets/click) | Python composable command line interface toolkit | ⭐ 17,013 | 2025-11-18 |
-| 34 | [ranger](https://github.com/ranger/ranger) | A VIM-inspired filemanager for the console | ⭐ 16,658 | 2025-11-18 |
-| 35 | [aws-cli](https://github.com/aws/aws-cli) | Universal Command Line Interface for Amazon Web Services | ⭐ 16,521 | 2025-11-19 |
-| 36 | [aiohttp](https://github.com/aio-libs/aiohttp) | Asynchronous HTTP client/server framework for asyncio and Python | ⭐ 16,097 | 2025-11-18 |
-| 37 | [gallery-dl](https://github.com/mikf/gallery-dl) | Command-line program to download image galleries and collections from several image hosting sites | ⭐ 15,875 | 2025-11-19 |
-| 38 | [VideoLingo](https://github.com/Huanshere/VideoLingo) | Netflix-level subtitle cutting, translation, alignment, and even dubbing - one-click fully automated AI video subtitle team \| Netflix级字幕切割、翻译、对齐、甚至加上配音，一键全自动视频搬运AI字幕组 | ⭐ 15,277 | 2025-11-19 |
-| 39 | [mailinabox](https://github.com/mail-in-a-box/mailinabox) | Mail-in-a-Box helps individuals take back control of their email by defining a one-click, easy-to-deploy SMTP+everything else server: a mail server in a box. | ⭐ 15,046 | 2025-11-19 |
-| 40 | [httpx](https://github.com/encode/httpx) | A next generation HTTP client for Python. 🦋 | ⭐ 14,752 | 2025-11-19 |
-| 41 | [beets](https://github.com/beetbox/beets) | music library manager and MusicBrainz tagger | ⭐ 14,305 | 2025-11-19 |
-| 42 | [speedtest-cli](https://github.com/sivel/speedtest-cli) | Command line interface for testing internet bandwidth using speedtest.net | ⭐ 13,996 | 2025-11-19 |
-| 43 | [explainshell](https://github.com/idank/explainshell) | match command-line arguments to their help text | ⭐ 13,849 | 2025-11-18 |
-| 44 | [redis-py](https://github.com/redis/redis-py) | Redis Python client | ⭐ 13,351 | 2025-11-18 |
-| 45 | [pytube](https://github.com/pytube/pytube) | A lightweight, dependency-free Python library (and command-line utility) for downloading YouTube Videos. | ⭐ 13,007 | 2025-11-19 |
-| 46 | [open_clip](https://github.com/mlfoundations/open_clip) | An open source implementation of CLIP. | ⭐ 12,974 | 2025-11-19 |
-| 47 | [pgcli](https://github.com/dbcli/pgcli) | Postgres CLI with autocompletion and syntax highlighting | ⭐ 12,815 | 2025-11-18 |
-| 48 | [clip-as-service](https://github.com/jina-ai/clip-as-service) | 🏄 Scalable embedding, reasoning, ranking for images and sentences with CLIP | ⭐ 12,771 | 2025-11-18 |
-| 49 | [MoneyPrinterV2](https://github.com/FujiwaraChoki/MoneyPrinterV2) | Automate the process of making money online. | ⭐ 12,727 | 2025-11-19 |
-| 50 | [pipx](https://github.com/pypa/pipx) | Install and Run Python Applications in Isolated Environments | ⭐ 12,270 | 2025-11-19 |
-| 51 | [gdb-dashboard](https://github.com/cyrus-and/gdb-dashboard) | Modular visual interface for GDB in Python | ⭐ 11,997 | 2025-11-18 |
-| 52 | [mycli](https://github.com/dbcli/mycli) | A Terminal Client for MySQL with AutoCompletion and Syntax Highlighting. | ⭐ 11,761 | 2025-11-18 |
-| 53 | [shell_gpt](https://github.com/TheR1D/shell_gpt) | A command-line productivity tool powered by AI large language models like GPT-4, will help you accomplish your tasks faster and more efficiently. | ⭐ 11,539 | 2025-11-19 |
-| 54 | [Telethon](https://github.com/LonamiWebs/Telethon) | Pure Python 3 MTProto API Telegram client library, for bots too! | ⭐ 11,509 | 2025-11-19 |
-| 55 | [claude-engineer](https://github.com/Doriandarko/claude-engineer) | Claude Engineer is an interactive command-line interface (CLI) that leverages the power of Anthropic's Claude-3.5-Sonnet model to assist with software development tasks.This framework enables Claude to generate and manage its own tools, continuously expanding its capabilities through conversation. Available both as a CLI and a modern web interface | ⭐ 11,140 | 2025-11-19 |
-| 56 | [streamlink](https://github.com/streamlink/streamlink) | Streamlink is a CLI utility which pipes video streams from various services into a video player | ⭐ 10,989 | 2025-11-18 |
-| 57 | [posting](https://github.com/darrenburns/posting) | The modern API client that lives in your terminal. | ⭐ 10,753 | 2025-11-19 |
-| 58 | [SurfSense](https://github.com/MODSetter/SurfSense) | Open source alternative to NotebookLM, Perplexity, and Glean. Connects to search engines, Slack, Linear, Jira, ClickUp, Notion, YouTube, GitHub, Discord, and more.  Join our Discord: https://discord.gg/ejRNvftDp9 | ⭐ 10,672 | 2025-11-19 |
-| 59 | [gunicorn](https://github.com/benoitc/gunicorn) | gunicorn 'Green Unicorn' is a WSGI HTTP Server for UNIX, fast clients and sleepy applications. | ⭐ 10,335 | 2025-11-18 |
-| 60 | [q](https://github.com/harelba/q) | q - Run SQL directly on delimited files and multi-file sqlite databases | ⭐ 10,329 | 2025-11-18 |
-| 61 | [llm](https://github.com/simonw/llm) | Access large language models from the command-line | ⭐ 10,247 | 2025-11-19 |
-| 62 | [termtosvg](https://github.com/nbedos/termtosvg) | Record terminal sessions as SVG animations | ⭐ 9,745 | 2025-11-12 |
-| 63 | [zen-mcp-server](https://github.com/BeehiveInnovations/zen-mcp-server) | The power of Claude Code / GeminiCLI / CodexCLI + [Gemini / OpenAI / OpenRouter / Azure / Grok / Ollama / Custom Model / All Of The Above] working as one. | ⭐ 9,663 | 2025-11-19 |
-| 64 | [KeymouseGo](https://github.com/taojy123/KeymouseGo) | 类似按键精灵的鼠标键盘录制和自动化操作 模拟点击和键入 \| automate mouse clicks and keyboard input | ⭐ 9,327 | 2025-11-18 |
-| 65 | [lutris](https://github.com/lutris/lutris) | Lutris desktop client | ⭐ 9,301 | 2025-11-19 |
-| 66 | [icloud_photos_downloader](https://github.com/icloud-photos-downloader/icloud_photos_downloader) | A command-line tool to download photos from iCloud | ⭐ 9,150 | 2025-11-18 |
-| 67 | [bbot](https://github.com/blacklanternsecurity/bbot) | The recursive internet scanner for hackers. 🧡 | ⭐ 9,144 | 2025-11-19 |
-| 68 | [http-prompt](https://github.com/httpie/http-prompt) | An interactive command-line HTTP and API testing client built on top of HTTPie featuring autocomplete, syntax highlighting, and more. https://twitter.com/httpie | ⭐ 9,079 | 2025-11-15 |
-| 69 | [xonsh](https://github.com/xonsh/xonsh) | Python-powered shell. Full-featured and cross-platform. | ⭐ 9,051 | 2025-11-19 |
-| 70 | [Mailpile](https://github.com/mailpile/Mailpile) | A free & open modern, fast email client with user-friendly encryption and privacy features | ⭐ 8,853 | 2025-11-16 |
-| 71 | [google-images-download](https://github.com/hardikvasa/google-images-download) | Python Script to download hundreds of images from 'Google Images'. It is a ready-to-run code! | ⭐ 8,656 | 2025-11-19 |
-| 72 | [visidata](https://github.com/saulpw/visidata) | A terminal spreadsheet multitool for discovering and arranging data | ⭐ 8,592 | 2025-11-19 |
-| 73 | [google-api-python-client](https://github.com/googleapis/google-api-python-client) | 🐍 The official Python client library for Google's discovery based APIs. | ⭐ 8,571 | 2025-11-18 |
-| 74 | [yewtube](https://github.com/mps-youtube/yewtube) | yewtube, forked from mps-youtube , is a Terminal based YouTube player and downloader. No Youtube API key required. | ⭐ 8,535 | 2025-11-18 |
-| 75 | [jc](https://github.com/kellyjonbrazil/jc) | CLI tool and python library that converts the output of popular command-line tools, file-types, and common strings to JSON, YAML, or Dictionaries. This allows piping of output to tools like jq and simplifying automation scripts. | ⭐ 8,442 | 2025-11-19 |
-| 76 | [bypy](https://github.com/houtianze/bypy) | Python client for Baidu Yun (Personal Cloud Storage) 百度云/百度网盘Python客户端 | ⭐ 8,420 | 2025-11-19 |
-| 77 | [docopt](https://github.com/docopt/docopt) | Create *beautiful* command-line interfaces with Python | ⭐ 8,006 | 2025-11-17 |
-| 78 | [PyMySQL](https://github.com/PyMySQL/PyMySQL) | MySQL client library for Python | ⭐ 7,837 | 2025-11-16 |
-| 79 | [asyncpg](https://github.com/MagicStack/asyncpg) | A fast PostgreSQL Database Client Library for Python/asyncio. | ⭐ 7,694 | 2025-11-19 |
-| 80 | [gitsome](https://github.com/donnemartin/gitsome) | A supercharged Git/GitHub command line interface (CLI).  An official integration for GitHub and GitHub Enterprise: https://github.com/works-with/category/desktop-tools | ⭐ 7,655 | 2025-11-18 |
-| 81 | [python](https://github.com/kubernetes-client/python) | Official Python client library for kubernetes | ⭐ 7,413 | 2025-11-18 |
-| 82 | [aws-shell](https://github.com/awslabs/aws-shell) | An integrated shell for working with the AWS CLI. | ⭐ 7,329 | 2025-11-19 |
-| 83 | [NarratoAI](https://github.com/linyqh/NarratoAI) | 利用AI大模型，一键解说并剪辑视频； Using AI models to automatically provide commentary and edit videos with a single click. | ⭐ 7,204 | 2025-11-19 |
-| 84 | [jrnl](https://github.com/jrnl-org/jrnl) | Collect your thoughts and notes without leaving the command line. | ⭐ 7,028 | 2025-11-19 |
-| 85 | [hatch](https://github.com/pypa/hatch) | Modern, extensible Python project management | ⭐ 6,947 | 2025-11-19 |
-| 86 | [auto-cpufreq](https://github.com/AdnanHodzic/auto-cpufreq) | Automatic CPU speed & power optimizer for Linux | ⭐ 6,938 | 2025-11-18 |
-| 87 | [hug](https://github.com/hugapi/hug) | Embrace the APIs of the future. Hug aims to make developing APIs as simple as possible, but no simpler. | ⭐ 6,905 | 2025-11-08 |
-| 88 | [buku](https://github.com/jarun/buku) | :bookmark: Personal mini-web in text | ⭐ 6,904 | 2025-11-18 |
-| 89 | [isort](https://github.com/PyCQA/isort) | A Python utility / library to sort imports. | ⭐ 6,865 | 2025-11-17 |
-| 90 | [aws-sam-cli](https://github.com/aws/aws-sam-cli) | CLI tool to build, test, debug, and deploy Serverless applications using AWS SAM | ⭐ 6,657 | 2025-11-19 |
-| 91 | [ngxtop](https://github.com/lebinh/ngxtop) | Real-time metrics for nginx server | ⭐ 6,527 | 2025-11-11 |
-| 92 | [youtube-transcript-api](https://github.com/jdepoix/youtube-transcript-api) | This is a python API which allows you to get the transcript/subtitles for a given YouTube video. It also works for automatically generated subtitles and it does not require an API key nor a headless browser, like other selenium based solutions do! | ⭐ 6,463 | 2025-11-19 |
-| 93 | [nvitop](https://github.com/XuehaiPan/nvitop) | An interactive NVIDIA-GPU process viewer and beyond, the one-stop solution for GPU process management. | ⭐ 6,305 | 2025-11-18 |
-| 94 | [dev-setup](https://github.com/donnemartin/dev-setup) | macOS development environment setup:  Easy-to-understand instructions with automated setup scripts for developer tools like Vim, Sublime Text, Bash, iTerm, Python data analysis, Spark, Hadoop MapReduce, AWS, Heroku, JavaScript web development, Android development, common data stores, and dev-based OS X defaults. | ⭐ 6,241 | 2025-11-17 |
-| 95 | [alive-progress](https://github.com/rsalmei/alive-progress) | A new kind of Progress Bar, with real-time throughput, ETA, and very cool animations! | ⭐ 6,169 | 2025-11-16 |
-| 96 | [httpstat](https://github.com/reorx/httpstat) | curl statistics made simple | ⭐ 6,166 | 2025-11-19 |
-| 97 | [googler](https://github.com/jarun/googler) | :mag: Google from the terminal | ⭐ 6,158 | 2025-11-13 |
-| 98 | [kafka-python](https://github.com/dpkp/kafka-python) | Python client for Apache Kafka | ⭐ 5,854 | 2025-11-19 |
-| 99 | [AidLearning-FrameWork](https://github.com/aidlearning/AidLearning-FrameWork) | 🔥🔥🔥AidLearning is a powerful AIOT development platform, AidLearning builds a linux env supporting GUI, deep learning and visual IDE on Android...Now Aid supports CPU+GPU+NPU for inference with high performance acceleration...Linux on Android or HarmonyOS  | ⭐ 5,729 | 2025-11-18 |
-| 100 | [Claude-Code-Usage-Monitor](https://github.com/Maciek-roboblog/Claude-Code-Usage-Monitor) | Real-time Claude Code usage monitor with predictions and warnings | ⭐ 5,727 | 2025-11-19 |
-| 101 | [legit](https://github.com/frostming/legit) | Git for Humans, Inspired by GitHub for Mac™. | ⭐ 5,699 | 2025-11-13 |
-| 102 | [websockets](https://github.com/python-websockets/websockets) | Library for building WebSocket servers and clients in Python | ⭐ 5,568 | 2025-11-18 |
-| 103 | [MoneyPrinterPlus](https://github.com/ddean2009/MoneyPrinterPlus) | AI一键批量生成各类短视频,自动批量混剪短视频,自动把视频发布到抖音,快手,小红书,视频号上,赚钱从来没有这么容易过! 支持本地语音模型chatTTS,fasterwhisper,GPTSoVITS,支持云语音：Azure,阿里云,腾讯云。支持Stable diffusion,comfyUI直接AI生图。Generate short videos with one click using AI LLM,print money together! support:chatTTS,faster-whisper,GPTSoVITS,Azure,tencent Cloud,Ali Cloud. | ⭐ 5,310 | 2025-11-19 |
-| 104 | [saws](https://github.com/donnemartin/saws) | A supercharged AWS command line interface (CLI). | ⭐ 5,302 | 2025-11-19 |
-| 105 | [harlequin](https://github.com/tconbeer/harlequin) | The SQL IDE for Your Terminal. | ⭐ 5,228 | 2025-11-19 |
-| 106 | [google-cloud-python](https://github.com/googleapis/google-cloud-python) | Google Cloud Client Library for Python | ⭐ 5,149 | 2025-11-18 |
-| 107 | [FunClip](https://github.com/modelscope/FunClip) | Open-source, accurate and easy-to-use video speech recognition & clipping tool, LLM based AI clipping intergrated. | ⭐ 5,148 | 2025-11-19 |
-| 108 | [authlib](https://github.com/authlib/authlib) | The ultimate Python library in building OAuth, OpenID Connect clients and servers. JWS, JWE, JWK, JWA, JWT included. | ⭐ 5,109 | 2025-11-19 |
-| 109 | [tribler](https://github.com/Tribler/tribler) | Privacy enhanced BitTorrent client with P2P content discovery | ⭐ 5,092 | 2025-11-17 |
-| 110 | [webssh](https://github.com/huashengdun/webssh) | :seedling: Web based ssh client | ⭐ 5,002 | 2025-11-18 |
-| 111 | [trafilatura](https://github.com/adbar/trafilatura) | Python & Command-line tool to gather text and metadata on the Web: Crawling, scraping, extraction, output as CSV, JSON, HTML, MD, TXT, XML | ⭐ 4,932 | 2025-11-19 |
-| 112 | [google-maps-services-python](https://github.com/googlemaps/google-maps-services-python) | Python client library for Google Maps API Web Services | ⭐ 4,857 | 2025-11-19 |
-| 113 | [s-tui](https://github.com/amanusk/s-tui) | Terminal-based CPU stress and monitoring utility | ⭐ 4,841 | 2025-11-17 |
-| 114 | [s3cmd](https://github.com/s3tools/s3cmd) | Official s3cmd repo -- Command line tool for managing S3 compatible storage services (including Amazon S3 and CloudFront). | ⭐ 4,813 | 2025-11-19 |
-| 115 | [picacg-qt](https://github.com/tonquer/picacg-qt) | 哔咔漫画, PicACG comic PC client(Windows, Linux, MacOS)  | ⭐ 4,714 | 2025-11-19 |
-| 116 | [Pokemon-Terminal](https://github.com/LazoVelko/Pokemon-Terminal) | Pokemon terminal themes. | ⭐ 4,712 | 2025-11-19 |
-| 117 | [rtv](https://github.com/michael-lazar/rtv) | Browse Reddit from your terminal | ⭐ 4,646 | 2025-11-19 |
-| 118 | [git-sim](https://github.com/initialcommit-com/git-sim) | Visually simulate Git operations in your own repos with a single terminal command. | ⭐ 4,603 | 2025-11-18 |
-| 119 | [guake](https://github.com/Guake/guake) | Drop-down terminal for GNOME | ⭐ 4,599 | 2025-11-18 |
-| 120 | [jasper-client](https://github.com/jasperproject/jasper-client) | Client code for Jasper voice computing platform | ⭐ 4,532 | 2025-11-15 |
-| 121 | [curl_cffi](https://github.com/lexiforest/curl_cffi) | Python binding for curl-impersonate fork via cffi. A http client that can impersonate browser tls/ja3/http2 fingerprints. | ⭐ 4,471 | 2025-11-18 |
-| 122 | [nginx-ui](https://github.com/schenkd/nginx-ui) | Nginx UI allows you to access and modify the nginx configurations files without cli.  | ⭐ 4,465 | 2025-11-16 |
-| 123 | [iSponsorBlockTV](https://github.com/dmunozv04/iSponsorBlockTV) | SponsorBlock client for all YouTube TV clients. | ⭐ 4,397 | 2025-11-19 |
-| 124 | [notion-py](https://github.com/jamalex/notion-py) | Unofficial Python API client for Notion.so | ⭐ 4,379 | 2025-11-16 |
-| 125 | [azure-cli](https://github.com/Azure/azure-cli) | Azure Command-Line Interface | ⭐ 4,361 | 2025-11-19 |
-| 126 | [asitop](https://github.com/tlkh/asitop) | Perf monitoring CLI tool for Apple Silicon | ⭐ 4,353 | 2025-11-17 |
-| 127 | [elasticsearch-py](https://github.com/elastic/elasticsearch-py) | Official Python client for Elasticsearch | ⭐ 4,353 | 2025-11-18 |
-| 128 | [deep-daze](https://github.com/lucidrains/deep-daze) | Simple command line tool for text to image generation using OpenAI's CLIP and Siren (Implicit neural representation network). Technique was originally created by https://twitter.com/advadnoun | ⭐ 4,341 | 2025-11-17 |
-| 129 | [present](https://github.com/vinayak-mehta/present) | A terminal-based presentation tool with colors and effects. | ⭐ 4,341 | 2025-11-13 |
-| 130 | [tmuxp](https://github.com/tmux-python/tmuxp) | 🖥️ Session manager for tmux, built on libtmux. | ⭐ 4,341 | 2025-11-18 |
+| 134 | [Skill_Seekers](https://github.com/yusufkaraaslan/Skill_Seekers) | Convert documentation websites, GitHub repositories, and PDFs into Claude AI skills with automatic conflict detection | ⭐ 4,219 | 2025-11-19 |
+| 135 | [krr](https://github.com/robusta-dev/krr) | Prometheus-based Kubernetes Resource Recommendations | ⭐ 4,218 | 2025-11-19 |
+| 136 | [llm-twin-course](https://github.com/decodingai-magazine/llm-twin-course) | 🤖 𝗟𝗲𝗮𝗿𝗻 for 𝗳𝗿𝗲𝗲 how to 𝗯𝘂𝗶𝗹𝗱 an end-to-end 𝗽𝗿𝗼𝗱𝘂𝗰𝘁𝗶𝗼𝗻-𝗿𝗲𝗮𝗱𝘆 𝗟𝗟𝗠 & 𝗥𝗔𝗚 𝘀𝘆𝘀𝘁𝗲𝗺 using 𝗟𝗟𝗠𝗢𝗽𝘀 best practices: ~ 𝘴𝘰𝘶𝘳𝘤𝘦 𝘤𝘰𝘥𝘦 + 12 𝘩𝘢𝘯𝘥𝘴-𝘰𝘯 𝘭𝘦𝘴𝘴𝘰𝘯𝘴 | ⭐ 4,211 | 2025-11-17 |
+| 137 | [instantbox](https://github.com/instantbox/instantbox) | 📦 Get a clean, ready-to-go Linux box in seconds. | ⭐ 4,168 | 2025-11-04 |
+| 138 | [python-for-devops](https://github.com/iam-veeramalla/python-for-devops) | Learn Python from DevOps Engineer point of you. | ⭐ 4,071 | 2025-11-18 |
+| 139 | [zotero-arxiv-daily](https://github.com/TideDra/zotero-arxiv-daily) | Recommend new arxiv papers of your interest daily according to your Zotero libarary. | ⭐ 4,040 | 2025-11-19 |
+| 140 | [opendevops](https://github.com/opendevops-cn/opendevops) | CODO是一款为用户提供企业多混合云、全球一站式DevOps、自动化运维、完全开源的云管理平台、自动化运维平台 | ⭐ 4,038 | 2025-11-18 |
+| 141 | [molecule](https://github.com/ansible/molecule) | An ansible-native testing framework for collections, playbooks, and roles with configurable workflows for testing any system or service | ⭐ 4,029 | 2025-11-18 |
+| 142 | [gpustack](https://github.com/gpustack/gpustack) | Simple, scalable AI model deployment on GPU clusters | ⭐ 4,026 | 2025-11-19 |
+| 143 | [pipelines](https://github.com/kubeflow/pipelines) | Machine Learning Pipelines for Kubeflow | ⭐ 3,998 | 2025-11-19 |
+| 144 | [Kokoro-FastAPI](https://github.com/remsky/Kokoro-FastAPI) | Dockerized FastAPI wrapper for Kokoro-82M text-to-speech model w/CPU ONNX and NVIDIA GPU PyTorch support, handling, and auto-stitching | ⭐ 3,962 | 2025-11-19 |
+| 145 | [pyppeteer](https://github.com/pyppeteer/pyppeteer) | Headless chrome/chromium automation library (unofficial port of puppeteer) | ⭐ 3,920 | 2025-11-18 |
+| 146 | [PokemonGo-Bot](https://github.com/PokemonGoF/PokemonGo-Bot) | The Pokemon Go Bot, baking with community. | ⭐ 3,906 | 2025-11-19 |
+| 147 | [dl-docker](https://github.com/floydhub/dl-docker) | An all-in-one Docker image for deep learning. Contains all the popular DL frameworks (TensorFlow, Theano, Torch, Caffe, etc.) | ⭐ 3,863 | 2025-10-06 |
+| 148 | [tox](https://github.com/tox-dev/tox) | Command line driven CI frontend and development task automation tool. | ⭐ 3,859 | 2025-11-18 |
+| 149 | [ansible-lint](https://github.com/ansible/ansible-lint) | ansible-lint checks playbooks for practices and behavior that could potentially be improved and can fix some of the most common ones for you | ⭐ 3,777 | 2025-11-14 |
+| 150 | [autoMate](https://github.com/yuruotong1/autoMate) | Like Manus, Computer Use Agent(CUA) and Omniparser, we are computer-using agents.AI-driven local automation assistant that uses natural language to make computers work by themselves | ⭐ 3,757 | 2025-11-17 |
+| 151 | [autokey](https://github.com/autokey/autokey) | AutoKey, a desktop automation utility for Linux and X11. | ⭐ 3,750 | 2025-11-18 |
+| 152 | [microservices-demo](https://github.com/microservices-demo/microservices-demo) | Deployment scripts & config for Sock Shop | ⭐ 3,737 | 2025-11-16 |
+| 153 | [netflix-proxy](https://github.com/ab77/netflix-proxy) | Smart DNS proxy to watch Netflix | ⭐ 3,723 | 2025-11-14 |
+| 154 | [pants](https://github.com/pantsbuild/pants) | The Pants Build System | ⭐ 3,662 | 2025-11-19 |
+| 155 | [cartography](https://github.com/cartography-cncf/cartography) | Cartography is a Python tool that consolidates infrastructure assets and the relationships between them in an intuitive graph view powered by a Neo4j database. | ⭐ 3,627 | 2025-11-19 |
+| 156 | [FastDeploy](https://github.com/PaddlePaddle/FastDeploy) | High-performance Inference and Deployment Toolkit for LLMs and VLMs based on PaddlePaddle | ⭐ 3,580 | 2025-11-19 |
+| 157 | [OpsManage](https://github.com/welliamcao/OpsManage) | 自动化运维平台: 代码及应用部署CI/CD、资产管理CMDB、计划任务管理平台、SQL审核\|回滚、任务调度、站内WIKI | ⭐ 3,570 | 2025-11-18 |
+| 158 | [pyppeteer](https://github.com/miyakogi/pyppeteer) | Headless chrome/chromium automation library (unofficial port of puppeteer) | ⭐ 3,565 | 2025-11-18 |
+| 159 | [Streamer-Sales](https://github.com/PeterH0323/Streamer-Sales) | Streamer-Sales 销冠 —— 卖货主播 LLM 大模型🛒🎁，一个能够根据给定的商品特点从激发用户购买意愿角度出发进行商品解说的卖货主播大模型。🚀⭐内含详细的数据生成流程❗ 📦另外还集成了 LMDeploy 加速推理🚀、RAG检索增强生成 📚、TTS文字转语音🔊、数字人生成 🦸、 Agent 使用网络查询实时信息🌐、ASR 语音转文字🎙️、Vue 生态搭建前端🍍、FastAPI 搭建后端🗝️、Docker-compose 打包部署🐋 | ⭐ 3,550 | 2025-11-19 |
+| 160 | [awesome-devops](https://github.com/wmariuss/awesome-devops) | A curated list of awesome DevOps platforms, tools, practices and resources | ⭐ 3,529 | 2025-11-19 |
+| 161 | [astron-rpa](https://github.com/iflytek/astron-rpa) | Agent-ready RPA suite with out-of-the-box automation tools. Built for individuals and enterprises. | ⭐ 3,528 | 2025-11-19 |
+| 162 | [Gerapy](https://github.com/Gerapy/Gerapy) | Distributed Crawler Management Framework Based on Scrapy, Scrapyd, Django and Vue.js | ⭐ 3,490 | 2025-11-12 |
+| 163 | [flocker](https://github.com/ClusterHQ/flocker) | Container data volume manager for your Dockerized application | ⭐ 3,396 | 2025-10-26 |
+| 164 | [adminset](https://github.com/guohongze/adminset) | 自动化运维平台：CMDB、CD、DevOps、资产管理、任务编排、持续交付、系统监控、运维管理、配置管理 | ⭐ 3,388 | 2025-11-14 |
+| 165 | [cloudgoat](https://github.com/RhinoSecurityLabs/cloudgoat) | CloudGoat is Rhino Security Labs' "Vulnerable by Design" AWS deployment tool | ⭐ 3,382 | 2025-11-19 |
+| 166 | [catalyst](https://github.com/catalyst-team/catalyst) | Accelerated deep learning R&D | ⭐ 3,364 | 2025-11-12 |
+| 167 | [doit](https://github.com/pydoit/doit) | CLI task management & automation tool | ⭐ 1,986 | 2025-11-18 |
+| 168 | [UltraRAG](https://github.com/OpenBMB/UltraRAG) | UltraRAG v2: Less Code, Lower Barrier, Faster Deployment! MCP-based low-code RAG framework, enabling researchers to build complex pipelines to creative innovation. | ⭐ 1,981 | 2025-11-19 |
+| 169 | [powerfulseal](https://github.com/powerfulseal/powerfulseal) | A powerful testing tool for Kubernetes clusters. | ⭐ 1,974 | 2025-11-18 |
+| 170 | [chaostoolkit](https://github.com/chaostoolkit/chaostoolkit) | Chaos Engineering Toolkit & Orchestration for Developers | ⭐ 1,972 | 2025-11-15 |
+| 171 | [ara](https://github.com/ansible-community/ara) | ARA Records Ansible and makes it easier to understand and troubleshoot. | ⭐ 1,971 | 2025-11-16 |
+| 172 | [elyra](https://github.com/elyra-ai/elyra) | Elyra extends JupyterLab with an AI centric approach. | ⭐ 1,971 | 2025-11-19 |
+| 173 | [developer-roadmap](https://github.com/DasyDong/developer-roadmap) | developer-roadmap | ⭐ 1,970 | 2025-11-07 |
+| 174 | [production-stack](https://github.com/vllm-project/production-stack) | vLLM’s reference system for K8S-native cluster-wide deployment with community-driven performance optimization | ⭐ 1,961 | 2025-11-19 |
+| 175 | [dstack](https://github.com/dstackai/dstack) | dstack is an open-source control plane for running development, training, and inference jobs on GPUs—across hyperscalers, neoclouds, or on-prem. | ⭐ 1,958 | 2025-11-19 |
+| 176 | [EvalAI](https://github.com/Cloud-CV/EvalAI) | :cloud: :rocket: :bar_chart: :chart_with_upwards_trend: Evaluating state of the art in AI | ⭐ 1,954 | 2025-11-18 |
+| 177 | [RSS-to-Telegram-Bot](https://github.com/Rongronggg9/RSS-to-Telegram-Bot) | A Telegram RSS bot that cares about your reading experience | ⭐ 1,941 | 2025-11-18 |
+| 178 | [once-for-all](https://github.com/mit-han-lab/once-for-all) | [ICLR 2020] Once for All: Train One Network and Specialize it for Efficient Deployment | ⭐ 1,938 | 2025-11-17 |
+| 179 | [photonix](https://github.com/photonixapp/photonix) | A modern, web-based photo management server. Run it on your home server and it will let you find the right photo from your collection on any device. Smart filtering is made possible by object recognition, face recognition, location awareness, color analysis and other ML algorithms. | ⭐ 1,925 | 2025-11-17 |
+| 180 | [helm-charts](https://github.com/elastic/helm-charts) | You know, for Kubernetes | ⭐ 1,912 | 2025-11-14 |
+| 181 | [Flexget](https://github.com/Flexget/Flexget) | The official FlexGet repository | ⭐ 1,901 | 2025-11-18 |
+| 182 | [pybuilder](https://github.com/pybuilder/pybuilder) | Software build automation tool for Python. | ⭐ 1,901 | 2025-11-16 |
+| 183 | [mist-ce](https://github.com/mistio/mist-ce) | Mist is an open source, multicloud management platform | ⭐ 1,900 | 2025-11-18 |
+| 184 | [diffgram](https://github.com/diffgram/diffgram) | The AI Datastore for Schemas, BLOBs, and Predictions. Use with your apps or integrate built-in Human Supervision, Data Workflow, and UI Catalog to get the most value out of your AI Data. | ⭐ 1,896 | 2025-11-11 |
+| 185 | [kapitan](https://github.com/kapicorp/kapitan) | Generic templated configuration management for Kubernetes, Terraform and other things | ⭐ 1,884 | 2025-11-05 |
 
 </details>
 
@@ -2389,12 +3014,12 @@ This repository contains a carefully curated list of the most popular and influe
 | 10 | [interview_internal_reference](https://github.com/0voice/interview_internal_reference) | 2025年最新总结，阿里，腾讯，百度，美团，头条等技术面试题目，以及答案，专家出题人分析汇总。 | ⭐ 37,058 | 2025-11-19 |
 
 <details>
-<summary>Show 119 more Networking repositories...</summary>
+<summary>Show 172 more Networking repositories...</summary>
 
 | # | Repository | Description | Stars | Last Update |
 |---|------------|-------------|-------|-------------|
 | 11 | [cli](https://github.com/httpie/cli) | 🥧 HTTPie CLI  — modern, user-friendly command-line HTTP client for the API era. JSON support, colors, sessions, downloads, plugins & more. | ⭐ 37,042 | 2025-11-19 |
-| 12 | [qlib](https://github.com/microsoft/qlib) | Qlib is an AI-oriented Quant investment platform that aims to use AI tech to empower Quant Research, from exploring ideas to implementing productions. Qlib supports diverse ML modeling paradigms, including supervised learning, market dynamics modeling, and RL, and is now equipped with https://github.com/microsoft/RD-Agent to automate R&D process. | ⭐ 33,846 | 2025-11-19 |
+| 12 | [qlib](https://github.com/microsoft/qlib) | Qlib is an AI-oriented Quant investment platform that aims to use AI tech to empower Quant Research, from exploring ideas to implementing productions. Qlib supports diverse ML modeling paradigms, including supervised learning, market dynamics modeling, and RL, and is now equipped with https://git... | ⭐ 33,846 | 2025-11-19 |
 | 13 | [certbot](https://github.com/certbot/certbot) | Certbot is EFF's tool to obtain certs from Let's Encrypt and (optionally) auto-enable HTTPS on your server.  It can also act as a client for any other CA that uses the ACME protocol. | ⭐ 32,615 | 2025-11-19 |
 | 14 | [locust](https://github.com/locustio/locust) | Write scalable load tests in plain Python 🚗💨 | ⭐ 27,093 | 2025-11-19 |
 | 15 | [MiniGPT-4](https://github.com/Vision-CAIR/MiniGPT-4) | Open-sourced codes for MiniGPT-4 and MiniGPT-v2 (https://minigpt-4.github.io, https://minigpt-v2.github.io/) | ⭐ 25,753 | 2025-11-19 |
@@ -2434,7 +3059,7 @@ This repository contains a carefully curated list of the most popular and influe
 | 49 | [neural-doodle](https://github.com/alexjc/neural-doodle) | Turn your two-bit doodles into fine artworks with deep neural networks, generate seamless textures from photos, transfer style from one image to another, perform example-based upscaling, but wait... there's more! (An implementation of Semantic Style Transfer.) | ⭐ 9,882 | 2025-11-17 |
 | 50 | [falcon](https://github.com/falconry/falcon) | The no-magic web API and microservices framework for Python developers, with a focus on reliability and performance at scale. | ⭐ 9,758 | 2025-11-16 |
 | 51 | [wait-for-it](https://github.com/vishnubob/wait-for-it) | Pure bash script to test and wait on the availability of a TCP host and port | ⭐ 9,752 | 2025-11-17 |
-| 52 | [RD-Agent](https://github.com/microsoft/RD-Agent) | Research and development (R&D) is crucial for the enhancement of industrial productivity, especially in the AI era, where the core aspects of R&D are mainly focused on data and models. We are committed to automating these high-value generic R&D processes through R&D-Agent, which lets AI drive data-driven AI. 🔗https://aka.ms/RD-Agent-Tech-Report | ⭐ 9,501 | 2025-11-19 |
+| 52 | [RD-Agent](https://github.com/microsoft/RD-Agent) | Research and development (R&D) is crucial for the enhancement of industrial productivity, especially in the AI era, where the core aspects of R&D are mainly focused on data and models. We are committed to automating these high-value generic R&D processes through R&D-Agent, which lets AI drive dat... | ⭐ 9,501 | 2025-11-19 |
 | 53 | [AI-Trader](https://github.com/HKUDS/AI-Trader) | "AI-Trader: Can AI Beat the Market?" Live Trading Bench: https://ai4trade.ai | ⭐ 9,489 | 2025-11-19 |
 | 54 | [Keras-GAN](https://github.com/eriklindernoren/Keras-GAN) | Keras implementations of Generative Adversarial Networks. | ⭐ 9,239 | 2025-11-17 |
 | 55 | [http-prompt](https://github.com/httpie/http-prompt) | An interactive command-line HTTP and API testing client built on top of HTTPie featuring autocomplete, syntax highlighting, and more. https://twitter.com/httpie | ⭐ 9,079 | 2025-11-15 |
@@ -2461,7 +3086,7 @@ This repository contains a carefully curated list of the most popular and influe
 | 76 | [onionshare](https://github.com/onionshare/onionshare) | Securely and anonymously share files, host websites, and chat with friends using the Tor network | ⭐ 6,748 | 2025-11-19 |
 | 77 | [fun-rec](https://github.com/datawhalechina/fun-rec) | 推荐系统入门教程，在线阅读地址：https://datawhalechina.github.io/fun-rec/ | ⭐ 6,458 | 2025-11-19 |
 | 78 | [boto](https://github.com/boto/boto) | For the latest version of boto, see https://github.com/boto/boto3 -- Python interface to Amazon Web Services | ⭐ 6,442 | 2025-11-13 |
-| 79 | [st2](https://github.com/StackStorm/st2) | StackStorm (aka "IFTTT for Ops") is event-driven automation for auto-remediation, incident responses, troubleshooting, deployments, and more for DevOps and SREs. Includes rules engine, workflow, 160 integration packs with 6000+ actions (see https://exchange.stackstorm.org) and ChatOps. Installer at https://docs.stackstorm.com/install/index.html | ⭐ 6,372 | 2025-11-19 |
+| 79 | [st2](https://github.com/StackStorm/st2) | StackStorm (aka "IFTTT for Ops") is event-driven automation for auto-remediation, incident responses, troubleshooting, deployments, and more for DevOps and SREs. Includes rules engine, workflow, 160 integration packs with 6000+ actions (see https://exchange.stackstorm.org) and ChatOps. Installer ... | ⭐ 6,372 | 2025-11-19 |
 | 80 | [httpstat](https://github.com/reorx/httpstat) | curl statistics made simple | ⭐ 6,166 | 2025-11-19 |
 | 81 | [UGATIT](https://github.com/taki0112/UGATIT) | Official Tensorflow implementation of U-GAT-IT: Unsupervised Generative Attentional Networks with Adaptive Layer-Instance Normalization for Image-to-Image Translation (ICLR 2020) | ⭐ 6,148 | 2025-11-16 |
 | 82 | [ProxyPool](https://github.com/Python3WebSpider/ProxyPool) | An Efficient ProxyPool with Getter, Tester and Server | ⭐ 6,124 | 2025-11-18 |
@@ -2486,7 +3111,7 @@ This repository contains a carefully curated list of the most popular and influe
 | 101 | [azure-sdk-for-python](https://github.com/Azure/azure-sdk-for-python) | This repository is for active development of the Azure SDK for Python. For consumers of the SDK we recommend visiting our public developer docs at https://learn.microsoft.com/python/azure/ or our versioned developer docs at https://azure.github.io/azure-sdk-for-python.  | ⭐ 5,399 | 2025-11-19 |
 | 102 | [pygcn](https://github.com/tkipf/pygcn) | Graph Convolutional Networks in PyTorch | ⭐ 5,381 | 2025-11-16 |
 | 103 | [osmnx](https://github.com/gboeing/osmnx) | Download, model, analyze, and visualize street networks and other geospatial features from OpenStreetMap. | ⭐ 5,316 | 2025-11-18 |
-| 104 | [Bjorn](https://github.com/infinition/Bjorn) | Bjorn is a powerful network scanning and offensive security tool for the Raspberry Pi with a 2.13-inch e-Paper HAT. It discovers network targets, identifies open ports, exposed services, and potential vulnerabilities. Bjorn can perform brute force attacks, file stealing, host zombification, and supports custom attack scripts. | ⭐ 5,257 | 2025-11-19 |
+| 104 | [Bjorn](https://github.com/infinition/Bjorn) | Bjorn is a powerful network scanning and offensive security tool for the Raspberry Pi with a 2.13-inch e-Paper HAT. It discovers network targets, identifies open ports, exposed services, and potential vulnerabilities. Bjorn can perform brute force attacks, file stealing, host zombification, and s... | ⭐ 5,257 | 2025-11-19 |
 | 105 | [qd](https://github.com/qd-today/qd) | QD [v20240210] —— HTTP请求定时任务自动执行框架 base on HAR Editor and Tornado Server | ⭐ 5,249 | 2025-11-19 |
 | 106 | [snscrape](https://github.com/JustAnotherArchivist/snscrape) | A social networking service scraper in Python | ⭐ 5,181 | 2025-11-18 |
 | 107 | [Computer-Networking-A-Top-Down-Approach-NOTES](https://github.com/moranzcw/Computer-Networking-A-Top-Down-Approach-NOTES) | 《计算机网络－自顶向下方法(原书第6版)》编程作业，Wireshark实验文档的翻译和解答。 | ⭐ 5,177 | 2025-11-18 |
@@ -2512,140 +3137,59 @@ This repository contains a carefully curated list of the most popular and influe
 | 127 | [kinto](https://github.com/Kinto/kinto) | A generic JSON document store with sharing and synchronisation capabilities. | ⭐ 4,390 | 2025-11-18 |
 | 128 | [Person_reID_baseline_pytorch](https://github.com/layumi/Person_reID_baseline_pytorch) | :bouncing_ball_person: Pytorch ReID: A tiny, friendly, strong pytorch implement of person re-id / vehicle re-id baseline. Tutorial 👉https://github.com/layumi/Person_reID_baseline_pytorch/tree/master/tutorial | ⭐ 4,361 | 2025-11-18 |
 | 129 | [deep-daze](https://github.com/lucidrains/deep-daze) | Simple command line tool for text to image generation using OpenAI's CLIP and Siren (Implicit neural representation network). Technique was originally created by https://twitter.com/advadnoun | ⭐ 4,341 | 2025-11-17 |
-
-</details>
-
-
-## API Development
-
-| # | Repository | Description | Stars | Last Update |
-|---|------------|-------------|-------|-------------|
-| 1 | [public-apis](https://github.com/public-apis/public-apis) | A collective list of free APIs | ⭐ 379,388 | 2025-11-19 |
-| 2 | [ComfyUI](https://github.com/comfyanonymous/ComfyUI) | The most powerful and modular diffusion model GUI, api and backend with a graph/nodes interface. | ⭐ 93,958 | 2025-11-19 |
-| 3 | [fastapi](https://github.com/fastapi/fastapi) | FastAPI framework, high performance, easy to learn, fast to code, ready for production | ⭐ 92,062 | 2025-11-19 |
-| 4 | [funNLP](https://github.com/fighting41love/funNLP) | 中英文敏感词、语言检测、中外手机/电话归属地/运营商查询、名字推断性别、手机号抽取、身份证抽取、邮箱抽取、中日文人名库、中文缩写库、拆字词典、词汇情感值、停用词、反动词表、暴恐词表、繁简体转换、... | ⭐ 77,313 | 2025-11-19 |
-| 5 | [scrapy](https://github.com/scrapy/scrapy) | Scrapy, a fast high-level web crawling & scraping framework for Python. | ⭐ 58,973 | 2025-11-19 |
-| 6 | [face_recognition](https://github.com/ageitgey/face_recognition) | The world's simplest facial recognition api for Python and the command line | ⭐ 55,771 | 2025-11-19 |
-| 7 | [quivr](https://github.com/QuivrHQ/quivr) | Opiniated RAG for integrating GenAI in your apps 🧠   Focus on your product rather than the RAG. E... | ⭐ 38,624 | 2025-11-19 |
-| 8 | [cli](https://github.com/httpie/cli) | 🥧 HTTPie CLI  — modern, user-friendly command-line HTTP client for the API era. JSON support, col... | ⭐ 37,042 | 2025-11-19 |
-| 9 | [GPT_API_free](https://github.com/chatanywhere/GPT_API_free) | Free ChatGPT&DeepSeek API Key，免费ChatGPT&DeepSeek API。免费接入DeepSeek API和GPT4 API，支持 gpt \| deepseek... | ⭐ 34,445 | 2025-11-19 |
-| 10 | [textual](https://github.com/Textualize/textual) | The lean application framework for Python.  Build sophisticated user interfaces with a simple Pyt... | ⭐ 32,299 | 2025-11-19 |
-
-<details>
-<summary>Show 110 more API Development repositories...</summary>
-
-| # | Repository | Description | Stars | Last Update |
-|---|------------|-------------|-------|-------------|
-| 11 | [litellm](https://github.com/BerriAI/litellm) | Python SDK, Proxy Server (AI Gateway) to call 100+ LLM APIs in OpenAI (or native) format, with cost tracking, guardrails, loadbalancing and logging. [Bedrock, Azure, OpenAI, VertexAI, Cohere, Anthropic, Sagemaker, HuggingFace, VLLM, NVIDIA NIM] | ⭐ 31,289 | 2025-11-19 |
-| 12 | [django-rest-framework](https://github.com/encode/django-rest-framework) | Web APIs for Django. 🎸 | ⭐ 29,672 | 2025-11-19 |
-| 13 | [openai-python](https://github.com/openai/openai-python) | The official Python library for the OpenAI API | ⭐ 29,324 | 2025-11-19 |
-| 14 | [linkedin-skill-assessments-quizzes](https://github.com/Ebazhanov/linkedin-skill-assessments-quizzes) | Full reference of LinkedIn answers 2024 for skill assessments (aws-lambda, rest-api, javascript, react, git, html, jquery, mongodb, java, Go, python, machine-learning, power-point) linkedin excel test lösungen, linkedin machine learning test LinkedIn test questions and answers  | ⭐ 28,665 | 2025-11-18 |
-| 15 | [ChatGPT](https://github.com/acheong08/ChatGPT) | Reverse engineered ChatGPT API | ⭐ 28,023 | 2025-11-17 |
-| 16 | [ItChat](https://github.com/littlecodersh/ItChat) | A complete and graceful API for Wechat. 微信个人号接口、微信机器人及命令行微信，三十行即可自定义个人号机器人。 | ⭐ 26,603 | 2025-11-19 |
-| 17 | [mihomo](https://github.com/MetaCubeX/mihomo) | A simple Python Pydantic model for Honkai: Star Rail parsed data from the Mihomo API. | ⭐ 24,414 | 2025-11-19 |
-| 18 | [agenticSeek](https://github.com/Fosowl/agenticSeek) | Fully Local Manus AI. No APIs, No $200 monthly bills. Enjoy an autonomous agent that thinks, browses the web, and code for the sole cost of electricity. 🔔 Official updates only via twitter @Martin993886460 (Beware of fake account) | ⭐ 23,700 | 2025-11-19 |
-| 19 | [saleor](https://github.com/saleor/saleor) | Saleor Core: the high performance, composable, headless commerce API. | ⭐ 22,306 | 2025-11-19 |
-| 20 | [iptv-api](https://github.com/Guovin/iptv-api) | 📺IPTV直播源自动更新平台『🤖全自动采集、筛选、测速、生成流程🚀』：每日更新两次，提供免费结果订阅，输入播放器即可观看；频道自定义；个性化配置；订阅源/组播源/酒店源/本地源；IPv4/IPv6；接口验效；推流；工作流、Docker、命令行、GUI多端部署 \| IPTV live streaming source automatic update platform | ⭐ 20,079 | 2025-11-19 |
-| 21 | [airbyte](https://github.com/airbytehq/airbyte) | The leading data integration platform for ETL / ELT data pipelines from APIs, databases & files to data warehouses, data lakes & data lakehouses. Both self-hosted and Cloud-hosted. | ⭐ 20,057 | 2025-11-19 |
-| 22 | [yfinance](https://github.com/ranaroussi/yfinance) | Download market data from Yahoo! Finance's API | ⭐ 19,894 | 2025-11-19 |
-| 23 | [skyvern](https://github.com/Skyvern-AI/skyvern) | Automate browser based workflows with AI | ⭐ 18,378 | 2025-11-19 |
-| 24 | [DocsGPT](https://github.com/arc53/DocsGPT) | Private AI platform for agents, assistants and enterprise search. Built-in Agent Builder, Deep research, Document analysis, Multi-model support, and API connectivity for agents. | ⭐ 17,378 | 2025-11-19 |
-| 25 | [twint](https://github.com/twintproject/twint) | An advanced Twitter scraping & OSINT tool written in Python that doesn't use Twitter's API, allowing you to scrape a user's followers, following, Tweets and more while evading most API limitations. | ⭐ 16,275 | 2025-11-19 |
-| 26 | [discord.py](https://github.com/Rapptz/discord.py) | An API wrapper for Discord written in Python. | ⭐ 15,789 | 2025-11-19 |
-| 27 | [ChuanhuChatGPT](https://github.com/GaiZhenbiao/ChuanhuChatGPT) | GUI for ChatGPT API and many LLMs. Supports agents, file-based QA, GPT finetuning and query with web search. All with a neat UI. | ⭐ 15,422 | 2025-11-19 |
-| 28 | [awx](https://github.com/ansible/awx) | AWX provides a web-based user interface, REST API, and task engine built on top of Ansible. It is one of the upstream projects for Red Hat Ansible Automation Platform. | ⭐ 15,054 | 2025-11-18 |
-| 29 | [Douyin_TikTok_Download_API](https://github.com/Evil0ctal/Douyin_TikTok_Download_API) | 🚀「Douyin_TikTok_Download_API」是一个开箱即用的高性能异步抖音、快手、TikTok、Bilibili数据爬取工具，支持API调用，在线批量解析及下载。 | ⭐ 14,965 | 2025-11-19 |
-| 30 | [wxpy](https://github.com/youfou/wxpy) | 微信机器人 / 可能是最优雅的微信个人号 API ✨✨ | ⭐ 14,284 | 2025-11-18 |
-| 31 | [httpbin](https://github.com/postmanlabs/httpbin) | HTTP Request & Response Service, written in Python + Flask. | ⭐ 13,388 | 2025-11-19 |
-| 32 | [LibreTranslate](https://github.com/LibreTranslate/LibreTranslate) | Free and Open Source Machine Translation API. Self-hosted, offline capable and easy to setup. | ⭐ 13,104 | 2025-11-19 |
-| 33 | [pytube](https://github.com/pytube/pytube) | A lightweight, dependency-free Python library (and command-line utility) for downloading YouTube Videos. | ⭐ 13,007 | 2025-11-19 |
-| 34 | [gorilla](https://github.com/ShishirPatil/gorilla) | Gorilla: Training and Evaluating LLMs for Function Calls (Tool Calls) | ⭐ 12,559 | 2025-11-19 |
-| 35 | [TikTokDownloader](https://github.com/JoeanAmier/TikTokDownloader) | TikTok 发布/喜欢/合辑/直播/视频/图集/音乐；抖音发布/喜欢/收藏/收藏夹/视频/图集/实况/直播/音乐/合集/评论/账号/搜索/热榜数据采集工具/下载工具 | ⭐ 12,344 | 2025-11-18 |
-| 36 | [Fay](https://github.com/xszyou/Fay) | fay是一个帮助数字人（2.5d、3d、移动、pc、网页）或大语言模型（openai兼容、deepseek）连通业务系统的mcp框架。 | ⭐ 12,075 | 2025-11-19 |
-| 37 | [OpenLLM](https://github.com/bentoml/OpenLLM) | Run any open-source LLMs, such as DeepSeek and Llama, as OpenAI compatible API endpoint in the cloud. | ⭐ 11,934 | 2025-11-19 |
-| 38 | [SeleniumBase](https://github.com/seleniumbase/SeleniumBase) | Python APIs for web automation, testing, and bypassing bot-detection with ease. | ⭐ 11,889 | 2025-11-18 |
-| 39 | [Telethon](https://github.com/LonamiWebs/Telethon) | Pure Python 3 MTProto API Telegram client library, for bots too! | ⭐ 11,509 | 2025-11-19 |
-| 40 | [FlareSolverr](https://github.com/FlareSolverr/FlareSolverr) | Proxy server to bypass Cloudflare protection | ⭐ 11,468 | 2025-11-19 |
-| 41 | [fastapi_mcp](https://github.com/tadata-org/fastapi_mcp) | Expose your FastAPI endpoints as Model Context Protocol (MCP) tools, with Auth! | ⭐ 11,085 | 2025-11-19 |
-| 42 | [posting](https://github.com/darrenburns/posting) | The modern API client that lives in your terminal. | ⭐ 10,753 | 2025-11-19 |
-| 43 | [Gymnasium](https://github.com/Farama-Foundation/Gymnasium) | An API standard for single-agent reinforcement learning environments, with popular reference environments and related utilities (formerly Gym) | ⭐ 10,669 | 2025-11-19 |
-| 44 | [mealie](https://github.com/mealie-recipes/mealie) | Mealie is a self hosted recipe manager and meal planner with a RestAPI backend and a reactive frontend application built in Vue for a pleasant user experience for the whole family. Easily add recipes into your database by providing the url and mealie will automatically import the relevant data or add a family recipe with the UI editor | ⭐ 10,588 | 2025-11-19 |
-| 45 | [falcon](https://github.com/falconry/falcon) | The no-magic web API and microservices framework for Python developers, with a focus on reliability and performance at scale. | ⭐ 9,758 | 2025-11-16 |
-| 46 | [tflearn](https://github.com/tflearn/tflearn) | Deep learning library featuring a higher-level API for TensorFlow. | ⭐ 9,619 | 2025-11-13 |
-| 47 | [portia](https://github.com/scrapinghub/portia) | Visual scraping for Scrapy | ⭐ 9,471 | 2025-11-13 |
-| 48 | [edge-tts](https://github.com/rany2/edge-tts) | Use Microsoft Edge's online text-to-speech service from Python WITHOUT needing Microsoft Edge or Windows or an API key | ⭐ 9,372 | 2025-11-19 |
-| 49 | [frappe](https://github.com/frappe/frappe) | Low code web framework for real world applications, in Python and Javascript | ⭐ 9,346 | 2025-11-19 |
-| 50 | [XHS-Downloader](https://github.com/JoeanAmier/XHS-Downloader) | 小红书（XiaoHongShu、RedNote）链接提取/作品采集工具：提取账号发布、收藏、点赞、专辑作品链接；提取搜索结果作品、用户链接；采集小红书作品信息；提取小红书作品下载地址；下载小红书无水印作品文件 | ⭐ 9,201 | 2025-11-19 |
-| 51 | [http-prompt](https://github.com/httpie/http-prompt) | An interactive command-line HTTP and API testing client built on top of HTTPie featuring autocomplete, syntax highlighting, and more. https://twitter.com/httpie | ⭐ 9,079 | 2025-11-15 |
-| 52 | [countries-states-cities-database](https://github.com/dr5hn/countries-states-cities-database) | 🌍 Discover our global repository of countries, states, and cities!  🏙️ Get comprehensive data in JSON, SQL, PSQL, SQLSERVER, MONGODB, SQLITE, XML, YAML, and CSV formats. Access ISO2, ISO3 codes, country code, capital, native language, timezones (for countries), and more. #countries #states #cities | ⭐ 8,967 | 2025-11-19 |
-| 53 | [speech_recognition](https://github.com/Uberi/speech_recognition) | Speech recognition module for Python, supporting several engines and APIs, online and offline. | ⭐ 8,902 | 2025-11-18 |
-| 54 | [pattern](https://github.com/clips/pattern) | Web mining module for Python, with tools for scraping, natural language processing, machine learning, network analysis and visualization. | ⭐ 8,844 | 2025-11-18 |
-| 55 | [WARP-Clash-API](https://github.com/vvbbnn00/WARP-Clash-API) | 该项目可以让你通过订阅的方式使用Cloudflare WARP+，自动获取流量。This project enables you to use Cloudflare WARP+ through subscription, automatically acquiring traffic. | ⭐ 8,782 | 2025-11-19 |
-| 56 | [inference](https://github.com/xorbitsai/inference) | Swap GPT for any LLM by changing a single line of code. Xinference lets you run open-source, speech, and multimodal models on cloud, on-prem, or your laptop — all through one unified, production-ready inference API. | ⭐ 8,755 | 2025-11-19 |
-| 57 | [django-ninja](https://github.com/vitalik/django-ninja) | 💨  Fast, Async-ready, Openapi, type hints based framework for building APIs | ⭐ 8,716 | 2025-11-18 |
-| 58 | [pyTelegramBotAPI](https://github.com/eternnoir/pyTelegramBotAPI) | Python Telegram bot api. | ⭐ 8,605 | 2025-11-19 |
-| 59 | [google-api-python-client](https://github.com/googleapis/google-api-python-client) | 🐍 The official Python client library for Google's discovery based APIs. | ⭐ 8,571 | 2025-11-18 |
-| 60 | [video-subtitle-remover](https://github.com/YaoFANGUK/video-subtitle-remover) | 基于AI的图片/视频硬字幕去除、文本水印去除，无损分辨率生成去字幕、去水印后的图片/视频文件。无需申请第三方API，本地实现。AI-based tool for removing hard-coded subtitles and text-like watermarks from videos or Pictures. | ⭐ 8,544 | 2025-11-19 |
-| 61 | [yewtube](https://github.com/mps-youtube/yewtube) | yewtube, forked from mps-youtube , is a Terminal based YouTube player and downloader. No Youtube API key required. | ⭐ 8,535 | 2025-11-18 |
-| 62 | [graphene](https://github.com/graphql-python/graphene) | GraphQL framework for Python | ⭐ 8,238 | 2025-11-17 |
-| 63 | [BentoML](https://github.com/bentoml/BentoML) | The easiest way to serve AI apps and models - Build Model Inference APIs, Job queues, LLM apps, Multi-model pipelines, and more! | ⭐ 8,212 | 2025-11-18 |
-| 64 | [Scrapling](https://github.com/D4Vinci/Scrapling) | 🕷️ An undetectable, powerful, flexible, high-performance Python library to make Web Scraping Easy and Effortless as it should be! | ⭐ 8,169 | 2025-11-19 |
-| 65 | [TikTokDownload](https://github.com/Johnserf-Seed/TikTokDownload) | 抖音去水印批量下载用户主页作品、喜欢、收藏、图文、音频 | ⭐ 8,165 | 2025-11-19 |
-| 66 | [video-subtitle-extractor](https://github.com/YaoFANGUK/video-subtitle-extractor) | 视频硬字幕提取，生成srt文件。无需申请第三方API，本地实现文本识别。基于深度学习的视频字幕提取框架，包含字幕区域检测、字幕内容提取。A GUI tool for extracting hard-coded subtitle (hardsub) from videos and generating srt files.  | ⭐ 8,064 | 2025-11-18 |
-| 67 | [EdgeGPT](https://github.com/acheong08/EdgeGPT) | Reverse engineered API of Microsoft's Bing Chat AI | ⭐ 7,969 | 2025-11-15 |
-| 68 | [litestar](https://github.com/litestar-org/litestar) | Light, flexible and extensible ASGI framework \| Built to scale | ⭐ 7,680 | 2025-11-19 |
-| 69 | [PyGithub](https://github.com/PyGithub/PyGithub) | Typed interactions with the GitHub API v3 | ⭐ 7,592 | 2025-11-18 |
-| 70 | [R2R](https://github.com/SciPhi-AI/R2R) | SoTA production-ready AI retrieval system. Agentic Retrieval-Augmented Generation (RAG) with a RESTful API. | ⭐ 7,460 | 2025-11-18 |
-| 71 | [gspread](https://github.com/burnash/gspread) | Google Sheets Python API | ⭐ 7,424 | 2025-11-17 |
-| 72 | [ChatTTS-ui](https://github.com/jianchang512/ChatTTS-ui) | 一个简单的本地网页界面，使用ChatTTS将文字合成为语音，同时支持对外提供API接口。A simple native web interface that uses ChatTTS to synthesize text into speech, along with support for external API interfaces. | ⭐ 7,416 | 2025-11-19 |
-| 73 | [WeixinBot](https://github.com/Urinx/WeixinBot) | 网页版微信API，包含终端版微信及微信机器人 | ⭐ 7,343 | 2025-11-18 |
-| 74 | [crawlee-python](https://github.com/apify/crawlee-python) | Crawlee—A web scraping and browser automation library for Python to build reliable crawlers. Extract data for AI, LLMs, RAG, or GPTs. Download HTML, PDF, JPG, PNG, and other files from websites. Works with BeautifulSoup, Playwright, and raw HTTP. Both headful and headless mode. With proxy rotation. | ⭐ 7,185 | 2025-11-19 |
-| 75 | [docker-py](https://github.com/docker/docker-py) | A Python library for the Docker Engine API | ⭐ 7,123 | 2025-11-18 |
-| 76 | [kaggle-api](https://github.com/Kaggle/kaggle-api) | Official Kaggle API | ⭐ 6,978 | 2025-11-19 |
-| 77 | [python-binance](https://github.com/sammchardy/python-binance) | Binance Exchange API python implementation for automated trading | ⭐ 6,971 | 2025-11-18 |
-| 78 | [flask-restful](https://github.com/flask-restful/flask-restful) | Simple framework for creating REST APIs | ⭐ 6,928 | 2025-11-15 |
-| 79 | [hug](https://github.com/hugapi/hug) | Embrace the APIs of the future. Hug aims to make developing APIs as simple as possible, but no simpler. | ⭐ 6,905 | 2025-11-08 |
-| 80 | [eve](https://github.com/pyeve/eve) | REST API framework designed for human beings | ⭐ 6,736 | 2025-11-13 |
-| 81 | [free-llm-api-resources](https://github.com/cheahjs/free-llm-api-resources) | A list of free LLM inference resources accessible via API. | ⭐ 6,621 | 2025-11-19 |
-| 82 | [mesop](https://github.com/mesop-dev/mesop) | Rapidly build AI apps in Python | ⭐ 6,481 | 2025-11-19 |
-| 83 | [youtube-transcript-api](https://github.com/jdepoix/youtube-transcript-api) | This is a python API which allows you to get the transcript/subtitles for a given YouTube video. It also works for automatically generated subtitles and it does not require an API key nor a headless browser, like other selenium based solutions do! | ⭐ 6,463 | 2025-11-19 |
-| 84 | [awesome-chatgpt-api](https://github.com/reorx/awesome-chatgpt-api) | Curated list of apps and tools that not only use the new ChatGPT API, but also allow users to configure their own API keys, enabling free and on-demand usage of their own quota. | ⭐ 6,273 | 2025-11-17 |
-| 85 | [unstract](https://github.com/Zipstack/unstract) | No-code LLM Platform to launch APIs and ETL Pipelines to structure unstructured documents | ⭐ 5,950 | 2025-11-19 |
-| 86 | [TikTok-Api](https://github.com/davidteather/TikTok-Api) | The Unofficial TikTok API Wrapper In Python | ⭐ 5,894 | 2025-11-18 |
-| 87 | [fastapi-users](https://github.com/fastapi-users/fastapi-users) | Ready-to-use and customizable users management for FastAPI | ⭐ 5,719 | 2025-11-18 |
-| 88 | [Marzban](https://github.com/Gozargah/Marzban) | Unified GUI Censorship Resistant Solution Powered by Xray | ⭐ 5,700 | 2025-11-19 |
-| 89 | [mininet](https://github.com/mininet/mininet) | Emulator for rapid prototyping of Software Defined Networks | ⭐ 5,693 | 2025-11-18 |
-| 90 | [freegpt-webui](https://github.com/ramon-victor/freegpt-webui) | GPT 3.5/4 with a Chat Web UI. No API key required. | ⭐ 5,676 | 2025-11-17 |
-| 91 | [instagrapi](https://github.com/subzeroid/instagrapi) | 🔥 The fastest and powerful Python library for Instagram Private API 2026 with HikerAPI SaaS | ⭐ 5,657 | 2025-11-19 |
-| 92 | [apistar](https://github.com/encode/apistar) | The Web API toolkit. 🛠 | ⭐ 5,560 | 2025-11-03 |
-| 93 | [chatgpt_telegram_bot](https://github.com/father-bot/chatgpt_telegram_bot) | 💬 Telegram bot with ChatGPT, Python-based, using OpenAI's API. | ⭐ 5,480 | 2025-11-17 |
-| 94 | [klavis](https://github.com/Klavis-AI/klavis) | Klavis AI (YC X25):  MCP integration platforms that let AI agents use tools reliably at any scale | ⭐ 5,463 | 2025-11-18 |
-| 95 | [aiogram](https://github.com/aiogram/aiogram) | aiogram is a modern and fully asynchronous framework for Telegram Bot API written in Python using asyncio | ⭐ 5,429 | 2025-11-18 |
-| 96 | [spotipy](https://github.com/spotipy-dev/spotipy) | A light weight Python library for the Spotify Web API | ⭐ 5,331 | 2025-11-19 |
-| 97 | [RapidOCR](https://github.com/RapidAI/RapidOCR) | 📄 Awesome OCR multiple programing languages toolkits based on ONNXRuntime, OpenVINO, PaddlePaddle and PyTorch. | ⭐ 5,275 | 2025-11-19 |
-| 98 | [Bard-API](https://github.com/dsdanielpark/Bard-API) | The unofficial python package that returns response of Google Bard through cookie value. | ⭐ 5,235 | 2025-11-11 |
-| 99 | [sapiens](https://github.com/facebookresearch/sapiens) | High-resolution models for human tasks. | ⭐ 5,211 | 2025-11-18 |
-| 100 | [grr](https://github.com/google/grr) | GRR Rapid Response: remote live forensics for incident response | ⭐ 4,996 | 2025-11-18 |
-| 101 | [AutoGPTQ](https://github.com/AutoGPTQ/AutoGPTQ) | An easy-to-use LLMs quantization package with user-friendly apis, based on GPTQ algorithm. | ⭐ 4,989 | 2025-11-16 |
-| 102 | [cf2dns](https://github.com/ddgth/cf2dns) | 筛选出优质的Cloudflare IP，并使用域名服务商提供的API解析到不同线路以达到网站加速的效果,新增假墙防御方式 | ⭐ 4,962 | 2025-11-19 |
-| 103 | [trafilatura](https://github.com/adbar/trafilatura) | Python & Command-line tool to gather text and metadata on the Web: Crawling, scraping, extraction, output as CSV, JSON, HTML, MD, TXT, XML | ⭐ 4,932 | 2025-11-19 |
-| 104 | [Flask-AppBuilder](https://github.com/dpgaspar/Flask-AppBuilder) | Simple and rapid application development framework, built on top of Flask. includes detailed security, auto CRUD generation for your models, google charts and much more. Demo (login with guest/welcome) - http://flaskappbuilder.pythonanywhere.com/ | ⭐ 4,924 | 2025-11-19 |
-| 105 | [ckan](https://github.com/ckan/ckan) | CKAN is an open-source DMS (data management system) for powering data hubs and data portals. CKAN makes it easy to publish, share and use data. It powers catalog.data.gov, open.canada.ca/data, data.humdata.org among many other sites. | ⭐ 4,885 | 2025-11-18 |
-| 106 | [pokeapi](https://github.com/PokeAPI/pokeapi) | The Pokémon API | ⭐ 4,876 | 2025-11-19 |
-| 107 | [google-maps-services-python](https://github.com/googlemaps/google-maps-services-python) | Python client library for Google Maps API Web Services | ⭐ 4,857 | 2025-11-19 |
-| 108 | [igbot](https://github.com/ohld/igbot) | 🐙 Free scripts, bots and Python API wrapper. Get free followers with our auto like, auto follow and other scripts! | ⭐ 4,822 | 2025-11-18 |
-| 109 | [Cirq](https://github.com/quantumlib/Cirq) | Python framework for creating, editing, and invoking Noisy Intermediate-Scale Quantum (NISQ) circuits. | ⭐ 4,770 | 2025-11-18 |
-| 110 | [JMComic-Crawler-Python](https://github.com/hect0x7/JMComic-Crawler-Python) | Python API for JMComic \| 提供Python API访问禁漫天堂，同时支持网页端和移动端 \| 禁漫天堂GitHub Actions下载器🚀 | ⭐ 4,745 | 2025-11-19 |
-| 111 | [aci](https://github.com/aipotheosis-labs/aci) | ACI.dev is the open source tool-calling platform that hooks up 600+ tools into any agentic IDE or custom AI agent through direct function calling or a unified MCP server. The birthplace of VibeOps. | ⭐ 4,673 | 2025-11-18 |
-| 112 | [alpha_vantage](https://github.com/RomelTorres/alpha_vantage) | A python wrapper for Alpha Vantage API for financial data. | ⭐ 4,662 | 2025-11-18 |
-| 113 | [pyrogram](https://github.com/pyrogram/pyrogram) | Elegant, modern and asynchronous Telegram MTProto API framework in Python for users and bots | ⭐ 4,582 | 2025-11-18 |
-| 114 | [connexion](https://github.com/spec-first/connexion) | Connexion is a modern Python web framework that makes spec-first and api-first development easy. | ⭐ 4,572 | 2025-11-18 |
-| 115 | [Integuru](https://github.com/Integuru-AI/Integuru) | The first AI agent that builds permissionless integrations through reverse engineering platforms' internal APIs. | ⭐ 4,497 | 2025-11-17 |
-| 116 | [emissary](https://github.com/emissary-ingress/emissary) | open source Kubernetes-native API gateway for microservices built on the Envoy Proxy | ⭐ 4,481 | 2025-11-19 |
-| 117 | [strawberry](https://github.com/strawberry-graphql/strawberry) | A GraphQL library for Python that leverages type annotations 🍓 | ⭐ 4,468 | 2025-11-19 |
-| 118 | [kinto](https://github.com/Kinto/kinto) | A generic JSON document store with sharing and synchronisation capabilities. | ⭐ 4,390 | 2025-11-18 |
-| 119 | [notion-py](https://github.com/jamalex/notion-py) | Unofficial Python API client for Notion.so | ⭐ 4,379 | 2025-11-16 |
-| 120 | [graphene-django](https://github.com/graphql-python/graphene-django) | Build powerful, efficient, and flexible GraphQL APIs with seamless Django integration. | ⭐ 4,376 | 2025-11-17 |
+| 130 | [augmented-traffic-control](https://github.com/facebookarchive/augmented-traffic-control) | Augmented Traffic Control: A tool to simulate network conditions | ⭐ 4,325 | 2025-11-14 |
+| 131 | [python-socketio](https://github.com/miguelgrinberg/python-socketio) | Python Socket.IO server and client | ⭐ 4,281 | 2025-11-18 |
+| 132 | [Villain](https://github.com/t3l3machus/Villain) | Villain is a high level stage 0/1 C2 framework that can handle multiple reverse TCP & HoaxShell-based shells, enhance their functionality with additional features (commands, utilities) and share them among connected sibling servers (Villain instances running on different machines). | ⭐ 4,265 | 2025-11-14 |
+| 133 | [websockify](https://github.com/novnc/websockify) | Websockify is a WebSocket to TCP proxy/bridge. This allows a browser to connect  to any application/server/service. | ⭐ 4,249 | 2025-11-18 |
+| 134 | [splash](https://github.com/scrapinghub/splash) | Lightweight, scriptable browser as a service with an HTTP API | ⭐ 4,194 | 2025-11-17 |
+| 135 | [Deformable-ConvNets](https://github.com/msracver/Deformable-ConvNets) | Deformable Convolutional Networks | ⭐ 4,100 | 2025-11-18 |
+| 136 | [ProxyBroker](https://github.com/constverum/ProxyBroker) | Proxy [Finder \| Checker \| Server]. HTTP(S) & SOCKS :performing_arts: | ⭐ 4,069 | 2025-11-18 |
+| 137 | [adversarial](https://github.com/goodfeli/adversarial) | Code and hyperparameters for the paper "Generative Adversarial Networks" | ⭐ 4,037 | 2025-11-17 |
+| 138 | [iGAN](https://github.com/junyanz/iGAN) | Interactive Image Generation via Generative Adversarial Networks | ⭐ 4,006 | 2025-11-15 |
+| 139 | [netmiko](https://github.com/ktbyers/netmiko) | Multi-vendor library to simplify Paramiko SSH connections to network devices | ⭐ 3,991 | 2025-11-16 |
+| 140 | [darts](https://github.com/quark0/darts) | Differentiable architecture search for convolutional and recurrent networks | ⭐ 3,984 | 2025-11-18 |
+| 141 | [FedML](https://github.com/FedML-AI/FedML) | FEDML - The unified and scalable ML library for large-scale distributed training, model serving, and federated learning. FEDML Launch, a cross-cloud scheduler, further enables running any AI jobs on any GPU cloud or on-premise cluster. Built on this library, TensorOpera AI (https://TensorOpera.ai... | ⭐ 3,974 | 2025-11-17 |
+| 142 | [urllib3](https://github.com/urllib3/urllib3) | urllib3 is a user-friendly HTTP client library for Python | ⭐ 3,963 | 2025-11-14 |
+| 143 | [deep-voice-conversion](https://github.com/andabi/deep-voice-conversion) | Deep neural networks for voice conversion (voice style transfer) in Tensorflow | ⭐ 3,938 | 2025-11-19 |
+| 144 | [cloudflare-ddns](https://github.com/timothymiller/cloudflare-ddns) | 🎉🌩️ Dynamic DNS (DDNS) service based on Cloudflare! Access your home network remotely via a custom domain name without a static IP! | ⭐ 3,908 | 2025-11-19 |
+| 145 | [Lasagne](https://github.com/Lasagne/Lasagne) | Lightweight library to build and train neural networks in Theano | ⭐ 3,865 | 2025-11-01 |
+| 146 | [SuperGluePretrainedNetwork](https://github.com/magicleap/SuperGluePretrainedNetwork) | SuperGlue: Learning Feature Matching with Graph Neural Networks (CVPR 2020, Oral) | ⭐ 3,860 | 2025-11-18 |
+| 147 | [ivre](https://github.com/ivre/ivre) | Network recon framework. Build your own, self-hosted and fully-controlled alternatives to Shodan / ZoomEye / Censys and GreyNoise, run your Passive DNS service, build your taylor-made EASM tool, collect and analyse network intelligence from your sensors, and much more! Uses Nmap, Masscan, Zeek, p... | ⭐ 3,847 | 2025-11-19 |
+| 148 | [ag2](https://github.com/ag2ai/ag2) | AG2 (formerly AutoGen): The Open-Source AgentOS. Join us at: https://discord.gg/pAbnFJrkgZ | ⭐ 3,833 | 2025-11-19 |
+| 149 | [KoboldAI-Client](https://github.com/KoboldAI/KoboldAI-Client) | For GGUF support, see KoboldCPP: https://github.com/LostRuins/koboldcpp | ⭐ 3,819 | 2025-11-17 |
+| 150 | [stylegan2-pytorch](https://github.com/lucidrains/stylegan2-pytorch) | Simplest working implementation of Stylegan2, state of the art generative adversarial network, in Pytorch. Enabling everyone to experience disentanglement | ⭐ 3,790 | 2025-11-19 |
+| 151 | [websocket-client](https://github.com/websocket-client/websocket-client) | WebSocket client for Python | ⭐ 3,689 | 2025-11-18 |
+| 152 | [Python-100-Days](https://github.com/ZiniuLu/Python-100-Days) | 出处：https://github.com/jackfrued/Python-100-Days.git | ⭐ 3,655 | 2025-11-18 |
+| 153 | [responder](https://github.com/kennethreitz/responder) | A familiar HTTP Service Framework for Python. | ⭐ 3,615 | 2025-11-18 |
+| 154 | [SimCSE](https://github.com/princeton-nlp/SimCSE) | [EMNLP 2021] SimCSE: Simple Contrastive Learning of Sentence Embeddings https://arxiv.org/abs/2104.08821 | ⭐ 3,613 | 2025-11-19 |
+| 155 | [AI-Researcher](https://github.com/HKUDS/AI-Researcher) | [NeurIPS2025] "AI-Researcher: Autonomous Scientific Innovation" -- A production-ready version: https://novix.science/chat | ⭐ 3,586 | 2025-11-19 |
+| 156 | [colornet](https://github.com/pavelgonchar/colornet) | Neural Network to colorize grayscale images | ⭐ 3,568 | 2025-11-12 |
+| 157 | [deepvariant](https://github.com/google/deepvariant) | DeepVariant is an analysis pipeline that uses a deep neural network to call genetic variants from next-generation DNA sequencing data. | ⭐ 3,554 | 2025-11-19 |
+| 158 | [Reticulum](https://github.com/markqvist/Reticulum) | The cryptography-based networking stack for building unstoppable networks with LoRa, Packet Radio, WiFi and everything in between. | ⭐ 3,520 | 2025-11-19 |
+| 159 | [dcgan_code](https://github.com/Newmu/dcgan_code) | Deep Convolutional Generative Adversarial Networks | ⭐ 3,513 | 2025-11-18 |
+| 160 | [PyTorch-StudioGAN](https://github.com/POSTECH-CVLab/PyTorch-StudioGAN) | StudioGAN is a Pytorch library providing implementations of representative Generative Adversarial Networks (GANs) for conditional/unconditional image generation. | ⭐ 3,479 | 2025-11-17 |
+| 161 | [sqlalchemy](https://github.com/zzzeek/sqlalchemy) | THIS IS NOT THE OFFICIAL REPO - PLEASE SUBMIT PRs ETC AT: http://github.com/sqlalchemy/sqlalchemy | ⭐ 3,462 | 2025-11-18 |
+| 162 | [GAT](https://github.com/PetarV-/GAT) | Graph Attention Networks (https://arxiv.org/abs/1710.10903) | ⭐ 3,458 | 2025-11-18 |
+| 163 | [colorization](https://github.com/richzhang/colorization) | Automatic colorization using deep neural networks. "Colorful Image Colorization." In ECCV, 2016. | ⭐ 3,457 | 2025-11-15 |
+| 164 | [proxy.py](https://github.com/abhinavsingh/proxy.py) | 💫 Ngrok FRP Alternative • ⚡ Fast • 🪶 Lightweight • 0️⃣ Dependency • 🔌 Pluggable • 😈 TLS interception • 🔒 DNS-over-HTTPS • 🔥 Poor Man's VPN • ⏪ Reverse & ⏩ Forward • 👮🏿 "Proxy Server" framework • 🌐 "Web Server" framework • ➵ ➶ ➷ ➠ "PubSub" framework • 👷 "Work" acceptor & executor framework | ⭐ 3,454 | 2025-11-16 |
+| 165 | [SRGAN](https://github.com/tensorlayer/SRGAN) | Photo-Realistic Single Image Super-Resolution Using a Generative Adversarial Network | ⭐ 3,446 | 2025-11-18 |
+| 166 | [text-detection-ctpn](https://github.com/eragonruan/text-detection-ctpn) | text detection mainly based on ctpn model in tensorflow, id card detect, connectionist text proposal network | ⭐ 3,443 | 2025-11-04 |
+| 167 | [hoaxshell](https://github.com/t3l3machus/hoaxshell) | A Windows reverse shell payload generator and handler that abuses the http(s) protocol to establish a beacon-like reverse shell. | ⭐ 3,366 | 2025-11-16 |
+| 168 | [video-nonlocal-net](https://github.com/facebookresearch/video-nonlocal-net) | Non-local Neural Networks for Video Classification | ⭐ 1,992 | 2025-11-05 |
+| 169 | [keras-tcn](https://github.com/philipperemy/keras-tcn) | Keras Temporal Convolutional Network. Supports Python and R. | ⭐ 1,985 | 2025-11-17 |
+| 170 | [deepvoice3_pytorch](https://github.com/r9y9/deepvoice3_pytorch) | PyTorch implementation of convolutional neural networks-based text-to-speech synthesis models | ⭐ 1,983 | 2025-11-16 |
+| 171 | [FindMyFlipper](https://github.com/MatthewKuKanich/FindMyFlipper) | The FindMy Flipper app turns your FlipperZero into an AirTag or other tracking device, compatible with Apple AirTags and Samsung SmartTag and Tile Trackers. It uses the BLE beacon to broadcast, allowing users to clone existing tags, generate OpenHaystack key pairs for Apple's FindMy network, and ... | ⭐ 1,980 | 2025-11-16 |
+| 172 | [vulnerability-paper](https://github.com/MrWQ/vulnerability-paper) | 收集的文章 https://mrwq.github.io/tools/paper/ | ⭐ 1,979 | 2025-11-13 |
+| 173 | [once-for-all](https://github.com/mit-han-lab/once-for-all) | [ICLR 2020] Once for All: Train One Network and Specialize it for Efficient Deployment | ⭐ 1,938 | 2025-11-17 |
+| 174 | [PassGAN](https://github.com/brannondorsey/PassGAN) | A Deep Learning Approach for Password Guessing (https://arxiv.org/abs/1709.00440) | ⭐ 1,934 | 2025-11-18 |
+| 175 | [ml-cvnets](https://github.com/apple/ml-cvnets) | CVNets: A library for training computer vision networks | ⭐ 1,929 | 2025-11-19 |
+| 176 | [cherrypy](https://github.com/cherrypy/cherrypy) | CherryPy is a pythonic, object-oriented HTTP framework.      https://cherrypy.dev | ⭐ 1,928 | 2025-11-18 |
+| 177 | [biaxial-rnn-music-composition](https://github.com/danieldjohnson/biaxial-rnn-music-composition) | A recurrent neural network designed to generate classical music. | ⭐ 1,928 | 2025-11-07 |
+| 178 | [aioquic](https://github.com/aiortc/aioquic) | QUIC and HTTP/3 implementation in Python | ⭐ 1,917 | 2025-11-17 |
+| 179 | [owtf](https://github.com/owtf/owtf) | Offensive Web Testing Framework (OWTF), is a framework which tries to unite great tools and make pen testing more efficient http://owtf.org https://twitter.com/owtfp | ⭐ 1,904 | 2025-11-19 |
+| 180 | [WindowsExploits](https://github.com/abatchy17/WindowsExploits) | Windows exploits, mostly precompiled. Not being updated. Check https://github.com/SecWiki/windows-kernel-exploits instead. | ⭐ 1,901 | 2025-11-16 |
+| 181 | [xhs](https://github.com/ReaJason/xhs) | 基于小红书 Web 端进行的请求封装。https://reajason.github.io/xhs/ | ⭐ 1,900 | 2025-11-19 |
+| 182 | [FACEGOOD-Audio2Face](https://github.com/FACEGOOD/FACEGOOD-Audio2Face) | http://www.facegood.cc | ⭐ 1,896 | 2025-11-15 |
 
 </details>
 
@@ -2666,7 +3210,7 @@ This repository contains a carefully curated list of the most popular and influe
 | 10 | [Real-ESRGAN](https://github.com/xinntao/Real-ESRGAN) | Real-ESRGAN aims at developing Practical Algorithms for General Image/Video Restoration. | ⭐ 33,225 | 2025-11-19 |
 
 <details>
-<summary>Show 108 more Audio & Video repositories...</summary>
+<summary>Show 165 more Audio & Video repositories...</summary>
 
 | # | Repository | Description | Stars | Last Update |
 |---|------------|-------------|-------|-------------|
@@ -2778,6 +3322,609 @@ This repository contains a carefully curated list of the most popular and influe
 | 116 | [Tune-A-Video](https://github.com/showlab/Tune-A-Video) | [ICCV 2023] Tune-A-Video: One-Shot Tuning of Image Diffusion Models for Text-to-Video Generation | ⭐ 4,366 | 2025-11-17 |
 | 117 | [spotify_to_ytmusic](https://github.com/linsomniac/spotify_to_ytmusic) | Copy playlists and liked music from Spotify to YTMusic | ⭐ 4,358 | 2025-11-19 |
 | 118 | [Kimi-Audio](https://github.com/MoonshotAI/Kimi-Audio) | Kimi-Audio, an open-source audio foundation model excelling in audio understanding, generation, and conversation | ⭐ 4,357 | 2025-11-19 |
+| 119 | [PySceneDetect](https://github.com/Breakthrough/PySceneDetect) | :movie_camera: Python and OpenCV-based scene cut/transition detection program & library. | ⭐ 4,323 | 2025-11-18 |
+| 120 | [ng-video-lecture](https://github.com/karpathy/ng-video-lecture) | No description provided | ⭐ 4,322 | 2025-11-17 |
+| 121 | [sort](https://github.com/abewley/sort) | Simple, online, and realtime tracking of multiple objects in a video sequence. | ⭐ 4,293 | 2025-11-19 |
+| 122 | [Text2Video-Zero](https://github.com/Picsart-AI-Research/Text2Video-Zero) | [ICCV 2023 Oral] Text-to-Image Diffusion Models are Zero-Shot Video Generators | ⭐ 4,222 | 2025-11-19 |
+| 123 | [autosub](https://github.com/agermanidis/autosub) | [NO LONGER MAINTAINED] Command-line utility for auto-generating subtitles for any video file | ⭐ 4,199 | 2025-11-03 |
+| 124 | [music-dl](https://github.com/0xHJK/music-dl) | search and download music 从网易云音乐、QQ音乐、酷狗音乐、百度音乐、虾米音乐、咪咕音乐等搜索和下载歌曲 | ⭐ 4,174 | 2025-11-18 |
+| 125 | [streamrip](https://github.com/nathom/streamrip) | A scriptable music downloader for Qobuz, Tidal, SoundCloud, and Deezer | ⭐ 4,154 | 2025-11-18 |
+| 126 | [echomimic](https://github.com/antgroup/echomimic) | [AAAI 2025] EchoMimic: Lifelike Audio-Driven Portrait Animations through Editable Landmark Conditioning | ⭐ 4,108 | 2025-11-19 |
+| 127 | [Tidal-Media-Downloader](https://github.com/yaronzz/Tidal-Media-Downloader) | Download 'TIDAL' Music On Windows/Linux/MacOs (PYTHON/C#) | ⭐ 4,022 | 2025-11-19 |
+| 128 | [distil-whisper](https://github.com/huggingface/distil-whisper) | Distilled variant of Whisper for speech recognition. 6x faster, 50% smaller, within 1% word error rate. | ⭐ 3,980 | 2025-11-17 |
+| 129 | [VideoPose3D](https://github.com/facebookresearch/VideoPose3D) | Efficient 3D human pose estimation in video using 2D keypoint trajectories | ⭐ 3,937 | 2025-11-18 |
+| 130 | [FeelUOwn](https://github.com/feeluown/FeelUOwn) | trying to be a robust, user-friendly and hackable music player | ⭐ 3,877 | 2025-11-19 |
+| 131 | [livestreamer](https://github.com/chrippa/livestreamer) | Command-line utility that extracts streams from various services and pipes them into a video player of choice. No longer maintained, use streamlink or youtube-dl instead. | ⭐ 3,873 | 2025-11-16 |
+| 132 | [abogen](https://github.com/denizsafak/abogen) | Generate audiobooks from EPUBs, PDFs and text with synchronized captions. | ⭐ 3,870 | 2025-11-19 |
+| 133 | [scdl](https://github.com/scdl-org/scdl) | Soundcloud Music Downloader | ⭐ 3,840 | 2025-11-18 |
+| 134 | [encodec](https://github.com/facebookresearch/encodec) | State-of-the-art deep learning based audio codec supporting both mono 24 kHz audio and stereo 48 kHz audio. | ⭐ 3,836 | 2025-11-18 |
+| 135 | [riffusion-hobby](https://github.com/riffusion/riffusion-hobby) | Stable diffusion for real-time music generation | ⭐ 3,827 | 2025-11-18 |
+| 136 | [mmtracking](https://github.com/open-mmlab/mmtracking) | OpenMMLab Video Perception Toolbox. It supports Video Object Detection (VID), Multiple Object Tracking (MOT), Single Object Tracking (SOT), Video Instance Segmentation (VIS) with a unified framework. | ⭐ 3,822 | 2025-11-19 |
+| 137 | [hallo2](https://github.com/fudan-generative-vision/hallo2) | [ICLR 2025] Hallo2: Long-Duration and High-Resolution Audio-driven Portrait Image Animation | ⭐ 3,662 | 2025-11-11 |
+| 138 | [headphones](https://github.com/rembo10/headphones) | Automatic music downloader for SABnzbd | ⭐ 3,654 | 2025-11-18 |
+| 139 | [ClearerVoice-Studio](https://github.com/modelscope/ClearerVoice-Studio) | An AI-Powered Speech Processing Toolkit and Open Source SOTA Pretrained Models, Supporting Speech Enhancement, Separation, and Target Speaker Extraction, etc. | ⭐ 3,646 | 2025-11-19 |
+| 140 | [vidgear](https://github.com/abhiTronix/vidgear) | A High-performance cross-platform Video Processing Python framework powerpacked with unique trailblazing features :fire: | ⭐ 3,638 | 2025-11-19 |
+| 141 | [catt](https://github.com/skorokithakis/catt) | Cast All The Things allows you to send videos from many, many online sources to your Chromecast. | ⭐ 3,573 | 2025-11-15 |
+| 142 | [MAGI-1](https://github.com/SandAI-org/MAGI-1) | MAGI-1: Autoregressive Video Generation at Scale | ⭐ 3,551 | 2025-11-18 |
+| 143 | [DeepFilterNet](https://github.com/Rikorose/DeepFilterNet) | Noise supression using deep filtering | ⭐ 3,523 | 2025-11-19 |
+| 144 | [mochi](https://github.com/genmoai/mochi) | The best OSS video generation models, created by Genmo | ⭐ 3,509 | 2025-11-18 |
+| 145 | [stable-audio-tools](https://github.com/Stability-AI/stable-audio-tools) | Generative models for conditional audio generation | ⭐ 3,504 | 2025-11-18 |
+| 146 | [pytorchvideo](https://github.com/facebookresearch/pytorchvideo) | A deep learning library for video understanding research. | ⭐ 3,503 | 2025-11-19 |
+| 147 | [videogrep](https://github.com/antiboredom/videogrep) | automatic video supercuts with python | ⭐ 3,438 | 2025-11-13 |
+| 148 | [mini-omni](https://github.com/gpt-omni/mini-omni) | open-source multimodal large language model that can hear, talk while thinking. Featuring real-time end-to-end speech input and streaming audio output conversational capabilities.  | ⭐ 3,430 | 2025-11-19 |
+| 149 | [Squirrel-RIFE](https://github.com/Justin62628/Squirrel-RIFE) | 效果更好的补帧软件，显存占用更小，是DAIN速度的10-25倍，包含抽帧处理，去除动漫卡顿感 | ⭐ 3,430 | 2025-11-19 |
+| 150 | [VACE](https://github.com/ali-vilab/VACE) | [ICCV 2025] Official implementations for paper: VACE: All-in-One Video Creation and Editing | ⭐ 3,424 | 2025-11-18 |
+| 151 | [Bilibili_video_download](https://github.com/Henryhaohao/Bilibili_video_download) | :rainbow:Bilibili_video_download-B站视频下载 | ⭐ 3,406 | 2025-11-18 |
+| 152 | [ytmdl](https://github.com/deepjyoti30/ytmdl) | A simple app to get songs from YouTube in mp3 format with artist name, album name etc from sources like iTunes, Spotify, LastFM, Deezer, Gaana etc. | ⭐ 3,405 | 2025-11-18 |
+| 153 | [Video-LLaVA](https://github.com/PKU-YuanGroup/Video-LLaVA) | 【EMNLP 2024🔥】Video-LLaVA: Learning United Visual Representation by Alignment Before Projection | ⭐ 3,401 | 2025-11-19 |
+| 154 | [emacs-application-framework](https://github.com/emacs-eaf/emacs-application-framework) | EAF, an extensible framework that revolutionizes the graphical capabilities of Emacs | ⭐ 3,368 | 2025-11-18 |
+| 155 | [plugin.video.netflix](https://github.com/CastagnaIT/plugin.video.netflix) | InputStream based Netflix plugin for Kodi | ⭐ 1,995 | 2025-11-18 |
+| 156 | [SadTalker-Video-Lip-Sync](https://github.com/Zz-ww/SadTalker-Video-Lip-Sync) | 本项目基于SadTalkers实现视频唇形合成的Wav2lip。通过以视频文件方式进行语音驱动生成唇形，设置面部区域可配置的增强方式进行合成唇形（人脸）区域画面增强，提高生成唇形的清晰度。使用DAIN 插帧的DL算法对生成视频进行补帧，补充帧间合成唇形的动作过渡，使合成的唇形更为流畅、真实以及自然。 | ⭐ 1,995 | 2025-11-19 |
+| 157 | [video-nonlocal-net](https://github.com/facebookresearch/video-nonlocal-net) | Non-local Neural Networks for Video Classification | ⭐ 1,992 | 2025-11-05 |
+| 158 | [spatial-media](https://github.com/google/spatial-media) | Specifications and tools for 360º video and spatial audio. | ⭐ 1,991 | 2025-11-18 |
+| 159 | [make-a-video-pytorch](https://github.com/lucidrains/make-a-video-pytorch) | Implementation of Make-A-Video, new SOTA text to video generator from Meta AI, in Pytorch | ⭐ 1,983 | 2025-11-18 |
+| 160 | [musegan](https://github.com/salu133445/musegan) | An AI for Music Generation | ⭐ 1,981 | 2025-11-16 |
+| 161 | [AnimeGANv3](https://github.com/TachibanaYoshino/AnimeGANv3) | Use AnimeGANv3 to make your own animation works, including turning photos or videos into anime. | ⭐ 1,971 | 2025-11-18 |
+| 162 | [MMAudio](https://github.com/hkchengrex/MMAudio) | [CVPR 2025] MMAudio: Taming Multimodal Joint Training for High-Quality Video-to-Audio Synthesis | ⭐ 1,959 | 2025-11-18 |
+| 163 | [RSS-to-Telegram-Bot](https://github.com/Rongronggg9/RSS-to-Telegram-Bot) | A Telegram RSS bot that cares about your reading experience | ⭐ 1,941 | 2025-11-18 |
+| 164 | [vidcutter](https://github.com/ozmartian/vidcutter) | A modern yet simple multi-platform video cutter and joiner. | ⭐ 1,937 | 2025-11-18 |
+| 165 | [HunyuanVideo-Avatar](https://github.com/Tencent-Hunyuan/HunyuanVideo-Avatar) | No description provided | ⭐ 1,935 | 2025-11-19 |
+| 166 | [AudioNotes](https://github.com/harry0703/AudioNotes) | 快速提取音视频内容，整理成一份结构化的markdown笔记 | ⭐ 1,932 | 2025-11-19 |
+| 167 | [Qwen2-Audio](https://github.com/QwenLM/Qwen2-Audio) | The official repo of Qwen2-Audio chat & pretrained large audio language model proposed by Alibaba Cloud. | ⭐ 1,930 | 2025-11-18 |
+| 168 | [biaxial-rnn-music-composition](https://github.com/danieldjohnson/biaxial-rnn-music-composition) | A recurrent neural network designed to generate classical music. | ⭐ 1,928 | 2025-11-07 |
+| 169 | [XMem](https://github.com/hkchengrex/XMem) | [ECCV 2022] XMem: Long-Term Video Object Segmentation with an Atkinson-Shiffrin Memory Model | ⭐ 1,922 | 2025-11-17 |
+| 170 | [qobuz-dl](https://github.com/vitiko98/qobuz-dl) | A complete Lossless and Hi-Res music downloader for Qobuz | ⭐ 1,918 | 2025-11-18 |
+| 171 | [Medusa](https://github.com/pymedusa/Medusa) | Automatic Video Library Manager for TV Shows. It watches for new episodes of your favorite shows, and when they are posted it does its magic. | ⭐ 1,906 | 2025-11-17 |
+| 172 | [CLAP](https://github.com/LAION-AI/CLAP) | Contrastive Language-Audio Pretraining | ⭐ 1,899 | 2025-11-18 |
+| 173 | [FACEGOOD-Audio2Face](https://github.com/FACEGOOD/FACEGOOD-Audio2Face) | http://www.facegood.cc | ⭐ 1,896 | 2025-11-15 |
+| 174 | [lip-reading-deeplearning](https://github.com/astorfi/lip-reading-deeplearning) | :unlock: Lip Reading - Cross Audio-Visual Recognition using 3D Architectures | ⭐ 1,896 | 2025-11-14 |
+| 175 | [Latte](https://github.com/Vchitect/Latte) | [TMLR 2025] Latte: Latent Diffusion Transformer for Video Generation.  | ⭐ 1,887 | 2025-11-17 |
+
+</details>
+
+
+## Data Science & Analytics
+
+| # | Repository | Description | Stars | Last Update |
+|---|------------|-------------|-------|-------------|
+| 1 | [pytorch](https://github.com/pytorch/pytorch) | Tensors and Dynamic neural networks in Python with strong GPU acceleration | ⭐ 95,200 | 2025-11-19 |
+| 2 | [scikit-learn](https://github.com/scikit-learn/scikit-learn) | scikit-learn: machine learning in Python | ⭐ 64,064 | 2025-11-19 |
+| 3 | [keras](https://github.com/keras-team/keras) | Deep Learning for humans | ⭐ 63,570 | 2025-11-19 |
+| 4 | [30-Days-Of-Python](https://github.com/Asabeneh/30-Days-Of-Python) | 30 days of Python programming challenge is a step-by-step guide to learn the Python programming l... | ⭐ 52,347 | 2025-11-19 |
+| 5 | [pathway](https://github.com/pathwaycom/pathway) | Python ETL framework for stream processing, real-time analytics, LLM pipelines, and RAG. | ⭐ 50,043 | 2025-11-19 |
+| 6 | [pandas](https://github.com/pandas-dev/pandas) | Flexible and powerful data analysis / manipulation library for Python, providing labeled data str... | ⭐ 47,138 | 2025-11-19 |
+| 7 | [airflow](https://github.com/apache/airflow) | Apache Airflow - A platform to programmatically author, schedule, and monitor workflows | ⭐ 43,243 | 2025-11-19 |
+| 8 | [streamlit](https://github.com/streamlit/streamlit) | Streamlit — A faster way to build and share data apps. | ⭐ 42,278 | 2025-11-19 |
+| 9 | [gradio](https://github.com/gradio-app/gradio) | Build and share delightful machine learning apps, all in Python. 🌟 Star to support our work! | ⭐ 40,561 | 2025-11-19 |
+| 10 | [ray](https://github.com/ray-project/ray) | Ray is an AI compute engine. Ray consists of a core distributed runtime and a set of AI Libraries... | ⭐ 39,900 | 2025-11-19 |
+
+<details>
+<summary>Show 162 more Data Science & Analytics repositories...</summary>
+
+| # | Repository | Description | Stars | Last Update |
+|---|------------|-------------|-------|-------------|
+| 11 | [mindsdb](https://github.com/mindsdb/mindsdb) | Federated query engine for AI - The only MCP Server you'll ever need | ⭐ 37,348 | 2025-11-19 |
+| 12 | [jax](https://github.com/jax-ml/jax) | Composable transformations of Python+NumPy programs: differentiate, vectorize, JIT to GPU/TPU, and more | ⭐ 34,006 | 2025-11-19 |
+| 13 | [spaCy](https://github.com/explosion/spaCy) | 💫 Industrial-strength Natural Language Processing (NLP) in Python | ⭐ 32,837 | 2025-11-18 |
+| 14 | [numpy](https://github.com/numpy/numpy) | The fundamental package for scientific computing with Python. | ⭐ 30,850 | 2025-11-19 |
+| 15 | [tqdm](https://github.com/tqdm/tqdm) | :zap: A Fast, Extensible Progress Bar for Python and CLI | ⭐ 30,677 | 2025-11-19 |
+| 16 | [pytorch-lightning](https://github.com/Lightning-AI/pytorch-lightning) | Pretrain, finetune ANY AI model of ANY size on 1 or 10,000+ GPUs with zero code changes. | ⭐ 30,467 | 2025-11-19 |
+| 17 | [posthog](https://github.com/PostHog/posthog) | 🦔 PostHog provides open-source web & product analytics, session recording, feature flagging and A/B testing that you can self-host. Get started - free. | ⭐ 30,104 | 2025-11-19 |
+| 18 | [ML-From-Scratch](https://github.com/eriklindernoren/ML-From-Scratch) | Machine Learning From Scratch. Bare bones NumPy implementations of machine learning models and algorithms with a focus on accessibility. Aims to cover everything from linear regression to deep learning. | ⭐ 29,213 | 2025-11-19 |
+| 19 | [data-science-ipython-notebooks](https://github.com/donnemartin/data-science-ipython-notebooks) | Data science Python notebooks: Deep learning (TensorFlow, Theano, Caffe, Keras), scikit-learn, Kaggle, big data (Spark, Hadoop MapReduce, HDFS), matplotlib, pandas, NumPy, SciPy, Python essentials, AWS, and various command lines. | ⭐ 28,690 | 2025-11-19 |
+| 20 | [BettaFish](https://github.com/666ghj/BettaFish) | 微舆：人人可用的多Agent舆情分析助手，打破信息茧房，还原舆情原貌，预测未来走向，辅助决策！从0实现，不依赖任何框架。 | ⭐ 28,218 | 2025-11-19 |
+| 21 | [redash](https://github.com/getredash/redash) | Make Your Company Data Driven. Connect to any data source, easily visualize, dashboard and share your data. | ⭐ 27,988 | 2025-11-19 |
+| 22 | [d2l-en](https://github.com/d2l-ai/d2l-en) | Interactive deep learning book with multi-framework code, math, and discussions. Adopted at 500 universities from 70 countries including Stanford, MIT, Harvard, and Cambridge. | ⭐ 27,365 | 2025-11-19 |
+| 23 | [dash](https://github.com/plotly/dash) | Data Apps & Dashboards for Python. No JavaScript Required. | ⭐ 24,259 | 2025-11-19 |
+| 24 | [pandas-ai](https://github.com/sinaptik-ai/pandas-ai) | Chat with your database or your datalake (SQL, CSV, parquet). PandasAI makes data analysis conversational using LLMs and RAG. | ⭐ 22,598 | 2025-11-19 |
+| 25 | [matplotlib](https://github.com/matplotlib/matplotlib) | matplotlib: plotting with Python | ⭐ 22,013 | 2025-11-19 |
+| 26 | [vanna](https://github.com/vanna-ai/vanna) | 🤖 Chat with your SQL database 📊. Accurate Text-to-SQL Generation via LLMs using Agentic Retrieval 🔄. | ⭐ 21,651 | 2025-11-19 |
+| 27 | [recommenders](https://github.com/recommenders-team/recommenders) | Best Practices on Recommendation Systems | ⭐ 21,147 | 2025-11-19 |
+| 28 | [datasets](https://github.com/huggingface/datasets) | 🤗 The largest hub of ready-to-use datasets for AI models with fast, easy-to-use and efficient data manipulation tools | ⭐ 20,870 | 2025-11-19 |
+| 29 | [prefect](https://github.com/PrefectHQ/prefect) | Prefect is a workflow orchestration framework for building resilient data pipelines in Python. | ⭐ 20,864 | 2025-11-19 |
+| 30 | [airbyte](https://github.com/airbytehq/airbyte) | The leading data integration platform for ETL / ELT data pipelines from APIs, databases & files to data warehouses, data lakes & data lakehouses. Both self-hosted and Cloud-hosted. | ⭐ 20,057 | 2025-11-19 |
+| 31 | [yfinance](https://github.com/ranaroussi/yfinance) | Download market data from Yahoo! Finance's API | ⭐ 19,894 | 2025-11-19 |
+| 32 | [TrendRadar](https://github.com/sansan0/TrendRadar) | 🎯 告别信息过载，AI 助你看懂新闻资讯热点，简单的舆情监控分析 - 多平台热点聚合+基于 MCP 的AI分析工具。监控35个平台（抖音、知乎、B站、华尔街见闻、财联社等），智能筛选+自动推送+AI对话分析（用自然语言深度挖掘新闻：趋势追踪、情感分析、相似检索等13种工具）。支持企业微信/飞书/钉钉/Telegram/邮件/ntfy推送，30秒网页部署，1分钟手机通知，无需编程。支持Docker部署⭐ 让算法为你服务，用AI理解热点 | ⭐ 19,633 | 2025-11-19 |
+| 33 | [taipy](https://github.com/Avaiga/taipy) | Turns Data and AI algorithms into production-ready web applications in no time. | ⭐ 18,890 | 2025-11-19 |
+| 34 | [marimo](https://github.com/marimo-team/marimo) | A reactive notebook for Python — run reproducible experiments, query with SQL, execute as a script, deploy as an app, and version with git. Stored as pure Python. All in a modern, AI-native editor. | ⭐ 17,291 | 2025-11-19 |
+| 35 | [ipython](https://github.com/ipython/ipython) | Official repository for IPython itself. Other repos in the IPython organization contain things like the website, documentation builds, etc. | ⭐ 16,614 | 2025-11-18 |
+| 36 | [gensim](https://github.com/piskvorky/gensim) | Topic Modelling for Humans | ⭐ 16,270 | 2025-11-19 |
+| 37 | [numpy-ml](https://github.com/ddbourgin/numpy-ml) | Machine learning, in numpy | ⭐ 16,192 | 2025-11-17 |
+| 38 | [codon](https://github.com/exaloop/codon) | A high-performance, zero-overhead, extensible Python compiler with built-in NumPy support | ⭐ 16,147 | 2025-11-19 |
+| 39 | [RagaAI-Catalyst](https://github.com/raga-ai-hub/RagaAI-Catalyst) | Python SDK for Agent AI Observability, Monitoring and Evaluation Framework. Includes features like agent, llm and tools tracing, debugging multi-agentic system, self-hosted dashboard and advanced analytics with timeline and execution graph view  | ⭐ 16,065 | 2025-11-18 |
+| 40 | [activitywatch](https://github.com/ActivityWatch/activitywatch) | The best free and open-source automated time tracker. Cross-platform, extensible, privacy-focused. | ⭐ 15,857 | 2025-11-19 |
+| 41 | [pygwalker](https://github.com/Kanaries/pygwalker) | PyGWalker: Turn your dataframe into an interactive UI for visual analysis | ⭐ 15,434 | 2025-11-19 |
+| 42 | [abu](https://github.com/bbfamily/abu) | 阿布量化交易系统(股票，期权，期货，比特币，机器学习) 基于python的开源量化交易，量化投资架构 | ⭐ 15,363 | 2025-11-19 |
+| 43 | [jupyter](https://github.com/jupyter/jupyter) | Jupyter metapackage for installation and documentation | ⭐ 15,255 | 2025-11-19 |
+| 44 | [dvc](https://github.com/iterative/dvc) | 🦉 Data Versioning and ML Experiments | ⭐ 15,108 | 2025-11-18 |
+| 45 | [akshare](https://github.com/akfamily/akshare) | AKShare is an elegant and simple financial data interface library for Python, built for human beings! 开源财经数据接口库 | ⭐ 14,446 | 2025-11-19 |
+| 46 | [dagster](https://github.com/dagster-io/dagster) | An orchestration platform for the development, production, and observation of data assets. | ⭐ 14,441 | 2025-11-19 |
+| 47 | [nni](https://github.com/microsoft/nni) | An open source AutoML toolkit for automate machine learning lifecycle, including feature engineering, neural architecture search, model compression and hyper-parameter tuning. | ⭐ 14,292 | 2025-11-17 |
+| 48 | [ivy](https://github.com/ivy-llc/ivy) | Convert Machine Learning Code Between Frameworks | ⭐ 14,233 | 2025-11-17 |
+| 49 | [tushare](https://github.com/waditu/tushare) | TuShare is a utility for crawling historical data of China stocks | ⭐ 14,099 | 2025-11-19 |
+| 50 | [dask](https://github.com/dask/dask) | Parallel computing with task scheduling | ⭐ 13,603 | 2025-11-19 |
+| 51 | [seaborn](https://github.com/mwaskom/seaborn) | Statistical data visualization in Python | ⭐ 13,569 | 2025-11-18 |
+| 52 | [numpy-100](https://github.com/rougier/numpy-100) | 100 numpy exercises (with solutions) | ⭐ 13,465 | 2025-11-19 |
+| 53 | [ydata-profiling](https://github.com/ydataai/ydata-profiling) | 1 Line of code data quality profiling & exploratory data analysis for Pandas and Spark DataFrames.  | ⭐ 13,261 | 2025-11-18 |
+| 54 | [tutorials](https://github.com/MorvanZhou/tutorials) | 机器学习相关教程 | ⭐ 12,693 | 2025-11-18 |
+| 55 | [allennlp](https://github.com/allenai/allennlp) | An open-source NLP research library, built on PyTorch. | ⭐ 11,882 | 2025-11-17 |
+| 56 | [dbt-core](https://github.com/dbt-labs/dbt-core) | dbt enables data analysts and engineers to transform their data using the same practices that software engineers use to build applications. | ⭐ 11,859 | 2025-11-19 |
+| 57 | [ludwig](https://github.com/ludwig-ai/ludwig) | Low-code framework for building custom LLMs, neural networks, and other AI models | ⭐ 11,614 | 2025-11-19 |
+| 58 | [scientific-visualization-book](https://github.com/rougier/scientific-visualization-book) | An open access book on scientific visualization using python and matplotlib | ⭐ 11,109 | 2025-11-18 |
+| 59 | [statsmodels](https://github.com/statsmodels/statsmodels) | Statsmodels: statistical modeling and econometrics in Python | ⭐ 11,092 | 2025-11-18 |
+| 60 | [cleanlab](https://github.com/cleanlab/cleanlab) | Cleanlab's open-source library is the standard data-centric AI package for data quality and machine learning with messy, real-world data and labels. | ⭐ 11,091 | 2025-11-18 |
+| 61 | [great_expectations](https://github.com/great-expectations/great_expectations) | Always know what to expect from your data. | ⭐ 10,930 | 2025-11-19 |
+| 62 | [numba](https://github.com/numba/numba) | NumPy aware dynamic Python compiler using LLVM | ⭐ 10,731 | 2025-11-18 |
+| 63 | [cupy](https://github.com/cupy/cupy) | NumPy & SciPy for GPU | ⭐ 10,622 | 2025-11-18 |
+| 64 | [wandb](https://github.com/wandb/wandb) | The AI developer platform. Use Weights & Biases to train and fine-tune models, and manage models from experimentation to production. | ⭐ 10,549 | 2025-11-19 |
+| 65 | [mlcourse.ai](https://github.com/Yorko/mlcourse.ai) | Open Machine Learning Course | ⭐ 10,332 | 2025-11-18 |
+| 66 | [modin](https://github.com/modin-project/modin) | Modin: Scale your Pandas workflows by changing a single line of code | ⭐ 10,331 | 2025-11-19 |
+| 67 | [visdom](https://github.com/fossasia/visdom) | A flexible tool for creating, organizing, and sharing visualizations of live, rich data. Supports Torch and Numpy. | ⭐ 10,192 | 2025-11-18 |
+| 68 | [fiftyone](https://github.com/voxel51/fiftyone) | Refine high-quality datasets and visual AI models | ⭐ 10,041 | 2025-11-19 |
+| 69 | [tflearn](https://github.com/tflearn/tflearn) | Deep learning library featuring a higher-level API for TensorFlow. | ⭐ 9,619 | 2025-11-13 |
+| 70 | [autogluon](https://github.com/autogluon/autogluon) | Fast and Accurate ML in 3 Lines of Code | ⭐ 9,599 | 2025-11-18 |
+| 71 | [pyod](https://github.com/yzhao062/pyod) | A Python Library for Outlier and Anomaly Detection, Integrating Classical and Deep Learning Techniques | ⭐ 9,589 | 2025-11-19 |
+| 72 | [RD-Agent](https://github.com/microsoft/RD-Agent) | Research and development (R&D) is crucial for the enhancement of industrial productivity, especially in the AI era, where the core aspects of R&D are mainly focused on data and models. We are committed to automating these high-value generic R&D processes through R&D-Agent, which lets AI drive dat... | ⭐ 9,501 | 2025-11-19 |
+| 73 | [cookiecutter-data-science](https://github.com/drivendataorg/cookiecutter-data-science) | A logical, reasonably standardized, but flexible project structure for doing and sharing data science work. | ⭐ 9,437 | 2025-11-18 |
+| 74 | [sktime](https://github.com/sktime/sktime) | A unified framework for machine learning with time series | ⭐ 9,357 | 2025-11-18 |
+| 75 | [data-science-from-scratch](https://github.com/joelgrus/data-science-from-scratch) | code for Data Science From Scratch book | ⭐ 9,354 | 2025-11-18 |
+| 76 | [einops](https://github.com/arogozhnikov/einops) | Flexible and powerful tensor operations for readable and reliable code (for pytorch, jax, TF and others) | ⭐ 9,275 | 2025-11-18 |
+| 77 | [darts](https://github.com/unit8co/darts) | A python library for user-friendly forecasting and anomaly detection on time series. | ⭐ 9,028 | 2025-11-19 |
+| 78 | [skypilot](https://github.com/skypilot-org/skypilot) | Run, manage, and scale AI workloads on any AI infrastructure. Use one system to access & manage all AI compute (Kubernetes, 20+ clouds, or on-prem). | ⭐ 8,973 | 2025-11-19 |
+| 79 | [deeplake](https://github.com/activeloopai/deeplake) | Database for AI. Store Vectors, Images, Texts, Videos, etc. Use with LLMs/LangChain. Store, query, version, & visualize any AI data. Stream data in real-time to PyTorch/TensorFlow. https://activeloop.ai | ⭐ 8,900 | 2025-11-19 |
+| 80 | [machine_learning_examples](https://github.com/lazyprogrammer/machine_learning_examples) | A collection of machine learning examples and tutorials. | ⭐ 8,743 | 2025-11-19 |
+| 81 | [visidata](https://github.com/saulpw/visidata) | A terminal spreadsheet multitool for discovering and arranging data | ⭐ 8,592 | 2025-11-19 |
+| 82 | [mage-ai](https://github.com/mage-ai/mage-ai) | 🧙 Build, run, and manage data pipelines for integrating and transforming data. | ⭐ 8,558 | 2025-11-19 |
+| 83 | [PyMuPDF](https://github.com/pymupdf/PyMuPDF) | PyMuPDF is a high performance Python library for data extraction, analysis, conversion & manipulation of PDF (and other) documents. | ⭐ 8,496 | 2025-11-19 |
+| 84 | [vaex](https://github.com/vaexio/vaex) | Out-of-Core hybrid Apache Arrow/NumPy DataFrame for Python, ML, visualization and exploration of big tabular data at a billion rows per second 🚀 | ⭐ 8,450 | 2025-11-19 |
+| 85 | [SciencePlots](https://github.com/garrettj403/SciencePlots) | Matplotlib styles for scientific plotting | ⭐ 8,384 | 2025-11-19 |
+| 86 | [docker-stacks](https://github.com/jupyter/docker-stacks) | Ready-to-run Docker images containing Jupyter applications | ⭐ 8,374 | 2025-11-18 |
+| 87 | [optimate](https://github.com/nebuly-ai/optimate) | A collection of libraries to optimise AI model performances | ⭐ 8,363 | 2025-11-17 |
+| 88 | [The-Grand-Complete-Data-Science-Materials](https://github.com/krishnaik06/The-Grand-Complete-Data-Science-Materials) | No description provided | ⭐ 8,302 | 2025-11-19 |
+| 89 | [trax](https://github.com/google/trax) | Trax — Deep Learning with Clear Code and Speed | ⭐ 8,292 | 2025-11-18 |
+| 90 | [jupyterhub](https://github.com/jupyterhub/jupyterhub) | Multi-user server for Jupyter notebooks | ⭐ 8,186 | 2025-11-19 |
+| 91 | [python-small-examples](https://github.com/jackzhenguo/python-small-examples) | 告别枯燥，致力于打造 Python 实用小例子，更多Python良心教程见  https://ai-jupyter.com | ⭐ 8,116 | 2025-11-18 |
+| 92 | [tensorboardX](https://github.com/lanpa/tensorboardX) | tensorboard for pytorch (and chainer, mxnet, numpy, ...) | ⭐ 7,975 | 2025-11-17 |
+| 93 | [dowhy](https://github.com/py-why/dowhy) | DoWhy is a Python library for causal inference that supports explicit modeling and testing of causal assumptions. DoWhy is based on a unified language for causal inference, combining causal graphical models and potential outcomes frameworks.  | ⭐ 7,822 | 2025-11-19 |
+| 94 | [orjson](https://github.com/ijl/orjson) | Fast, correct Python JSON library supporting dataclasses, datetimes, and numpy | ⭐ 7,599 | 2025-11-19 |
+| 95 | [cheatsheets](https://github.com/matplotlib/cheatsheets) | Official Matplotlib cheat sheets | ⭐ 7,593 | 2025-11-19 |
+| 96 | [featuretools](https://github.com/alteryx/featuretools) | An open source python library for automated feature engineering | ⭐ 7,573 | 2025-11-18 |
+| 97 | [autograd](https://github.com/HIPS/autograd) | Efficiently computes derivatives of NumPy code. | ⭐ 7,397 | 2025-11-18 |
+| 98 | [folium](https://github.com/python-visualization/folium) | Python Data. Leaflet.js Maps.  | ⭐ 7,273 | 2025-11-19 |
+| 99 | [imbalanced-learn](https://github.com/scikit-learn-contrib/imbalanced-learn) |  A Python Package to Tackle the Curse of Imbalanced Datasets in Machine Learning | ⭐ 7,064 | 2025-11-18 |
+| 100 | [jupytext](https://github.com/mwouts/jupytext) | Jupyter Notebooks as Markdown Documents, Julia, Python or R scripts | ⭐ 7,040 | 2025-11-18 |
+| 101 | [boltons](https://github.com/mahmoud/boltons) | 🔩 Like builtins, but boltons. 250+ constructs, recipes, and snippets which extend (and rely on nothing but) the Python standard library.  Nothing like Michael Bolton. | ⭐ 6,776 | 2025-11-18 |
+| 102 | [feast](https://github.com/feast-dev/feast) | The Open Source Feature Store for AI/ML | ⭐ 6,489 | 2025-11-18 |
+| 103 | [quantstats](https://github.com/ranaroussi/quantstats) | Portfolio analytics for quants, written in Python | ⭐ 6,412 | 2025-11-19 |
+| 104 | [data-science-blogs](https://github.com/rushter/data-science-blogs) | A curated list of data science blogs | ⭐ 6,379 | 2025-11-18 |
+| 105 | [papermill](https://github.com/nteract/papermill) | 📚 Parameterize, execute, and analyze notebooks | ⭐ 6,314 | 2025-11-18 |
+| 106 | [deepo](https://github.com/ufoym/deepo) | Setup and customize deep learning environment in seconds. | ⭐ 6,284 | 2025-11-06 |
+| 107 | [ibis](https://github.com/ibis-project/ibis) | the portable Python dataframe library | ⭐ 6,216 | 2025-11-18 |
+| 108 | [Tautulli](https://github.com/Tautulli/Tautulli) | A Python based monitoring and tracking tool for Plex Media Server. | ⭐ 6,205 | 2025-11-18 |
+| 109 | [vectorbt](https://github.com/polakowo/vectorbt) | Find your trading edge, using the fastest engine for backtesting, algorithmic trading, and research.  | ⭐ 6,107 | 2025-11-19 |
+| 110 | [TaskWeaver](https://github.com/microsoft/TaskWeaver) | A code-first agent framework for seamlessly planning and executing data analytics tasks.  | ⭐ 5,995 | 2025-11-19 |
+| 111 | [snorkel](https://github.com/snorkel-team/snorkel) | A system for quickly generating training data with weak supervision | ⭐ 5,923 | 2025-11-17 |
+| 112 | [chainer](https://github.com/chainer/chainer) | A flexible framework of neural networks for deep learning | ⭐ 5,909 | 2025-11-17 |
+| 113 | [aim](https://github.com/aimhubio/aim) | Aim 💫 — An easy-to-use & supercharged open-source experiment tracker. | ⭐ 5,865 | 2025-11-18 |
+| 114 | [voila](https://github.com/voila-dashboards/voila) | Voilà turns Jupyter notebooks into standalone web applications | ⭐ 5,857 | 2025-11-18 |
+| 115 | [AidLearning-FrameWork](https://github.com/aidlearning/AidLearning-FrameWork) | 🔥🔥🔥AidLearning is a powerful AIOT development platform, AidLearning builds a linux env supporting GUI, deep learning and visual IDE on Android...Now Aid supports CPU+GPU+NPU for inference with high performance acceleration...Linux on Android or HarmonyOS  | ⭐ 5,729 | 2025-11-18 |
+| 116 | [Claude-Code-Usage-Monitor](https://github.com/Maciek-roboblog/Claude-Code-Usage-Monitor) | Real-time Claude Code usage monitor with predictions and warnings | ⭐ 5,727 | 2025-11-19 |
+| 117 | [DataSciencePython](https://github.com/ujjwalkarn/DataSciencePython) | common data analysis and machine learning tasks using python | ⭐ 5,645 | 2025-11-19 |
+| 118 | [river](https://github.com/online-ml/river) | 🌊 Online machine learning in Python | ⭐ 5,606 | 2025-11-18 |
+| 119 | [knowledge-repo](https://github.com/airbnb/knowledge-repo) | A next-generation curated knowledge sharing platform for data scientists and other technical professions. | ⭐ 5,536 | 2025-11-18 |
+| 120 | [data-juicer](https://github.com/datajuicer/data-juicer) | Data processing for and with foundation models!  🍎 🍋 🌽 ➡️ ➡️🍸 🍹 🍷 | ⭐ 5,528 | 2025-11-19 |
+| 121 | [panel](https://github.com/holoviz/panel) | Panel: The powerful data exploration & web app framework for Python | ⭐ 5,522 | 2025-11-19 |
+| 122 | [orange3](https://github.com/biolab/orange3) | 🍊 :bar_chart: :bulb: Orange: Interactive data analysis | ⭐ 5,469 | 2025-11-19 |
+| 123 | [neuraltalk](https://github.com/karpathy/neuraltalk) | NeuralTalk is a Python+numpy project for learning Multimodal Recurrent Neural Networks that describe images with sentences. | ⭐ 5,447 | 2025-11-16 |
+| 124 | [Azure-Sentinel](https://github.com/Azure/Azure-Sentinel) | Cloud-native SIEM for intelligent security analytics for your entire enterprise. | ⭐ 5,358 | 2025-11-19 |
+| 125 | [lux](https://github.com/lux-org/lux) | Automatically visualize your pandas dataframe via a single print! 📊 💡 | ⭐ 5,328 | 2025-11-18 |
+| 126 | [mlxtend](https://github.com/rasbt/mlxtend) | A library of extension and helper modules for Python's data analysis and machine learning libraries. | ⭐ 5,085 | 2025-11-18 |
+| 127 | [gluonts](https://github.com/awslabs/gluonts) | Probabilistic time series modeling in Python | ⭐ 5,060 | 2025-11-18 |
+| 128 | [zenml](https://github.com/zenml-io/zenml) | ZenML 🙏: One AI Platform from Pipelines to Agents. https://zenml.io. | ⭐ 5,020 | 2025-11-19 |
+| 129 | [geopandas](https://github.com/geopandas/geopandas) | Python tools for geographic data | ⭐ 4,960 | 2025-11-18 |
+| 130 | [awesome-mlops](https://github.com/kelvins/awesome-mlops) | :sunglasses: A curated list of awesome MLOps tools | ⭐ 4,853 | 2025-11-18 |
+| 131 | [weibospider](https://github.com/SpiderClub/weibospider) | :zap: A distributed crawler for weibo, building with celery and requests. | ⭐ 4,813 | 2025-11-18 |
+| 132 | [alpha_vantage](https://github.com/RomelTorres/alpha_vantage) | A python wrapper for Alpha Vantage API for financial data. | ⭐ 4,662 | 2025-11-18 |
+| 133 | [pytorch-forecasting](https://github.com/sktime/pytorch-forecasting) | Time series forecasting with PyTorch | ⭐ 4,659 | 2025-11-18 |
+| 134 | [mimesis](https://github.com/lk-geimfari/mimesis) | Mimesis is a robust data generator for Python that can produce a wide range of fake data in multiple languages. | ⭐ 4,636 | 2025-11-15 |
+| 135 | [statsforecast](https://github.com/Nixtla/statsforecast) | Lightning ⚡️ fast forecasting with statistical and econometric models. | ⭐ 4,591 | 2025-11-18 |
+| 136 | [imutils](https://github.com/PyImageSearch/imutils) | A series of convenience functions to make basic image processing operations such as translation, rotation, resizing, skeletonization, and displaying Matplotlib images easier with OpenCV and Python. | ⭐ 4,584 | 2025-11-18 |
+| 137 | [serenata-de-amor](https://github.com/okfn-brasil/serenata-de-amor) | 🕵 Artificial Intelligence for social control of public administration \| **This repository does not receive frequent updates. Check out the README** | ⭐ 4,549 | 2025-11-19 |
+| 138 | [datasets](https://github.com/tensorflow/datasets) | TFDS is a collection of datasets ready to use with TensorFlow, Jax, ... | ⭐ 4,499 | 2025-11-18 |
+| 139 | [plotnine](https://github.com/has2k1/plotnine) | A Grammar of Graphics for Python | ⭐ 4,412 | 2025-11-18 |
+| 140 | [yellowbrick](https://github.com/DistrictDataLabs/yellowbrick) | Visual analysis and diagnostic tools to facilitate machine learning model selection. | ⭐ 4,382 | 2025-11-18 |
+| 141 | [preswald](https://github.com/StructuredLabs/preswald) | Preswald is a WASM packager for Python-based interactive data apps: bundle full complex data workflows, particularly visualizations, into single files, runnable completely in-browser, using Pyodide, DuckDB, Pandas, and Plotly, Matplotlib, etc. Build dashboards, reports, and notebooks that run off... | ⭐ 4,302 | 2025-11-18 |
+| 142 | [running_page](https://github.com/yihong0618/running_page) | Make your own running home page | ⭐ 4,286 | 2025-11-18 |
+| 143 | [mercury](https://github.com/mljar/mercury) | Convert Jupyter Notebooks to Web Apps | ⭐ 4,278 | 2025-11-19 |
+| 144 | [pyqtgraph](https://github.com/pyqtgraph/pyqtgraph) | Fast data visualization and GUI tools for scientific / engineering applications | ⭐ 4,232 | 2025-11-18 |
+| 145 | [mplfinance](https://github.com/matplotlib/mplfinance) | Financial Markets Data Visualization using Matplotlib | ⭐ 4,227 | 2025-11-19 |
+| 146 | [missingno](https://github.com/ResidentMario/missingno) | Missing data visualization module for Python. | ⭐ 4,164 | 2025-11-18 |
+| 147 | [pandera](https://github.com/unionai-oss/pandera) | A light-weight, flexible, and expressive statistical data testing library | ⭐ 4,090 | 2025-11-19 |
+| 148 | [aws-sdk-pandas](https://github.com/aws/aws-sdk-pandas) | pandas on AWS - Easy integration with Athena, Glue, Redshift, Timestream, Neptune, OpenSearch, QuickSight, Chime, CloudWatchLogs, DynamoDB, EMR, SecretManager, PostgreSQL, MySQL, SQLServer and S3 (Parquet, CSV, JSON and EXCEL). | ⭐ 4,078 | 2025-11-18 |
+| 149 | [xarray](https://github.com/pydata/xarray) | N-D labeled arrays and datasets in Python | ⭐ 4,023 | 2025-11-18 |
+| 150 | [stumpy](https://github.com/stumpy-dev/stumpy) | STUMPY is a powerful and scalable Python library for modern time series analysis | ⭐ 4,020 | 2025-11-18 |
+| 151 | [pipelines](https://github.com/kubeflow/pipelines) | Machine Learning Pipelines for Kubeflow | ⭐ 3,998 | 2025-11-19 |
+| 152 | [jupyter-ai](https://github.com/jupyterlab/jupyter-ai) | A generative AI extension for JupyterLab | ⭐ 3,982 | 2025-11-19 |
+| 153 | [Artificial-Intelligence-Deep-Learning-Machine-Learning-Tutorials](https://github.com/TarrySingh/Artificial-Intelligence-Deep-Learning-Machine-Learning-Tutorials) | A comprehensive list of Deep Learning / Artificial Intelligence and Machine Learning tutorials - rapidly expanding into areas of AI/Deep Learning / Machine Vision / NLP and industry specific areas such as Climate / Energy, Automotives, Retail, Pharma, Medicine, Healthcare, Policy, Ethics and more. | ⭐ 3,937 | 2025-11-18 |
+| 154 | [deepchecks](https://github.com/deepchecks/deepchecks) | Deepchecks: Tests for Continuous Validation of ML Models & Data. Deepchecks is a holistic open-source solution for all of your AI & ML validation needs, enabling to thoroughly test your data and models from research to production. | ⭐ 3,936 | 2025-11-18 |
+| 155 | [python-mini-project](https://github.com/ndleah/python-mini-project) | 🙌 Welcome open-source Python mini-project contributions! | ⭐ 3,930 | 2025-11-19 |
+| 156 | [electricitymaps-contrib](https://github.com/electricitymaps/electricitymaps-contrib) | The open source repository for Electricity Maps App and data parsers that enables a real-time visualisation of the CO2 emissions of electricity consumption | ⭐ 3,910 | 2025-11-18 |
+| 157 | [XlsxWriter](https://github.com/jmcnamara/XlsxWriter) | A Python module for creating Excel XLSX files. | ⭐ 3,862 | 2025-11-19 |
+| 158 | [geemap](https://github.com/gee-community/geemap) | A Python package for interactive geospatial analysis and visualization with Google Earth Engine. | ⭐ 3,801 | 2025-11-19 |
+| 159 | [pandarallel](https://github.com/nalepae/pandarallel) | A simple and efficient tool to parallelize Pandas operations on all available CPUs | ⭐ 3,797 | 2025-11-17 |
+| 160 | [chartify](https://github.com/spotify/chartify) | Python library that makes it easy for data scientists to create charts. | ⭐ 3,624 | 2025-11-18 |
+| 161 | [ploomber](https://github.com/ploomber/ploomber) | The fastest ⚡️ way to build data pipelines. Develop iteratively, deploy anywhere. ☁️ | ⭐ 3,605 | 2025-11-17 |
+| 162 | [rotki](https://github.com/rotki/rotki) | A portfolio tracking, analytics, accounting and management application that protects your privacy | ⭐ 3,562 | 2025-11-18 |
+| 163 | [leafmap](https://github.com/opengeos/leafmap) | A Python package for interactive mapping and geospatial analysis with minimal coding in a Jupyter environment | ⭐ 3,561 | 2025-11-19 |
+| 164 | [vizro](https://github.com/mckinsey/vizro) | Vizro is a low-code toolkit for building high-quality data visualization apps. | ⭐ 3,476 | 2025-11-19 |
+| 165 | [picoGPT](https://github.com/jaymody/picoGPT) | An unnecessarily tiny implementation of GPT-2 in NumPy. | ⭐ 3,423 | 2025-11-17 |
+| 166 | [koalas](https://github.com/databricks/koalas) | Koalas: pandas API on Apache Spark | ⭐ 3,369 | 2025-11-13 |
+| 167 | [doit](https://github.com/pydoit/doit) | CLI task management & automation tool | ⭐ 1,986 | 2025-11-18 |
+| 168 | [elyra](https://github.com/elyra-ai/elyra) | Elyra extends JupyterLab with an AI centric approach. | ⭐ 1,971 | 2025-11-19 |
+| 169 | [MachineLearningStocks](https://github.com/robertmartin8/MachineLearningStocks) | Using python and scikit-learn to make stock predictions | ⭐ 1,905 | 2025-11-17 |
+| 170 | [diffgram](https://github.com/diffgram/diffgram) | The AI Datastore for Schemas, BLOBs, and Predictions. Use with your apps or integrate built-in Human Supervision, Data Workflow, and UI Catalog to get the most value out of your AI Data. | ⭐ 1,896 | 2025-11-11 |
+| 171 | [nbconvert](https://github.com/jupyter/nbconvert) | Jupyter Notebook Conversion | ⭐ 1,888 | 2025-11-17 |
+| 172 | [bytewax](https://github.com/bytewax/bytewax) | Python Stream Processing | ⭐ 1,886 | 2025-11-18 |
+
+</details>
+
+
+## CLI Tools
+
+| # | Repository | Description | Stars | Last Update |
+|---|------------|-------------|-------|-------------|
+| 1 | [youtube-dl](https://github.com/ytdl-org/youtube-dl) | Command-line program to download videos from YouTube.com and other video sites | ⭐ 138,844 | 2025-11-19 |
+| 2 | [yt-dlp](https://github.com/yt-dlp/yt-dlp) | A feature-rich command-line audio/video downloader | ⭐ 135,577 | 2025-11-19 |
+| 3 | [thefuck](https://github.com/nvbn/thefuck) | Magnificent app which corrects your previous console command. | ⭐ 94,690 | 2025-11-19 |
+| 4 | [Deep-Live-Cam](https://github.com/hacksider/Deep-Live-Cam) | real time face swap and one-click video deepfake with only a single image | ⭐ 75,828 | 2025-11-19 |
+| 5 | [sherlock](https://github.com/sherlock-project/sherlock) | Hunt down social media accounts by username across social networks | ⭐ 70,388 | 2025-11-19 |
+| 6 | [OpenHands](https://github.com/OpenHands/OpenHands) | 🙌 OpenHands: Code Less, Make More | ⭐ 65,082 | 2025-11-19 |
+| 7 | [gpt-engineer](https://github.com/AntonOsika/gpt-engineer) | CLI platform to experiment with codegen. Precursor to: https://lovable.dev | ⭐ 55,037 | 2025-11-18 |
+| 8 | [rich](https://github.com/Textualize/rich) | Rich is a Python library for rich text and beautiful formatting in the terminal. | ⭐ 54,460 | 2025-11-19 |
+| 9 | [ultralytics](https://github.com/ultralytics/ultralytics) | Ultralytics YOLO 🚀 | ⭐ 48,849 | 2025-11-19 |
+| 10 | [MoneyPrinterTurbo](https://github.com/harry0703/MoneyPrinterTurbo) | 利用AI大模型，一键生成高清短视频 Generate short videos with one click using AI LLM. | ⭐ 47,824 | 2025-11-19 |
+
+<details>
+<summary>Show 162 more CLI Tools repositories...</summary>
+
+| # | Repository | Description | Stars | Last Update |
+|---|------------|-------------|-------|-------------|
+| 11 | [docling](https://github.com/docling-project/docling) | Get your documents ready for gen AI | ⭐ 44,268 | 2025-11-19 |
+| 12 | [cheat.sh](https://github.com/chubin/cheat.sh) | the only cheat sheet you need | ⭐ 40,477 | 2025-11-19 |
+| 13 | [aider](https://github.com/Aider-AI/aider) | aider is AI pair programming in your terminal | ⭐ 38,464 | 2025-11-19 |
+| 14 | [cli](https://github.com/httpie/cli) | 🥧 HTTPie CLI  — modern, user-friendly command-line HTTP client for the API era. JSON support, colors, sessions, downloads, plugins & more. | ⭐ 37,042 | 2025-11-19 |
+| 15 | [certbot](https://github.com/certbot/certbot) | Certbot is EFF's tool to obtain certs from Let's Encrypt and (optionally) auto-enable HTTPS on your server.  It can also act as a client for any other CA that uses the ACME protocol. | ⭐ 32,615 | 2025-11-19 |
+| 16 | [textual](https://github.com/Textualize/textual) | The lean application framework for Python.  Build sophisticated user interfaces with a simple Python API. Run your apps in the terminal and a web browser. | ⭐ 32,299 | 2025-11-19 |
+| 17 | [tqdm](https://github.com/tqdm/tqdm) | :zap: A Fast, Extensible Progress Bar for Python and CLI | ⭐ 30,677 | 2025-11-19 |
+| 18 | [glances](https://github.com/nicolargo/glances) | Glances an Eye on your system. A top/htop alternative for GNU/Linux, BSD, Mac OS and Windows operating systems. | ⭐ 30,602 | 2025-11-19 |
+| 19 | [roop](https://github.com/s0md3v/roop) | one-click face swap | ⭐ 30,370 | 2025-11-19 |
+| 20 | [PDFMathTranslate](https://github.com/PDFMathTranslate/PDFMathTranslate) | [EMNLP 2025 Demo] PDF scientific paper translation with preserved formats - 基于 AI 完整保留排版的 PDF 文档全文双语翻译，支持 Google/DeepL/Ollama/OpenAI 等服务，提供 CLI/GUI/MCP/Docker/Zotero | ⭐ 29,930 | 2025-11-19 |
+| 21 | [kitty](https://github.com/kovidgoyal/kitty) | If you live in the terminal, kitty is made for you! Cross-platform, fast, feature-rich, GPU based. | ⭐ 29,850 | 2025-11-19 |
+| 22 | [jumpserver](https://github.com/jumpserver/jumpserver) | JumpServer is an open-source Privileged Access Management (PAM) platform that provides DevOps and IT teams with on-demand and secure access to SSH, RDP, Kubernetes, Database and RemoteApp endpoints through a web browser. | ⭐ 29,036 | 2025-11-19 |
+| 23 | [wttr.in](https://github.com/chubin/wttr.in) | :partly_sunny: The right way to check the weather | ⭐ 28,083 | 2025-11-19 |
+| 24 | [ChatGPT](https://github.com/acheong08/ChatGPT) | Reverse engineered ChatGPT API | ⭐ 28,023 | 2025-11-17 |
+| 25 | [python-fire](https://github.com/google/python-fire) | Python Fire is a library for automatically generating command line interfaces (CLIs) from absolutely any Python object. | ⭐ 27,979 | 2025-11-19 |
+| 26 | [cascadia-code](https://github.com/microsoft/cascadia-code) | This is a fun, new monospaced font that includes programming ligatures and is designed to enhance the modern look and feel of the Windows Terminal. | ⭐ 27,315 | 2025-11-19 |
+| 27 | [cookiecutter](https://github.com/cookiecutter/cookiecutter) | A cross-platform command-line utility that creates projects from cookiecutters (project templates), e.g. Python package projects, C projects. | ⭐ 24,322 | 2025-11-18 |
+| 28 | [maple-font](https://github.com/subframe7536/maple-font) | Maple Mono: Open source monospace font with round corner, ligatures and Nerd-Font icons for IDE and terminal, fine-grained customization options. 带连字和控制台图标的圆角等宽字体，中英文宽度完美2:1，细粒度的自定义选项 | ⭐ 20,761 | 2025-11-19 |
+| 29 | [fastmcp](https://github.com/jlowin/fastmcp) | 🚀 The fast, Pythonic way to build MCP servers and clients | ⭐ 20,400 | 2025-11-19 |
+| 30 | [python-sdk](https://github.com/modelcontextprotocol/python-sdk) | The official Python SDK for Model Context Protocol servers and clients | ⭐ 20,146 | 2025-11-19 |
+| 31 | [typer](https://github.com/fastapi/typer) | Typer, build great CLIs. Easy to code. Based on Python type hints. | ⭐ 18,308 | 2025-11-19 |
+| 32 | [maigret](https://github.com/soxoj/maigret) | 🕵️‍♂️ Collect a dossier on a person by username from thousands of sites | ⭐ 17,943 | 2025-11-19 |
+| 33 | [click](https://github.com/pallets/click) | Python composable command line interface toolkit | ⭐ 17,013 | 2025-11-18 |
+| 34 | [ranger](https://github.com/ranger/ranger) | A VIM-inspired filemanager for the console | ⭐ 16,658 | 2025-11-18 |
+| 35 | [aws-cli](https://github.com/aws/aws-cli) | Universal Command Line Interface for Amazon Web Services | ⭐ 16,521 | 2025-11-19 |
+| 36 | [aiohttp](https://github.com/aio-libs/aiohttp) | Asynchronous HTTP client/server framework for asyncio and Python | ⭐ 16,097 | 2025-11-18 |
+| 37 | [gallery-dl](https://github.com/mikf/gallery-dl) | Command-line program to download image galleries and collections from several image hosting sites | ⭐ 15,875 | 2025-11-19 |
+| 38 | [VideoLingo](https://github.com/Huanshere/VideoLingo) | Netflix-level subtitle cutting, translation, alignment, and even dubbing - one-click fully automated AI video subtitle team \| Netflix级字幕切割、翻译、对齐、甚至加上配音，一键全自动视频搬运AI字幕组 | ⭐ 15,277 | 2025-11-19 |
+| 39 | [mailinabox](https://github.com/mail-in-a-box/mailinabox) | Mail-in-a-Box helps individuals take back control of their email by defining a one-click, easy-to-deploy SMTP+everything else server: a mail server in a box. | ⭐ 15,046 | 2025-11-19 |
+| 40 | [httpx](https://github.com/encode/httpx) | A next generation HTTP client for Python. 🦋 | ⭐ 14,752 | 2025-11-19 |
+| 41 | [beets](https://github.com/beetbox/beets) | music library manager and MusicBrainz tagger | ⭐ 14,305 | 2025-11-19 |
+| 42 | [speedtest-cli](https://github.com/sivel/speedtest-cli) | Command line interface for testing internet bandwidth using speedtest.net | ⭐ 13,996 | 2025-11-19 |
+| 43 | [explainshell](https://github.com/idank/explainshell) | match command-line arguments to their help text | ⭐ 13,849 | 2025-11-18 |
+| 44 | [redis-py](https://github.com/redis/redis-py) | Redis Python client | ⭐ 13,351 | 2025-11-18 |
+| 45 | [pytube](https://github.com/pytube/pytube) | A lightweight, dependency-free Python library (and command-line utility) for downloading YouTube Videos. | ⭐ 13,007 | 2025-11-19 |
+| 46 | [open_clip](https://github.com/mlfoundations/open_clip) | An open source implementation of CLIP. | ⭐ 12,974 | 2025-11-19 |
+| 47 | [pgcli](https://github.com/dbcli/pgcli) | Postgres CLI with autocompletion and syntax highlighting | ⭐ 12,815 | 2025-11-18 |
+| 48 | [clip-as-service](https://github.com/jina-ai/clip-as-service) | 🏄 Scalable embedding, reasoning, ranking for images and sentences with CLIP | ⭐ 12,771 | 2025-11-18 |
+| 49 | [MoneyPrinterV2](https://github.com/FujiwaraChoki/MoneyPrinterV2) | Automate the process of making money online. | ⭐ 12,727 | 2025-11-19 |
+| 50 | [pipx](https://github.com/pypa/pipx) | Install and Run Python Applications in Isolated Environments | ⭐ 12,270 | 2025-11-19 |
+| 51 | [gdb-dashboard](https://github.com/cyrus-and/gdb-dashboard) | Modular visual interface for GDB in Python | ⭐ 11,997 | 2025-11-18 |
+| 52 | [mycli](https://github.com/dbcli/mycli) | A Terminal Client for MySQL with AutoCompletion and Syntax Highlighting. | ⭐ 11,761 | 2025-11-18 |
+| 53 | [shell_gpt](https://github.com/TheR1D/shell_gpt) | A command-line productivity tool powered by AI large language models like GPT-4, will help you accomplish your tasks faster and more efficiently. | ⭐ 11,539 | 2025-11-19 |
+| 54 | [Telethon](https://github.com/LonamiWebs/Telethon) | Pure Python 3 MTProto API Telegram client library, for bots too! | ⭐ 11,509 | 2025-11-19 |
+| 55 | [claude-engineer](https://github.com/Doriandarko/claude-engineer) | Claude Engineer is an interactive command-line interface (CLI) that leverages the power of Anthropic's Claude-3.5-Sonnet model to assist with software development tasks.This framework enables Claude to generate and manage its own tools, continuously expanding its capabilities through conversation... | ⭐ 11,140 | 2025-11-19 |
+| 56 | [streamlink](https://github.com/streamlink/streamlink) | Streamlink is a CLI utility which pipes video streams from various services into a video player | ⭐ 10,989 | 2025-11-18 |
+| 57 | [posting](https://github.com/darrenburns/posting) | The modern API client that lives in your terminal. | ⭐ 10,753 | 2025-11-19 |
+| 58 | [SurfSense](https://github.com/MODSetter/SurfSense) | Open source alternative to NotebookLM, Perplexity, and Glean. Connects to search engines, Slack, Linear, Jira, ClickUp, Notion, YouTube, GitHub, Discord, and more.  Join our Discord: https://discord.gg/ejRNvftDp9 | ⭐ 10,672 | 2025-11-19 |
+| 59 | [gunicorn](https://github.com/benoitc/gunicorn) | gunicorn 'Green Unicorn' is a WSGI HTTP Server for UNIX, fast clients and sleepy applications. | ⭐ 10,335 | 2025-11-18 |
+| 60 | [q](https://github.com/harelba/q) | q - Run SQL directly on delimited files and multi-file sqlite databases | ⭐ 10,329 | 2025-11-18 |
+| 61 | [llm](https://github.com/simonw/llm) | Access large language models from the command-line | ⭐ 10,247 | 2025-11-19 |
+| 62 | [termtosvg](https://github.com/nbedos/termtosvg) | Record terminal sessions as SVG animations | ⭐ 9,745 | 2025-11-12 |
+| 63 | [zen-mcp-server](https://github.com/BeehiveInnovations/zen-mcp-server) | The power of Claude Code / GeminiCLI / CodexCLI + [Gemini / OpenAI / OpenRouter / Azure / Grok / Ollama / Custom Model / All Of The Above] working as one. | ⭐ 9,663 | 2025-11-19 |
+| 64 | [KeymouseGo](https://github.com/taojy123/KeymouseGo) | 类似按键精灵的鼠标键盘录制和自动化操作 模拟点击和键入 \| automate mouse clicks and keyboard input | ⭐ 9,327 | 2025-11-18 |
+| 65 | [lutris](https://github.com/lutris/lutris) | Lutris desktop client | ⭐ 9,301 | 2025-11-19 |
+| 66 | [icloud_photos_downloader](https://github.com/icloud-photos-downloader/icloud_photos_downloader) | A command-line tool to download photos from iCloud | ⭐ 9,150 | 2025-11-18 |
+| 67 | [bbot](https://github.com/blacklanternsecurity/bbot) | The recursive internet scanner for hackers. 🧡 | ⭐ 9,144 | 2025-11-19 |
+| 68 | [http-prompt](https://github.com/httpie/http-prompt) | An interactive command-line HTTP and API testing client built on top of HTTPie featuring autocomplete, syntax highlighting, and more. https://twitter.com/httpie | ⭐ 9,079 | 2025-11-15 |
+| 69 | [xonsh](https://github.com/xonsh/xonsh) | Python-powered shell. Full-featured and cross-platform. | ⭐ 9,051 | 2025-11-19 |
+| 70 | [Mailpile](https://github.com/mailpile/Mailpile) | A free & open modern, fast email client with user-friendly encryption and privacy features | ⭐ 8,853 | 2025-11-16 |
+| 71 | [google-images-download](https://github.com/hardikvasa/google-images-download) | Python Script to download hundreds of images from 'Google Images'. It is a ready-to-run code! | ⭐ 8,656 | 2025-11-19 |
+| 72 | [visidata](https://github.com/saulpw/visidata) | A terminal spreadsheet multitool for discovering and arranging data | ⭐ 8,592 | 2025-11-19 |
+| 73 | [google-api-python-client](https://github.com/googleapis/google-api-python-client) | 🐍 The official Python client library for Google's discovery based APIs. | ⭐ 8,571 | 2025-11-18 |
+| 74 | [yewtube](https://github.com/mps-youtube/yewtube) | yewtube, forked from mps-youtube , is a Terminal based YouTube player and downloader. No Youtube API key required. | ⭐ 8,535 | 2025-11-18 |
+| 75 | [jc](https://github.com/kellyjonbrazil/jc) | CLI tool and python library that converts the output of popular command-line tools, file-types, and common strings to JSON, YAML, or Dictionaries. This allows piping of output to tools like jq and simplifying automation scripts. | ⭐ 8,442 | 2025-11-19 |
+| 76 | [bypy](https://github.com/houtianze/bypy) | Python client for Baidu Yun (Personal Cloud Storage) 百度云/百度网盘Python客户端 | ⭐ 8,420 | 2025-11-19 |
+| 77 | [docopt](https://github.com/docopt/docopt) | Create *beautiful* command-line interfaces with Python | ⭐ 8,006 | 2025-11-17 |
+| 78 | [PyMySQL](https://github.com/PyMySQL/PyMySQL) | MySQL client library for Python | ⭐ 7,837 | 2025-11-16 |
+| 79 | [asyncpg](https://github.com/MagicStack/asyncpg) | A fast PostgreSQL Database Client Library for Python/asyncio. | ⭐ 7,694 | 2025-11-19 |
+| 80 | [gitsome](https://github.com/donnemartin/gitsome) | A supercharged Git/GitHub command line interface (CLI).  An official integration for GitHub and GitHub Enterprise: https://github.com/works-with/category/desktop-tools | ⭐ 7,655 | 2025-11-18 |
+| 81 | [python](https://github.com/kubernetes-client/python) | Official Python client library for kubernetes | ⭐ 7,413 | 2025-11-18 |
+| 82 | [aws-shell](https://github.com/awslabs/aws-shell) | An integrated shell for working with the AWS CLI. | ⭐ 7,329 | 2025-11-19 |
+| 83 | [NarratoAI](https://github.com/linyqh/NarratoAI) | 利用AI大模型，一键解说并剪辑视频； Using AI models to automatically provide commentary and edit videos with a single click. | ⭐ 7,204 | 2025-11-19 |
+| 84 | [jrnl](https://github.com/jrnl-org/jrnl) | Collect your thoughts and notes without leaving the command line. | ⭐ 7,028 | 2025-11-19 |
+| 85 | [hatch](https://github.com/pypa/hatch) | Modern, extensible Python project management | ⭐ 6,947 | 2025-11-19 |
+| 86 | [auto-cpufreq](https://github.com/AdnanHodzic/auto-cpufreq) | Automatic CPU speed & power optimizer for Linux | ⭐ 6,938 | 2025-11-18 |
+| 87 | [hug](https://github.com/hugapi/hug) | Embrace the APIs of the future. Hug aims to make developing APIs as simple as possible, but no simpler. | ⭐ 6,905 | 2025-11-08 |
+| 88 | [buku](https://github.com/jarun/buku) | :bookmark: Personal mini-web in text | ⭐ 6,904 | 2025-11-18 |
+| 89 | [isort](https://github.com/PyCQA/isort) | A Python utility / library to sort imports. | ⭐ 6,865 | 2025-11-17 |
+| 90 | [aws-sam-cli](https://github.com/aws/aws-sam-cli) | CLI tool to build, test, debug, and deploy Serverless applications using AWS SAM | ⭐ 6,657 | 2025-11-19 |
+| 91 | [ngxtop](https://github.com/lebinh/ngxtop) | Real-time metrics for nginx server | ⭐ 6,527 | 2025-11-11 |
+| 92 | [youtube-transcript-api](https://github.com/jdepoix/youtube-transcript-api) | This is a python API which allows you to get the transcript/subtitles for a given YouTube video. It also works for automatically generated subtitles and it does not require an API key nor a headless browser, like other selenium based solutions do! | ⭐ 6,463 | 2025-11-19 |
+| 93 | [nvitop](https://github.com/XuehaiPan/nvitop) | An interactive NVIDIA-GPU process viewer and beyond, the one-stop solution for GPU process management. | ⭐ 6,305 | 2025-11-18 |
+| 94 | [dev-setup](https://github.com/donnemartin/dev-setup) | macOS development environment setup:  Easy-to-understand instructions with automated setup scripts for developer tools like Vim, Sublime Text, Bash, iTerm, Python data analysis, Spark, Hadoop MapReduce, AWS, Heroku, JavaScript web development, Android development, common data stores, and dev-base... | ⭐ 6,241 | 2025-11-17 |
+| 95 | [alive-progress](https://github.com/rsalmei/alive-progress) | A new kind of Progress Bar, with real-time throughput, ETA, and very cool animations! | ⭐ 6,169 | 2025-11-16 |
+| 96 | [httpstat](https://github.com/reorx/httpstat) | curl statistics made simple | ⭐ 6,166 | 2025-11-19 |
+| 97 | [googler](https://github.com/jarun/googler) | :mag: Google from the terminal | ⭐ 6,158 | 2025-11-13 |
+| 98 | [kafka-python](https://github.com/dpkp/kafka-python) | Python client for Apache Kafka | ⭐ 5,854 | 2025-11-19 |
+| 99 | [AidLearning-FrameWork](https://github.com/aidlearning/AidLearning-FrameWork) | 🔥🔥🔥AidLearning is a powerful AIOT development platform, AidLearning builds a linux env supporting GUI, deep learning and visual IDE on Android...Now Aid supports CPU+GPU+NPU for inference with high performance acceleration...Linux on Android or HarmonyOS  | ⭐ 5,729 | 2025-11-18 |
+| 100 | [Claude-Code-Usage-Monitor](https://github.com/Maciek-roboblog/Claude-Code-Usage-Monitor) | Real-time Claude Code usage monitor with predictions and warnings | ⭐ 5,727 | 2025-11-19 |
+| 101 | [legit](https://github.com/frostming/legit) | Git for Humans, Inspired by GitHub for Mac™. | ⭐ 5,699 | 2025-11-13 |
+| 102 | [websockets](https://github.com/python-websockets/websockets) | Library for building WebSocket servers and clients in Python | ⭐ 5,568 | 2025-11-18 |
+| 103 | [MoneyPrinterPlus](https://github.com/ddean2009/MoneyPrinterPlus) | AI一键批量生成各类短视频,自动批量混剪短视频,自动把视频发布到抖音,快手,小红书,视频号上,赚钱从来没有这么容易过! 支持本地语音模型chatTTS,fasterwhisper,GPTSoVITS,支持云语音：Azure,阿里云,腾讯云。支持Stable diffusion,comfyUI直接AI生图。Generate short videos with one click using AI LLM,print money together! support:chatTTS,faster-whisper,GPTSoVITS,Azure,tencent Cloud,Ali Cloud. | ⭐ 5,310 | 2025-11-19 |
+| 104 | [saws](https://github.com/donnemartin/saws) | A supercharged AWS command line interface (CLI). | ⭐ 5,302 | 2025-11-19 |
+| 105 | [harlequin](https://github.com/tconbeer/harlequin) | The SQL IDE for Your Terminal. | ⭐ 5,228 | 2025-11-19 |
+| 106 | [google-cloud-python](https://github.com/googleapis/google-cloud-python) | Google Cloud Client Library for Python | ⭐ 5,149 | 2025-11-18 |
+| 107 | [FunClip](https://github.com/modelscope/FunClip) | Open-source, accurate and easy-to-use video speech recognition & clipping tool, LLM based AI clipping intergrated. | ⭐ 5,148 | 2025-11-19 |
+| 108 | [authlib](https://github.com/authlib/authlib) | The ultimate Python library in building OAuth, OpenID Connect clients and servers. JWS, JWE, JWK, JWA, JWT included. | ⭐ 5,109 | 2025-11-19 |
+| 109 | [tribler](https://github.com/Tribler/tribler) | Privacy enhanced BitTorrent client with P2P content discovery | ⭐ 5,092 | 2025-11-17 |
+| 110 | [webssh](https://github.com/huashengdun/webssh) | :seedling: Web based ssh client | ⭐ 5,002 | 2025-11-18 |
+| 111 | [trafilatura](https://github.com/adbar/trafilatura) | Python & Command-line tool to gather text and metadata on the Web: Crawling, scraping, extraction, output as CSV, JSON, HTML, MD, TXT, XML | ⭐ 4,932 | 2025-11-19 |
+| 112 | [google-maps-services-python](https://github.com/googlemaps/google-maps-services-python) | Python client library for Google Maps API Web Services | ⭐ 4,857 | 2025-11-19 |
+| 113 | [s-tui](https://github.com/amanusk/s-tui) | Terminal-based CPU stress and monitoring utility | ⭐ 4,841 | 2025-11-17 |
+| 114 | [s3cmd](https://github.com/s3tools/s3cmd) | Official s3cmd repo -- Command line tool for managing S3 compatible storage services (including Amazon S3 and CloudFront). | ⭐ 4,813 | 2025-11-19 |
+| 115 | [picacg-qt](https://github.com/tonquer/picacg-qt) | 哔咔漫画, PicACG comic PC client(Windows, Linux, MacOS)  | ⭐ 4,714 | 2025-11-19 |
+| 116 | [Pokemon-Terminal](https://github.com/LazoVelko/Pokemon-Terminal) | Pokemon terminal themes. | ⭐ 4,712 | 2025-11-19 |
+| 117 | [rtv](https://github.com/michael-lazar/rtv) | Browse Reddit from your terminal | ⭐ 4,646 | 2025-11-19 |
+| 118 | [git-sim](https://github.com/initialcommit-com/git-sim) | Visually simulate Git operations in your own repos with a single terminal command. | ⭐ 4,603 | 2025-11-18 |
+| 119 | [guake](https://github.com/Guake/guake) | Drop-down terminal for GNOME | ⭐ 4,599 | 2025-11-18 |
+| 120 | [jasper-client](https://github.com/jasperproject/jasper-client) | Client code for Jasper voice computing platform | ⭐ 4,532 | 2025-11-15 |
+| 121 | [curl_cffi](https://github.com/lexiforest/curl_cffi) | Python binding for curl-impersonate fork via cffi. A http client that can impersonate browser tls/ja3/http2 fingerprints. | ⭐ 4,471 | 2025-11-18 |
+| 122 | [nginx-ui](https://github.com/schenkd/nginx-ui) | Nginx UI allows you to access and modify the nginx configurations files without cli.  | ⭐ 4,465 | 2025-11-16 |
+| 123 | [iSponsorBlockTV](https://github.com/dmunozv04/iSponsorBlockTV) | SponsorBlock client for all YouTube TV clients. | ⭐ 4,397 | 2025-11-19 |
+| 124 | [notion-py](https://github.com/jamalex/notion-py) | Unofficial Python API client for Notion.so | ⭐ 4,379 | 2025-11-16 |
+| 125 | [azure-cli](https://github.com/Azure/azure-cli) | Azure Command-Line Interface | ⭐ 4,361 | 2025-11-19 |
+| 126 | [asitop](https://github.com/tlkh/asitop) | Perf monitoring CLI tool for Apple Silicon | ⭐ 4,353 | 2025-11-17 |
+| 127 | [elasticsearch-py](https://github.com/elastic/elasticsearch-py) | Official Python client for Elasticsearch | ⭐ 4,353 | 2025-11-18 |
+| 128 | [deep-daze](https://github.com/lucidrains/deep-daze) | Simple command line tool for text to image generation using OpenAI's CLIP and Siren (Implicit neural representation network). Technique was originally created by https://twitter.com/advadnoun | ⭐ 4,341 | 2025-11-17 |
+| 129 | [present](https://github.com/vinayak-mehta/present) | A terminal-based presentation tool with colors and effects. | ⭐ 4,341 | 2025-11-13 |
+| 130 | [tmuxp](https://github.com/tmux-python/tmuxp) | 🖥️ Session manager for tmux, built on libtmux. | ⭐ 4,341 | 2025-11-18 |
+| 131 | [gpustat](https://github.com/wookayin/gpustat) | 📊 A simple command-line utility for querying and monitoring GPU status | ⭐ 4,290 | 2025-11-18 |
+| 132 | [python-socketio](https://github.com/miguelgrinberg/python-socketio) | Python Socket.IO server and client | ⭐ 4,281 | 2025-11-18 |
+| 133 | [client_python](https://github.com/prometheus/client_python) | Prometheus instrumentation library for Python applications | ⭐ 4,259 | 2025-11-18 |
+| 134 | [PyChatGPT](https://github.com/rawandahmad698/PyChatGPT) | ⚡️ Python client for the unofficial ChatGPT API with auto token regeneration, conversation tracking, proxy support and more. | ⭐ 4,211 | 2025-11-17 |
+| 135 | [asciimatics](https://github.com/peterbrittain/asciimatics) | A cross platform package to do curses-like operations, plus higher level APIs and widgets to create text UIs and ASCII art animations | ⭐ 4,209 | 2025-11-17 |
+| 136 | [autosub](https://github.com/agermanidis/autosub) | [NO LONGER MAINTAINED] Command-line utility for auto-generating subtitles for any video file | ⭐ 4,199 | 2025-11-03 |
+| 137 | [wifijammer](https://github.com/DanMcInerney/wifijammer) | Continuously jam all wifi clients/routers | ⭐ 4,185 | 2025-11-18 |
+| 138 | [python-miio](https://github.com/rytilahti/python-miio) | Python library & console tool for controlling Xiaomi smart appliances | ⭐ 4,136 | 2025-11-18 |
+| 139 | [trash-cli](https://github.com/andreafrancia/trash-cli) | Command line interface to the freedesktop.org trashcan. | ⭐ 4,115 | 2025-11-19 |
+| 140 | [haxor-news](https://github.com/donnemartin/haxor-news) | Browse Hacker News like a haxor: A Hacker News command line interface (CLI). | ⭐ 4,073 | 2025-11-18 |
+| 141 | [gptme](https://github.com/gptme/gptme) | Your agent in your terminal, equipped with local tools: writes code, uses the terminal, browses the web, vision. | ⭐ 4,066 | 2025-11-18 |
+| 142 | [ssh-audit](https://github.com/jtesta/ssh-audit) | SSH server & client security auditing (banner, key exchange, encryption, mac, compression, compatibility, security, etc) | ⭐ 3,973 | 2025-11-18 |
+| 143 | [urllib3](https://github.com/urllib3/urllib3) | urllib3 is a user-friendly HTTP client library for Python | ⭐ 3,963 | 2025-11-14 |
+| 144 | [Artificial-Intelligence-Deep-Learning-Machine-Learning-Tutorials](https://github.com/TarrySingh/Artificial-Intelligence-Deep-Learning-Machine-Learning-Tutorials) | A comprehensive list of Deep Learning / Artificial Intelligence and Machine Learning tutorials - rapidly expanding into areas of AI/Deep Learning / Machine Vision / NLP and industry specific areas such as Climate / Energy, Automotives, Retail, Pharma, Medicine, Healthcare, Policy, Ethics and more. | ⭐ 3,937 | 2025-11-18 |
+| 145 | [s2client-proto](https://github.com/Blizzard/s2client-proto) | StarCraft II Client - protocol definitions used to communicate with StarCraft II. | ⭐ 3,907 | 2025-11-19 |
+| 146 | [elasticsearch-dsl-py](https://github.com/elastic/elasticsearch-dsl-py) | High level Python client for Elasticsearch | ⭐ 3,878 | 2025-11-16 |
+| 147 | [livestreamer](https://github.com/chrippa/livestreamer) | Command-line utility that extracts streams from various services and pipes them into a video player of choice. No longer maintained, use streamlink or youtube-dl instead. | ⭐ 3,873 | 2025-11-16 |
+| 148 | [tox](https://github.com/tox-dev/tox) | Command line driven CI frontend and development task automation tool. | ⭐ 3,859 | 2025-11-18 |
+| 149 | [mtkclient](https://github.com/bkerler/mtkclient) | MTK reverse engineering and flash tool | ⭐ 3,841 | 2025-11-19 |
+| 150 | [pika](https://github.com/pika/pika) | Pure Python RabbitMQ/AMQP 0-9-1 client library | ⭐ 3,836 | 2025-11-18 |
+| 151 | [KoboldAI-Client](https://github.com/KoboldAI/KoboldAI-Client) | For GGUF support, see KoboldCPP: https://github.com/LostRuins/koboldcpp | ⭐ 3,819 | 2025-11-17 |
+| 152 | [toolong](https://github.com/Textualize/toolong) | A terminal application to view, tail, merge, and search log files (plus JSONL). | ⭐ 3,788 | 2025-11-18 |
+| 153 | [colorama](https://github.com/tartley/colorama) | Simple cross-platform colored terminal text in Python | ⭐ 3,745 | 2025-11-17 |
+| 154 | [llm-workflow-engine](https://github.com/llm-workflow-engine/llm-workflow-engine) | Power CLI and Workflow manager for LLMs (core package) | ⭐ 3,713 | 2025-11-18 |
+| 155 | [terminaltexteffects](https://github.com/ChrisBuilds/terminaltexteffects) | TerminalTextEffects (TTE) is a terminal visual effects engine, application, and Python library. | ⭐ 3,695 | 2025-11-19 |
+| 156 | [websocket-client](https://github.com/websocket-client/websocket-client) | WebSocket client for Python | ⭐ 3,689 | 2025-11-18 |
+| 157 | [pypush](https://github.com/JJTech0130/pypush) | Python APNs and iMessage client | ⭐ 3,682 | 2025-11-18 |
+| 158 | [bullet](https://github.com/bchao1/bullet) | 🚅 Interactive prompts made simple. Build a prompt like stacking blocks. | ⭐ 3,623 | 2025-11-18 |
+| 159 | [coala](https://github.com/coala/coala) | coala provides a unified command-line interface for linting and fixing all your code, regardless of the programming languages you use. | ⭐ 3,582 | 2025-11-13 |
+| 160 | [gcalcli](https://github.com/insanum/gcalcli) | Google Calendar Command Line Interface | ⭐ 3,548 | 2025-11-19 |
+| 161 | [rainbowstream](https://github.com/orakaro/rainbowstream) | A smart and nice Twitter client on terminal written in Python. | ⭐ 3,534 | 2025-11-15 |
+| 162 | [doitlive](https://github.com/sloria/doitlive) | Because sometimes you need to do it live | ⭐ 3,521 | 2025-11-17 |
+| 163 | [rich-cli](https://github.com/Textualize/rich-cli) | Rich-cli is a command line toolbox for fancy output in the terminal | ⭐ 3,502 | 2025-11-18 |
+| 164 | [ytmdl](https://github.com/deepjyoti30/ytmdl) | A simple app to get songs from YouTube in mp3 format with artist name, album name etc from sources like iTunes, Spotify, LastFM, Deezer, Gaana etc. | ⭐ 3,405 | 2025-11-18 |
+| 165 | [PyInquirer](https://github.com/CITGuru/PyInquirer) | A Python module for common interactive command line user interfaces | ⭐ 1,992 | 2025-11-10 |
+| 166 | [doit](https://github.com/pydoit/doit) | CLI task management & automation tool | ⭐ 1,986 | 2025-11-18 |
+| 167 | [tiptop](https://github.com/nschloe/tiptop) | :desktop_computer: Command-line system monitoring | ⭐ 1,974 | 2025-11-19 |
+| 168 | [python-zeep](https://github.com/mvantellingen/python-zeep) | A Python SOAP client | ⭐ 1,967 | 2025-11-14 |
+| 169 | [gitless](https://github.com/gitless-vcs/gitless) | A simple version control system built on top of Git | ⭐ 1,945 | 2025-11-14 |
+| 170 | [sqlite-utils](https://github.com/simonw/sqlite-utils) | Python CLI utility and library for manipulating SQLite databases | ⭐ 1,921 | 2025-11-19 |
+| 171 | [bashplotlib](https://github.com/glamp/bashplotlib) | plotting in the terminal | ⭐ 1,907 | 2025-11-13 |
+| 172 | [radon](https://github.com/rubik/radon) | Various code metrics for Python code | ⭐ 1,902 | 2025-11-18 |
+
+</details>
+
+
+## API Development
+
+| # | Repository | Description | Stars | Last Update |
+|---|------------|-------------|-------|-------------|
+| 1 | [public-apis](https://github.com/public-apis/public-apis) | A collective list of free APIs | ⭐ 379,388 | 2025-11-19 |
+| 2 | [ComfyUI](https://github.com/comfyanonymous/ComfyUI) | The most powerful and modular diffusion model GUI, api and backend with a graph/nodes interface. | ⭐ 93,958 | 2025-11-19 |
+| 3 | [fastapi](https://github.com/fastapi/fastapi) | FastAPI framework, high performance, easy to learn, fast to code, ready for production | ⭐ 92,062 | 2025-11-19 |
+| 4 | [funNLP](https://github.com/fighting41love/funNLP) | 中英文敏感词、语言检测、中外手机/电话归属地/运营商查询、名字推断性别、手机号抽取、身份证抽取、邮箱抽取、中日文人名库、中文缩写库、拆字词典、词汇情感值、停用词、反动词表、暴恐词表、繁简体转换、... | ⭐ 77,313 | 2025-11-19 |
+| 5 | [scrapy](https://github.com/scrapy/scrapy) | Scrapy, a fast high-level web crawling & scraping framework for Python. | ⭐ 58,973 | 2025-11-19 |
+| 6 | [face_recognition](https://github.com/ageitgey/face_recognition) | The world's simplest facial recognition api for Python and the command line | ⭐ 55,771 | 2025-11-19 |
+| 7 | [quivr](https://github.com/QuivrHQ/quivr) | Opiniated RAG for integrating GenAI in your apps 🧠   Focus on your product rather than the RAG. E... | ⭐ 38,624 | 2025-11-19 |
+| 8 | [cli](https://github.com/httpie/cli) | 🥧 HTTPie CLI  — modern, user-friendly command-line HTTP client for the API era. JSON support, col... | ⭐ 37,042 | 2025-11-19 |
+| 9 | [GPT_API_free](https://github.com/chatanywhere/GPT_API_free) | Free ChatGPT&DeepSeek API Key，免费ChatGPT&DeepSeek API。免费接入DeepSeek API和GPT4 API，支持 gpt \| deepseek... | ⭐ 34,445 | 2025-11-19 |
+| 10 | [textual](https://github.com/Textualize/textual) | The lean application framework for Python.  Build sophisticated user interfaces with a simple Pyt... | ⭐ 32,299 | 2025-11-19 |
+
+<details>
+<summary>Show 150 more API Development repositories...</summary>
+
+| # | Repository | Description | Stars | Last Update |
+|---|------------|-------------|-------|-------------|
+| 11 | [litellm](https://github.com/BerriAI/litellm) | Python SDK, Proxy Server (AI Gateway) to call 100+ LLM APIs in OpenAI (or native) format, with cost tracking, guardrails, loadbalancing and logging. [Bedrock, Azure, OpenAI, VertexAI, Cohere, Anthropic, Sagemaker, HuggingFace, VLLM, NVIDIA NIM] | ⭐ 31,289 | 2025-11-19 |
+| 12 | [django-rest-framework](https://github.com/encode/django-rest-framework) | Web APIs for Django. 🎸 | ⭐ 29,672 | 2025-11-19 |
+| 13 | [openai-python](https://github.com/openai/openai-python) | The official Python library for the OpenAI API | ⭐ 29,324 | 2025-11-19 |
+| 14 | [linkedin-skill-assessments-quizzes](https://github.com/Ebazhanov/linkedin-skill-assessments-quizzes) | Full reference of LinkedIn answers 2024 for skill assessments (aws-lambda, rest-api, javascript, react, git, html, jquery, mongodb, java, Go, python, machine-learning, power-point) linkedin excel test lösungen, linkedin machine learning test LinkedIn test questions and answers  | ⭐ 28,665 | 2025-11-18 |
+| 15 | [ChatGPT](https://github.com/acheong08/ChatGPT) | Reverse engineered ChatGPT API | ⭐ 28,023 | 2025-11-17 |
+| 16 | [ItChat](https://github.com/littlecodersh/ItChat) | A complete and graceful API for Wechat. 微信个人号接口、微信机器人及命令行微信，三十行即可自定义个人号机器人。 | ⭐ 26,603 | 2025-11-19 |
+| 17 | [mihomo](https://github.com/MetaCubeX/mihomo) | A simple Python Pydantic model for Honkai: Star Rail parsed data from the Mihomo API. | ⭐ 24,414 | 2025-11-19 |
+| 18 | [agenticSeek](https://github.com/Fosowl/agenticSeek) | Fully Local Manus AI. No APIs, No $200 monthly bills. Enjoy an autonomous agent that thinks, browses the web, and code for the sole cost of electricity. 🔔 Official updates only via twitter @Martin993886460 (Beware of fake account) | ⭐ 23,700 | 2025-11-19 |
+| 19 | [saleor](https://github.com/saleor/saleor) | Saleor Core: the high performance, composable, headless commerce API. | ⭐ 22,306 | 2025-11-19 |
+| 20 | [iptv-api](https://github.com/Guovin/iptv-api) | 📺IPTV直播源自动更新平台『🤖全自动采集、筛选、测速、生成流程🚀』：每日更新两次，提供免费结果订阅，输入播放器即可观看；频道自定义；个性化配置；订阅源/组播源/酒店源/本地源；IPv4/IPv6；接口验效；推流；工作流、Docker、命令行、GUI多端部署 \| IPTV live streaming source automatic update platform | ⭐ 20,079 | 2025-11-19 |
+| 21 | [airbyte](https://github.com/airbytehq/airbyte) | The leading data integration platform for ETL / ELT data pipelines from APIs, databases & files to data warehouses, data lakes & data lakehouses. Both self-hosted and Cloud-hosted. | ⭐ 20,057 | 2025-11-19 |
+| 22 | [yfinance](https://github.com/ranaroussi/yfinance) | Download market data from Yahoo! Finance's API | ⭐ 19,894 | 2025-11-19 |
+| 23 | [skyvern](https://github.com/Skyvern-AI/skyvern) | Automate browser based workflows with AI | ⭐ 18,378 | 2025-11-19 |
+| 24 | [DocsGPT](https://github.com/arc53/DocsGPT) | Private AI platform for agents, assistants and enterprise search. Built-in Agent Builder, Deep research, Document analysis, Multi-model support, and API connectivity for agents. | ⭐ 17,378 | 2025-11-19 |
+| 25 | [twint](https://github.com/twintproject/twint) | An advanced Twitter scraping & OSINT tool written in Python that doesn't use Twitter's API, allowing you to scrape a user's followers, following, Tweets and more while evading most API limitations. | ⭐ 16,275 | 2025-11-19 |
+| 26 | [discord.py](https://github.com/Rapptz/discord.py) | An API wrapper for Discord written in Python. | ⭐ 15,789 | 2025-11-19 |
+| 27 | [ChuanhuChatGPT](https://github.com/GaiZhenbiao/ChuanhuChatGPT) | GUI for ChatGPT API and many LLMs. Supports agents, file-based QA, GPT finetuning and query with web search. All with a neat UI. | ⭐ 15,422 | 2025-11-19 |
+| 28 | [awx](https://github.com/ansible/awx) | AWX provides a web-based user interface, REST API, and task engine built on top of Ansible. It is one of the upstream projects for Red Hat Ansible Automation Platform. | ⭐ 15,054 | 2025-11-18 |
+| 29 | [Douyin_TikTok_Download_API](https://github.com/Evil0ctal/Douyin_TikTok_Download_API) | 🚀「Douyin_TikTok_Download_API」是一个开箱即用的高性能异步抖音、快手、TikTok、Bilibili数据爬取工具，支持API调用，在线批量解析及下载。 | ⭐ 14,965 | 2025-11-19 |
+| 30 | [wxpy](https://github.com/youfou/wxpy) | 微信机器人 / 可能是最优雅的微信个人号 API ✨✨ | ⭐ 14,284 | 2025-11-18 |
+| 31 | [httpbin](https://github.com/postmanlabs/httpbin) | HTTP Request & Response Service, written in Python + Flask. | ⭐ 13,388 | 2025-11-19 |
+| 32 | [LibreTranslate](https://github.com/LibreTranslate/LibreTranslate) | Free and Open Source Machine Translation API. Self-hosted, offline capable and easy to setup. | ⭐ 13,104 | 2025-11-19 |
+| 33 | [pytube](https://github.com/pytube/pytube) | A lightweight, dependency-free Python library (and command-line utility) for downloading YouTube Videos. | ⭐ 13,007 | 2025-11-19 |
+| 34 | [gorilla](https://github.com/ShishirPatil/gorilla) | Gorilla: Training and Evaluating LLMs for Function Calls (Tool Calls) | ⭐ 12,559 | 2025-11-19 |
+| 35 | [TikTokDownloader](https://github.com/JoeanAmier/TikTokDownloader) | TikTok 发布/喜欢/合辑/直播/视频/图集/音乐；抖音发布/喜欢/收藏/收藏夹/视频/图集/实况/直播/音乐/合集/评论/账号/搜索/热榜数据采集工具/下载工具 | ⭐ 12,344 | 2025-11-18 |
+| 36 | [Fay](https://github.com/xszyou/Fay) | fay是一个帮助数字人（2.5d、3d、移动、pc、网页）或大语言模型（openai兼容、deepseek）连通业务系统的mcp框架。 | ⭐ 12,075 | 2025-11-19 |
+| 37 | [OpenLLM](https://github.com/bentoml/OpenLLM) | Run any open-source LLMs, such as DeepSeek and Llama, as OpenAI compatible API endpoint in the cloud. | ⭐ 11,934 | 2025-11-19 |
+| 38 | [SeleniumBase](https://github.com/seleniumbase/SeleniumBase) | Python APIs for web automation, testing, and bypassing bot-detection with ease. | ⭐ 11,889 | 2025-11-18 |
+| 39 | [Telethon](https://github.com/LonamiWebs/Telethon) | Pure Python 3 MTProto API Telegram client library, for bots too! | ⭐ 11,509 | 2025-11-19 |
+| 40 | [FlareSolverr](https://github.com/FlareSolverr/FlareSolverr) | Proxy server to bypass Cloudflare protection | ⭐ 11,468 | 2025-11-19 |
+| 41 | [fastapi_mcp](https://github.com/tadata-org/fastapi_mcp) | Expose your FastAPI endpoints as Model Context Protocol (MCP) tools, with Auth! | ⭐ 11,085 | 2025-11-19 |
+| 42 | [posting](https://github.com/darrenburns/posting) | The modern API client that lives in your terminal. | ⭐ 10,753 | 2025-11-19 |
+| 43 | [Gymnasium](https://github.com/Farama-Foundation/Gymnasium) | An API standard for single-agent reinforcement learning environments, with popular reference environments and related utilities (formerly Gym) | ⭐ 10,669 | 2025-11-19 |
+| 44 | [mealie](https://github.com/mealie-recipes/mealie) | Mealie is a self hosted recipe manager and meal planner with a RestAPI backend and a reactive frontend application built in Vue for a pleasant user experience for the whole family. Easily add recipes into your database by providing the url and mealie will automatically import the relevant data or... | ⭐ 10,588 | 2025-11-19 |
+| 45 | [falcon](https://github.com/falconry/falcon) | The no-magic web API and microservices framework for Python developers, with a focus on reliability and performance at scale. | ⭐ 9,758 | 2025-11-16 |
+| 46 | [tflearn](https://github.com/tflearn/tflearn) | Deep learning library featuring a higher-level API for TensorFlow. | ⭐ 9,619 | 2025-11-13 |
+| 47 | [portia](https://github.com/scrapinghub/portia) | Visual scraping for Scrapy | ⭐ 9,471 | 2025-11-13 |
+| 48 | [edge-tts](https://github.com/rany2/edge-tts) | Use Microsoft Edge's online text-to-speech service from Python WITHOUT needing Microsoft Edge or Windows or an API key | ⭐ 9,372 | 2025-11-19 |
+| 49 | [frappe](https://github.com/frappe/frappe) | Low code web framework for real world applications, in Python and Javascript | ⭐ 9,346 | 2025-11-19 |
+| 50 | [XHS-Downloader](https://github.com/JoeanAmier/XHS-Downloader) | 小红书（XiaoHongShu、RedNote）链接提取/作品采集工具：提取账号发布、收藏、点赞、专辑作品链接；提取搜索结果作品、用户链接；采集小红书作品信息；提取小红书作品下载地址；下载小红书无水印作品文件 | ⭐ 9,201 | 2025-11-19 |
+| 51 | [http-prompt](https://github.com/httpie/http-prompt) | An interactive command-line HTTP and API testing client built on top of HTTPie featuring autocomplete, syntax highlighting, and more. https://twitter.com/httpie | ⭐ 9,079 | 2025-11-15 |
+| 52 | [countries-states-cities-database](https://github.com/dr5hn/countries-states-cities-database) | 🌍 Discover our global repository of countries, states, and cities!  🏙️ Get comprehensive data in JSON, SQL, PSQL, SQLSERVER, MONGODB, SQLITE, XML, YAML, and CSV formats. Access ISO2, ISO3 codes, country code, capital, native language, timezones (for countries), and more. #countries #states #cities | ⭐ 8,967 | 2025-11-19 |
+| 53 | [speech_recognition](https://github.com/Uberi/speech_recognition) | Speech recognition module for Python, supporting several engines and APIs, online and offline. | ⭐ 8,902 | 2025-11-18 |
+| 54 | [pattern](https://github.com/clips/pattern) | Web mining module for Python, with tools for scraping, natural language processing, machine learning, network analysis and visualization. | ⭐ 8,844 | 2025-11-18 |
+| 55 | [WARP-Clash-API](https://github.com/vvbbnn00/WARP-Clash-API) | 该项目可以让你通过订阅的方式使用Cloudflare WARP+，自动获取流量。This project enables you to use Cloudflare WARP+ through subscription, automatically acquiring traffic. | ⭐ 8,782 | 2025-11-19 |
+| 56 | [inference](https://github.com/xorbitsai/inference) | Swap GPT for any LLM by changing a single line of code. Xinference lets you run open-source, speech, and multimodal models on cloud, on-prem, or your laptop — all through one unified, production-ready inference API. | ⭐ 8,755 | 2025-11-19 |
+| 57 | [django-ninja](https://github.com/vitalik/django-ninja) | 💨  Fast, Async-ready, Openapi, type hints based framework for building APIs | ⭐ 8,716 | 2025-11-18 |
+| 58 | [pyTelegramBotAPI](https://github.com/eternnoir/pyTelegramBotAPI) | Python Telegram bot api. | ⭐ 8,605 | 2025-11-19 |
+| 59 | [google-api-python-client](https://github.com/googleapis/google-api-python-client) | 🐍 The official Python client library for Google's discovery based APIs. | ⭐ 8,571 | 2025-11-18 |
+| 60 | [video-subtitle-remover](https://github.com/YaoFANGUK/video-subtitle-remover) | 基于AI的图片/视频硬字幕去除、文本水印去除，无损分辨率生成去字幕、去水印后的图片/视频文件。无需申请第三方API，本地实现。AI-based tool for removing hard-coded subtitles and text-like watermarks from videos or Pictures. | ⭐ 8,544 | 2025-11-19 |
+| 61 | [yewtube](https://github.com/mps-youtube/yewtube) | yewtube, forked from mps-youtube , is a Terminal based YouTube player and downloader. No Youtube API key required. | ⭐ 8,535 | 2025-11-18 |
+| 62 | [graphene](https://github.com/graphql-python/graphene) | GraphQL framework for Python | ⭐ 8,238 | 2025-11-17 |
+| 63 | [BentoML](https://github.com/bentoml/BentoML) | The easiest way to serve AI apps and models - Build Model Inference APIs, Job queues, LLM apps, Multi-model pipelines, and more! | ⭐ 8,212 | 2025-11-18 |
+| 64 | [Scrapling](https://github.com/D4Vinci/Scrapling) | 🕷️ An undetectable, powerful, flexible, high-performance Python library to make Web Scraping Easy and Effortless as it should be! | ⭐ 8,169 | 2025-11-19 |
+| 65 | [TikTokDownload](https://github.com/Johnserf-Seed/TikTokDownload) | 抖音去水印批量下载用户主页作品、喜欢、收藏、图文、音频 | ⭐ 8,165 | 2025-11-19 |
+| 66 | [video-subtitle-extractor](https://github.com/YaoFANGUK/video-subtitle-extractor) | 视频硬字幕提取，生成srt文件。无需申请第三方API，本地实现文本识别。基于深度学习的视频字幕提取框架，包含字幕区域检测、字幕内容提取。A GUI tool for extracting hard-coded subtitle (hardsub) from videos and generating srt files.  | ⭐ 8,064 | 2025-11-18 |
+| 67 | [EdgeGPT](https://github.com/acheong08/EdgeGPT) | Reverse engineered API of Microsoft's Bing Chat AI | ⭐ 7,969 | 2025-11-15 |
+| 68 | [litestar](https://github.com/litestar-org/litestar) | Light, flexible and extensible ASGI framework \| Built to scale | ⭐ 7,680 | 2025-11-19 |
+| 69 | [PyGithub](https://github.com/PyGithub/PyGithub) | Typed interactions with the GitHub API v3 | ⭐ 7,592 | 2025-11-18 |
+| 70 | [R2R](https://github.com/SciPhi-AI/R2R) | SoTA production-ready AI retrieval system. Agentic Retrieval-Augmented Generation (RAG) with a RESTful API. | ⭐ 7,460 | 2025-11-18 |
+| 71 | [gspread](https://github.com/burnash/gspread) | Google Sheets Python API | ⭐ 7,424 | 2025-11-17 |
+| 72 | [ChatTTS-ui](https://github.com/jianchang512/ChatTTS-ui) | 一个简单的本地网页界面，使用ChatTTS将文字合成为语音，同时支持对外提供API接口。A simple native web interface that uses ChatTTS to synthesize text into speech, along with support for external API interfaces. | ⭐ 7,416 | 2025-11-19 |
+| 73 | [WeixinBot](https://github.com/Urinx/WeixinBot) | 网页版微信API，包含终端版微信及微信机器人 | ⭐ 7,343 | 2025-11-18 |
+| 74 | [crawlee-python](https://github.com/apify/crawlee-python) | Crawlee—A web scraping and browser automation library for Python to build reliable crawlers. Extract data for AI, LLMs, RAG, or GPTs. Download HTML, PDF, JPG, PNG, and other files from websites. Works with BeautifulSoup, Playwright, and raw HTTP. Both headful and headless mode. With proxy rotation. | ⭐ 7,185 | 2025-11-19 |
+| 75 | [docker-py](https://github.com/docker/docker-py) | A Python library for the Docker Engine API | ⭐ 7,123 | 2025-11-18 |
+| 76 | [kaggle-api](https://github.com/Kaggle/kaggle-api) | Official Kaggle API | ⭐ 6,978 | 2025-11-19 |
+| 77 | [python-binance](https://github.com/sammchardy/python-binance) | Binance Exchange API python implementation for automated trading | ⭐ 6,971 | 2025-11-18 |
+| 78 | [flask-restful](https://github.com/flask-restful/flask-restful) | Simple framework for creating REST APIs | ⭐ 6,928 | 2025-11-15 |
+| 79 | [hug](https://github.com/hugapi/hug) | Embrace the APIs of the future. Hug aims to make developing APIs as simple as possible, but no simpler. | ⭐ 6,905 | 2025-11-08 |
+| 80 | [eve](https://github.com/pyeve/eve) | REST API framework designed for human beings | ⭐ 6,736 | 2025-11-13 |
+| 81 | [free-llm-api-resources](https://github.com/cheahjs/free-llm-api-resources) | A list of free LLM inference resources accessible via API. | ⭐ 6,621 | 2025-11-19 |
+| 82 | [mesop](https://github.com/mesop-dev/mesop) | Rapidly build AI apps in Python | ⭐ 6,481 | 2025-11-19 |
+| 83 | [youtube-transcript-api](https://github.com/jdepoix/youtube-transcript-api) | This is a python API which allows you to get the transcript/subtitles for a given YouTube video. It also works for automatically generated subtitles and it does not require an API key nor a headless browser, like other selenium based solutions do! | ⭐ 6,463 | 2025-11-19 |
+| 84 | [awesome-chatgpt-api](https://github.com/reorx/awesome-chatgpt-api) | Curated list of apps and tools that not only use the new ChatGPT API, but also allow users to configure their own API keys, enabling free and on-demand usage of their own quota. | ⭐ 6,273 | 2025-11-17 |
+| 85 | [unstract](https://github.com/Zipstack/unstract) | No-code LLM Platform to launch APIs and ETL Pipelines to structure unstructured documents | ⭐ 5,950 | 2025-11-19 |
+| 86 | [TikTok-Api](https://github.com/davidteather/TikTok-Api) | The Unofficial TikTok API Wrapper In Python | ⭐ 5,894 | 2025-11-18 |
+| 87 | [fastapi-users](https://github.com/fastapi-users/fastapi-users) | Ready-to-use and customizable users management for FastAPI | ⭐ 5,719 | 2025-11-18 |
+| 88 | [Marzban](https://github.com/Gozargah/Marzban) | Unified GUI Censorship Resistant Solution Powered by Xray | ⭐ 5,700 | 2025-11-19 |
+| 89 | [mininet](https://github.com/mininet/mininet) | Emulator for rapid prototyping of Software Defined Networks | ⭐ 5,693 | 2025-11-18 |
+| 90 | [freegpt-webui](https://github.com/ramon-victor/freegpt-webui) | GPT 3.5/4 with a Chat Web UI. No API key required. | ⭐ 5,676 | 2025-11-17 |
+| 91 | [instagrapi](https://github.com/subzeroid/instagrapi) | 🔥 The fastest and powerful Python library for Instagram Private API 2026 with HikerAPI SaaS | ⭐ 5,657 | 2025-11-19 |
+| 92 | [apistar](https://github.com/encode/apistar) | The Web API toolkit. 🛠 | ⭐ 5,560 | 2025-11-03 |
+| 93 | [chatgpt_telegram_bot](https://github.com/father-bot/chatgpt_telegram_bot) | 💬 Telegram bot with ChatGPT, Python-based, using OpenAI's API. | ⭐ 5,480 | 2025-11-17 |
+| 94 | [klavis](https://github.com/Klavis-AI/klavis) | Klavis AI (YC X25):  MCP integration platforms that let AI agents use tools reliably at any scale | ⭐ 5,463 | 2025-11-18 |
+| 95 | [aiogram](https://github.com/aiogram/aiogram) | aiogram is a modern and fully asynchronous framework for Telegram Bot API written in Python using asyncio | ⭐ 5,429 | 2025-11-18 |
+| 96 | [spotipy](https://github.com/spotipy-dev/spotipy) | A light weight Python library for the Spotify Web API | ⭐ 5,331 | 2025-11-19 |
+| 97 | [RapidOCR](https://github.com/RapidAI/RapidOCR) | 📄 Awesome OCR multiple programing languages toolkits based on ONNXRuntime, OpenVINO, PaddlePaddle and PyTorch. | ⭐ 5,275 | 2025-11-19 |
+| 98 | [Bard-API](https://github.com/dsdanielpark/Bard-API) | The unofficial python package that returns response of Google Bard through cookie value. | ⭐ 5,235 | 2025-11-11 |
+| 99 | [sapiens](https://github.com/facebookresearch/sapiens) | High-resolution models for human tasks. | ⭐ 5,211 | 2025-11-18 |
+| 100 | [grr](https://github.com/google/grr) | GRR Rapid Response: remote live forensics for incident response | ⭐ 4,996 | 2025-11-18 |
+| 101 | [AutoGPTQ](https://github.com/AutoGPTQ/AutoGPTQ) | An easy-to-use LLMs quantization package with user-friendly apis, based on GPTQ algorithm. | ⭐ 4,989 | 2025-11-16 |
+| 102 | [cf2dns](https://github.com/ddgth/cf2dns) | 筛选出优质的Cloudflare IP，并使用域名服务商提供的API解析到不同线路以达到网站加速的效果,新增假墙防御方式 | ⭐ 4,962 | 2025-11-19 |
+| 103 | [trafilatura](https://github.com/adbar/trafilatura) | Python & Command-line tool to gather text and metadata on the Web: Crawling, scraping, extraction, output as CSV, JSON, HTML, MD, TXT, XML | ⭐ 4,932 | 2025-11-19 |
+| 104 | [Flask-AppBuilder](https://github.com/dpgaspar/Flask-AppBuilder) | Simple and rapid application development framework, built on top of Flask. includes detailed security, auto CRUD generation for your models, google charts and much more. Demo (login with guest/welcome) - http://flaskappbuilder.pythonanywhere.com/ | ⭐ 4,924 | 2025-11-19 |
+| 105 | [ckan](https://github.com/ckan/ckan) | CKAN is an open-source DMS (data management system) for powering data hubs and data portals. CKAN makes it easy to publish, share and use data. It powers catalog.data.gov, open.canada.ca/data, data.humdata.org among many other sites. | ⭐ 4,885 | 2025-11-18 |
+| 106 | [pokeapi](https://github.com/PokeAPI/pokeapi) | The Pokémon API | ⭐ 4,876 | 2025-11-19 |
+| 107 | [google-maps-services-python](https://github.com/googlemaps/google-maps-services-python) | Python client library for Google Maps API Web Services | ⭐ 4,857 | 2025-11-19 |
+| 108 | [igbot](https://github.com/ohld/igbot) | 🐙 Free scripts, bots and Python API wrapper. Get free followers with our auto like, auto follow and other scripts! | ⭐ 4,822 | 2025-11-18 |
+| 109 | [Cirq](https://github.com/quantumlib/Cirq) | Python framework for creating, editing, and invoking Noisy Intermediate-Scale Quantum (NISQ) circuits. | ⭐ 4,770 | 2025-11-18 |
+| 110 | [JMComic-Crawler-Python](https://github.com/hect0x7/JMComic-Crawler-Python) | Python API for JMComic \| 提供Python API访问禁漫天堂，同时支持网页端和移动端 \| 禁漫天堂GitHub Actions下载器🚀 | ⭐ 4,745 | 2025-11-19 |
+| 111 | [aci](https://github.com/aipotheosis-labs/aci) | ACI.dev is the open source tool-calling platform that hooks up 600+ tools into any agentic IDE or custom AI agent through direct function calling or a unified MCP server. The birthplace of VibeOps. | ⭐ 4,673 | 2025-11-18 |
+| 112 | [alpha_vantage](https://github.com/RomelTorres/alpha_vantage) | A python wrapper for Alpha Vantage API for financial data. | ⭐ 4,662 | 2025-11-18 |
+| 113 | [pyrogram](https://github.com/pyrogram/pyrogram) | Elegant, modern and asynchronous Telegram MTProto API framework in Python for users and bots | ⭐ 4,582 | 2025-11-18 |
+| 114 | [connexion](https://github.com/spec-first/connexion) | Connexion is a modern Python web framework that makes spec-first and api-first development easy. | ⭐ 4,572 | 2025-11-18 |
+| 115 | [Integuru](https://github.com/Integuru-AI/Integuru) | The first AI agent that builds permissionless integrations through reverse engineering platforms' internal APIs. | ⭐ 4,497 | 2025-11-17 |
+| 116 | [emissary](https://github.com/emissary-ingress/emissary) | open source Kubernetes-native API gateway for microservices built on the Envoy Proxy | ⭐ 4,481 | 2025-11-19 |
+| 117 | [strawberry](https://github.com/strawberry-graphql/strawberry) | A GraphQL library for Python that leverages type annotations 🍓 | ⭐ 4,468 | 2025-11-19 |
+| 118 | [kinto](https://github.com/Kinto/kinto) | A generic JSON document store with sharing and synchronisation capabilities. | ⭐ 4,390 | 2025-11-18 |
+| 119 | [notion-py](https://github.com/jamalex/notion-py) | Unofficial Python API client for Notion.so | ⭐ 4,379 | 2025-11-16 |
+| 120 | [graphene-django](https://github.com/graphql-python/graphene-django) | Build powerful, efficient, and flexible GraphQL APIs with seamless Django integration. | ⭐ 4,376 | 2025-11-17 |
+| 121 | [PyChatGPT](https://github.com/rawandahmad698/PyChatGPT) | ⚡️ Python client for the unofficial ChatGPT API with auto token regeneration, conversation tracking, proxy support and more. | ⭐ 4,211 | 2025-11-17 |
+| 122 | [asciimatics](https://github.com/peterbrittain/asciimatics) | A cross platform package to do curses-like operations, plus higher level APIs and widgets to create text UIs and ASCII art animations | ⭐ 4,209 | 2025-11-17 |
+| 123 | [splash](https://github.com/scrapinghub/splash) | Lightweight, scriptable browser as a service with an HTTP API | ⭐ 4,194 | 2025-11-17 |
+| 124 | [py-googletrans](https://github.com/ssut/py-googletrans) | (unofficial) Googletrans: Free and Unlimited Google translate API for Python. Translates totally free of charge. | ⭐ 4,183 | 2025-11-18 |
+| 125 | [twitter-scraper](https://github.com/bisguzar/twitter-scraper) | Scrape the Twitter Frontend API without authentication. | ⭐ 3,999 | 2025-11-18 |
+| 126 | [SxT-Python-SDK](https://github.com/spaceandtimefdn/SxT-Python-SDK) | Python based SDK for interacting with the Space and Time API.  | ⭐ 3,987 | 2025-11-18 |
+| 127 | [Kokoro-FastAPI](https://github.com/remsky/Kokoro-FastAPI) | Dockerized FastAPI wrapper for Kokoro-82M text-to-speech model w/CPU ONNX and NVIDIA GPU PyTorch support, handling, and auto-stitching | ⭐ 3,962 | 2025-11-19 |
+| 128 | [django-tastypie](https://github.com/django-tastypie/django-tastypie) | Creating delicious APIs for Django apps since 2010. | ⭐ 3,950 | 2025-11-10 |
+| 129 | [Artificial-Intelligence-Deep-Learning-Machine-Learning-Tutorials](https://github.com/TarrySingh/Artificial-Intelligence-Deep-Learning-Machine-Learning-Tutorials) | A comprehensive list of Deep Learning / Artificial Intelligence and Machine Learning tutorials - rapidly expanding into areas of AI/Deep Learning / Machine Vision / NLP and industry specific areas such as Climate / Energy, Automotives, Retail, Pharma, Medicine, Healthcare, Policy, Ethics and more. | ⭐ 3,937 | 2025-11-18 |
+| 130 | [praw](https://github.com/praw-dev/praw) | PRAW, an acronym for "Python Reddit API Wrapper", is a python package that allows for simple access to Reddit's API. | ⭐ 3,912 | 2025-11-18 |
+| 131 | [codeinterpreter-api](https://github.com/shroominic/codeinterpreter-api) | 👾 Open source implementation of the ChatGPT Code Interpreter | ⭐ 3,862 | 2025-11-19 |
+| 132 | [agent-service-toolkit](https://github.com/JoshuaC215/agent-service-toolkit) | Full toolkit for running an AI agent service built with LangGraph, FastAPI and Streamlit | ⭐ 3,835 | 2025-11-18 |
+| 133 | [twikit](https://github.com/d60/twikit) | Twitter API Scraper \| Without an API key \| Twitter Internal API \| Free \| Twitter scraper \| Twitter Bot | ⭐ 3,731 | 2025-11-18 |
+| 134 | [flasgger](https://github.com/flasgger/flasgger) | Easy OpenAPI specs and Swagger UI for your Flask API | ⭐ 3,730 | 2025-11-18 |
+| 135 | [LitServe](https://github.com/Lightning-AI/LitServe) | Build custom inference engines for models, agents, multi-modal systems, RAG, pipelines and more. | ⭐ 3,707 | 2025-11-18 |
+| 136 | [call-center-ai](https://github.com/microsoft/call-center-ai) | Send a phone call from AI agent, in an API call. Or, directly call the bot from the configured phone number! | ⭐ 3,696 | 2025-11-19 |
+| 137 | [mcpo](https://github.com/open-webui/mcpo) | A simple, secure MCP-to-OpenAPI proxy server | ⭐ 3,659 | 2025-11-19 |
+| 138 | [tensorflow_poems](https://github.com/lucasjinreal/tensorflow_poems) | 中文古诗自动作诗机器人，x炸天，基于tensorflow1.10 api，正在积极维护升级中，快star，保持更新！ | ⭐ 3,653 | 2025-11-04 |
+| 139 | [responder](https://github.com/kennethreitz/responder) | A familiar HTTP Service Framework for Python. | ⭐ 3,615 | 2025-11-18 |
+| 140 | [datamodel-code-generator](https://github.com/koxudaxi/datamodel-code-generator) | Pydantic model and dataclasses.dataclass generator for easy conversion of JSON, OpenAPI, JSON Schema, and YAML data sources. | ⭐ 3,585 | 2025-11-19 |
+| 141 | [Streamer-Sales](https://github.com/PeterH0323/Streamer-Sales) | Streamer-Sales 销冠 —— 卖货主播 LLM 大模型🛒🎁，一个能够根据给定的商品特点从激发用户购买意愿角度出发进行商品解说的卖货主播大模型。🚀⭐内含详细的数据生成流程❗ 📦另外还集成了 LMDeploy 加速推理🚀、RAG检索增强生成 📚、TTS文字转语音🔊、数字人生成 🦸、 Agent 使用网络查询实时信息🌐、ASR 语音转文字🎙️、Vue 生态搭建前端🍍、FastAPI 搭建后端🗝️、Docker-compose 打包部署🐋 | ⭐ 3,550 | 2025-11-19 |
+| 142 | [pytrends](https://github.com/GeneralMills/pytrends) | Pseudo API for Google Trends  | ⭐ 3,542 | 2025-11-18 |
+| 143 | [toapi](https://github.com/elliotgao2/toapi) | Every web site provides APIs. | ⭐ 3,539 | 2025-11-13 |
+| 144 | [drf-yasg](https://github.com/axnsan12/drf-yasg) | Automated generation of real Swagger/OpenAPI 2.0 schemas from Django REST Framework code. | ⭐ 3,539 | 2025-11-13 |
+| 145 | [open-apis-korea](https://github.com/dl0312/open-apis-korea) | 🇰🇷  한국어 사용자를 위한 서비스에 사용하기 위한 오픈 API 모음 | ⭐ 3,530 | 2025-11-18 |
+| 146 | [fastapi-admin](https://github.com/fastapi-admin/fastapi-admin) | A fast admin dashboard based on FastAPI and TortoiseORM with tabler ui, inspired by Django admin | ⭐ 3,521 | 2025-11-18 |
+| 147 | [RapidFuzz](https://github.com/rapidfuzz/RapidFuzz) | Rapid fuzzy string matching in Python using various string metrics | ⭐ 3,521 | 2025-11-19 |
+| 148 | [sync-engine](https://github.com/nylas/sync-engine) | :incoming_envelope: IMAP/SMTP sync system with modern APIs | ⭐ 3,503 | 2025-11-14 |
+| 149 | [chatgpt-telegram-bot](https://github.com/n3d1117/chatgpt-telegram-bot) | 🤖 A Telegram bot that integrates with OpenAI's official ChatGPT APIs to provide answers, written in Python | ⭐ 3,434 | 2025-11-19 |
+| 150 | [python-twitter](https://github.com/bear/python-twitter) | A Python wrapper around the Twitter API. | ⭐ 3,412 | 2025-11-12 |
+| 151 | [koalas](https://github.com/databricks/koalas) | Koalas: pandas API on Apache Spark | ⭐ 3,369 | 2025-11-13 |
+| 152 | [datapizza-ai](https://github.com/datapizza-labs/datapizza-ai) | Build reliable Gen AI solutions without overhead 🍕 | ⭐ 1,991 | 2025-11-18 |
+| 153 | [EX-chatGPT](https://github.com/circlestarzero/EX-chatGPT) | Let ChatGPT truly learn how to go online and call APIs! 'EX-ChatGPT' can rival and even surpass NewBing | ⭐ 1,988 | 2025-11-17 |
+| 154 | [DXY-COVID-19-Crawler](https://github.com/BlankerL/DXY-COVID-19-Crawler) | 2019新型冠状病毒疫情实时爬虫及API \| COVID-19/2019-nCoV Realtime Infection Crawler and API | ⭐ 1,982 | 2025-10-13 |
+| 155 | [ara](https://github.com/ansible-community/ara) | ARA Records Ansible and makes it easier to understand and troubleshoot. | ⭐ 1,971 | 2025-11-16 |
+| 156 | [pixivpy](https://github.com/upbit/pixivpy) | Pixiv API for Python | ⭐ 1,956 | 2025-11-17 |
+| 157 | [rapidscan](https://github.com/skavngr/rapidscan) | :new: The Multi-Tool Web Vulnerability Scanner.  | ⭐ 1,947 | 2025-11-17 |
+| 158 | [exchangeratesapi](https://github.com/exchangeratesapi/exchangeratesapi) | Exchange Rates API | ⭐ 1,931 | 2025-10-31 |
+| 159 | [stripe-python](https://github.com/stripe/stripe-python) | Python library for the Stripe API.     | ⭐ 1,903 | 2025-11-18 |
+| 160 | [kapitan](https://github.com/kapicorp/kapitan) | Generic templated configuration management for Kubernetes, Terraform and other things | ⭐ 1,884 | 2025-11-05 |
 
 </details>
 
@@ -2798,7 +3945,7 @@ This repository contains a carefully curated list of the most popular and influe
 | 10 | [spaCy](https://github.com/explosion/spaCy) | 💫 Industrial-strength Natural Language Processing (NLP) in Python | ⭐ 32,837 | 2025-11-18 |
 
 <details>
-<summary>Show 95 more Natural Language Processing repositories...</summary>
+<summary>Show 136 more Natural Language Processing repositories...</summary>
 
 | # | Repository | Description | Stars | Last Update |
 |---|------------|-------------|-------|-------------|
@@ -2823,7 +3970,7 @@ This repository contains a carefully curated list of the most popular and influe
 | 29 | [camel](https://github.com/camel-ai/camel) | 🐫 CAMEL: The first and the best multi-agent framework. Finding the Scaling Law of Agents. https://www.camel-ai.org | ⭐ 14,836 | 2025-11-19 |
 | 30 | [nltk](https://github.com/nltk/nltk) | NLTK Source | ⭐ 14,399 | 2025-11-18 |
 | 31 | [flair](https://github.com/flairNLP/flair) | A very simple framework for state-of-the-art Natural Language Processing (NLP) | ⭐ 14,322 | 2025-11-19 |
-| 32 | [RWKV-LM](https://github.com/BlinkDL/RWKV-LM) | RWKV (pronounced RwaKuv) is an RNN with great LLM performance, which can also be directly trained like a GPT transformer (parallelizable). We are at RWKV-7 "Goose". So it's combining the best of RNN and transformer - great performance, linear time, constant space (no kv-cache), fast training, infinite ctx_len, and free sentence embedding. | ⭐ 14,148 | 2025-11-18 |
+| 32 | [RWKV-LM](https://github.com/BlinkDL/RWKV-LM) | RWKV (pronounced RwaKuv) is an RNN with great LLM performance, which can also be directly trained like a GPT transformer (parallelizable). We are at RWKV-7 "Goose". So it's combining the best of RNN and transformer - great performance, linear time, constant space (no kv-cache), fast training, inf... | ⭐ 14,148 | 2025-11-18 |
 | 33 | [open_clip](https://github.com/mlfoundations/open_clip) | An open source implementation of CLIP. | ⭐ 12,974 | 2025-11-19 |
 | 34 | [LoRA](https://github.com/microsoft/LoRA) | Code for loralib, an implementation of "LoRA: Low-Rank Adaptation of Large Language Models" | ⭐ 12,951 | 2025-11-19 |
 | 35 | [PaddleNLP](https://github.com/PaddlePaddle/PaddleNLP) | Easy-to-use and powerful LLM and SLM library with awesome model zoo. | ⭐ 12,846 | 2025-11-18 |
@@ -2897,6 +4044,47 @@ This repository contains a carefully curated list of the most popular and influe
 | 103 | [autotrain-advanced](https://github.com/huggingface/autotrain-advanced) | 🤗 AutoTrain Advanced | ⭐ 4,521 | 2025-11-16 |
 | 104 | [CLUEDatasetSearch](https://github.com/CLUEbenchmark/CLUEDatasetSearch) | 搜索所有中文NLP数据集，附常用英文NLP数据集 | ⭐ 4,396 | 2025-11-18 |
 | 105 | [llm-foundry](https://github.com/mosaicml/llm-foundry) | LLM training code for Databricks foundation models | ⭐ 4,355 | 2025-11-16 |
+| 106 | [speech-to-speech](https://github.com/huggingface/speech-to-speech) | Speech To Speech: an effort for an open-sourced and modular GPT4-o | ⭐ 4,240 | 2025-11-19 |
+| 107 | [CLUE](https://github.com/CLUEbenchmark/CLUE) | 中文语言理解测评基准 Chinese Language Understanding Evaluation Benchmark: datasets, baselines, pre-trained models, corpus and leaderboard   | ⭐ 4,205 | 2025-11-17 |
+| 108 | [DeepKE](https://github.com/zjunlp/DeepKE) | [EMNLP 2022] An Open Toolkit for Knowledge Graph Extraction and Construction | ⭐ 4,200 | 2025-11-18 |
+| 109 | [LMOps](https://github.com/microsoft/LMOps) | General technology for enabling AI capabilities w/ LLMs and MLLMs | ⭐ 4,191 | 2025-11-19 |
+| 110 | [cs230-code-examples](https://github.com/cs230-stanford/cs230-code-examples) | Code examples in pyTorch and Tensorflow for CS230 | ⭐ 4,142 | 2025-11-19 |
+| 111 | [Baichuan2](https://github.com/baichuan-inc/Baichuan2) | A series of large language models developed by Baichuan Intelligent Technology | ⭐ 4,123 | 2025-11-12 |
+| 112 | [LLMBook-zh.github.io](https://github.com/LLMBook-zh/LLMBook-zh.github.io) | 《大语言模型》作者：赵鑫，李军毅，周昆，唐天一，文继荣 | ⭐ 4,103 | 2025-11-19 |
+| 113 | [lmql](https://github.com/eth-sri/lmql) | A language for constraint-guided and efficient LLM programming. | ⭐ 4,085 | 2025-11-19 |
+| 114 | [open_flamingo](https://github.com/mlfoundations/open_flamingo) | An open-source framework for training large multimodal models. | ⭐ 4,043 | 2025-11-18 |
+| 115 | [snips-nlu](https://github.com/snipsco/snips-nlu) | Snips Python library to extract meaning from text | ⭐ 3,946 | 2025-11-18 |
+| 116 | [Artificial-Intelligence-Deep-Learning-Machine-Learning-Tutorials](https://github.com/TarrySingh/Artificial-Intelligence-Deep-Learning-Machine-Learning-Tutorials) | A comprehensive list of Deep Learning / Artificial Intelligence and Machine Learning tutorials - rapidly expanding into areas of AI/Deep Learning / Machine Vision / NLP and industry specific areas such as Climate / Energy, Automotives, Retail, Pharma, Medicine, Healthcare, Policy, Ethics and more. | ⭐ 3,937 | 2025-11-18 |
+| 117 | [AdalFlow](https://github.com/SylphAI-Inc/AdalFlow) | AdalFlow: The library to build & auto-optimize LLM applications. | ⭐ 3,875 | 2025-11-19 |
+| 118 | [flash-linear-attention](https://github.com/fla-org/flash-linear-attention) | 🚀 Efficient implementations of state-of-the-art linear attention models | ⭐ 3,872 | 2025-11-19 |
+| 119 | [MatchZoo](https://github.com/NTMC-Community/MatchZoo) | Facilitating the design, comparison and sharing of deep text matching models. | ⭐ 3,851 | 2025-11-10 |
+| 120 | [SWE-bench](https://github.com/SWE-bench/SWE-bench) | SWE-bench: Can Language Models Resolve Real-world Github Issues? | ⭐ 3,819 | 2025-11-19 |
+| 121 | [zep](https://github.com/getzep/zep) | Zep \| Examples, Integrations, & More | ⭐ 3,773 | 2025-11-18 |
+| 122 | [langroid](https://github.com/langroid/langroid) | Harness LLMs with Multi-Agent Programming | ⭐ 3,767 | 2025-11-19 |
+| 123 | [JioNLP](https://github.com/dongrixinyu/JioNLP) | 中文 NLP 预处理、解析工具包，准确、高效、易用 A Chinese NLP Preprocessing & Parsing Package www.jionlp.com | ⭐ 3,761 | 2025-11-19 |
+| 124 | [LightLLM](https://github.com/ModelTC/LightLLM) | LightLLM is a Python-based LLM (Large Language Model) inference and serving framework, notable for its lightweight design, easy scalability, and high-speed performance. | ⭐ 3,731 | 2025-11-19 |
+| 125 | [ChatGLM-Efficient-Tuning](https://github.com/hiyouga/ChatGLM-Efficient-Tuning) | Fine-tuning ChatGLM-6B with PEFT \| 基于 PEFT 的高效 ChatGLM 微调 | ⭐ 3,725 | 2025-11-17 |
+| 126 | [ColBERT](https://github.com/stanford-futuredata/ColBERT) | ColBERT: state-of-the-art neural search (SIGIR'20, TACL'21, NeurIPS'21, NAACL'22, CIKM'22, ACL'23, EMNLP'23) | ⭐ 3,704 | 2025-11-19 |
+| 127 | [sumy](https://github.com/miso-belica/sumy) | Module for automatic summarization of text documents and HTML pages. | ⭐ 3,639 | 2025-11-18 |
+| 128 | [SimCSE](https://github.com/princeton-nlp/SimCSE) | [EMNLP 2021] SimCSE: Simple Contrastive Learning of Sentence Embeddings https://arxiv.org/abs/2104.08821 | ⭐ 3,613 | 2025-11-19 |
+| 129 | [text](https://github.com/pytorch/text) | Models, data loaders and abstractions for language processing, powered by PyTorch | ⭐ 3,559 | 2025-11-10 |
+| 130 | [chatgpt-clone](https://github.com/xtekky/chatgpt-clone) | ChatGPT interface with better UI  | ⭐ 3,538 | 2025-11-18 |
+| 131 | [docta](https://github.com/Docta-ai/docta) | A Doctor for your data | ⭐ 3,497 | 2025-10-30 |
+| 132 | [picoGPT](https://github.com/jaymody/picoGPT) | An unnecessarily tiny implementation of GPT-2 in NumPy. | ⭐ 3,423 | 2025-11-17 |
+| 133 | [Jiagu](https://github.com/ownthink/Jiagu) | Jiagu深度学习自然语言处理工具  知识图谱关系抽取 中文分词 词性标注 命名实体识别 情感分析 新词发现 关键词 文本摘要 文本聚类 | ⭐ 3,416 | 2025-11-18 |
+| 134 | [Video-LLaVA](https://github.com/PKU-YuanGroup/Video-LLaVA) | 【EMNLP 2024🔥】Video-LLaVA: Learning United Visual Representation by Alignment Before Projection | ⭐ 3,401 | 2025-11-19 |
+| 135 | [catalyst](https://github.com/catalyst-team/catalyst) | Accelerated deep learning R&D | ⭐ 3,364 | 2025-11-12 |
+| 136 | [Senta](https://github.com/baidu/Senta) | Baidu's open-source Sentiment Analysis System. | ⭐ 1,993 | 2025-11-18 |
+| 137 | [genai-processors](https://github.com/google-gemini/genai-processors) | GenAI Processors is a lightweight Python library that enables efficient, parallel content processing. | ⭐ 1,992 | 2025-11-18 |
+| 138 | [awd-lstm-lm](https://github.com/salesforce/awd-lstm-lm) | LSTM and QRNN Language Model Toolkit for PyTorch | ⭐ 1,983 | 2025-11-06 |
+| 139 | [tensorflow-1.4-billion-password-analysis](https://github.com/philipperemy/tensorflow-1.4-billion-password-analysis) | Deep Learning model to analyze a large corpus of clear text passwords. | ⭐ 1,955 | 2025-11-08 |
+| 140 | [Chinese-LLaMA-Alpaca-3](https://github.com/ymcui/Chinese-LLaMA-Alpaca-3) | 中文羊驼大模型三期项目 (Chinese Llama-3 LLMs) developed from Meta Llama 3 | ⭐ 1,950 | 2025-11-15 |
+| 141 | [NeuralNLP-NeuralClassifier](https://github.com/Tencent/NeuralNLP-NeuralClassifier) | An Open-source Neural Hierarchical Multi-label Text Classification Toolkit | ⭐ 1,912 | 2025-11-18 |
+| 142 | [fast-bert](https://github.com/appvision-ai/fast-bert) | Super easy library for BERT based NLP models | ⭐ 1,910 | 2025-11-16 |
+| 143 | [model2vec](https://github.com/MinishLab/model2vec) | Fast State-of-the-Art Static Embeddings | ⭐ 1,903 | 2025-11-17 |
+| 144 | [scispacy](https://github.com/allenai/scispacy) | A full spaCy pipeline and models for scientific/biomedical documents. | ⭐ 1,901 | 2025-11-19 |
+| 145 | [Awesome-Efficient-LLM](https://github.com/horseee/Awesome-Efficient-LLM) | A curated list for Efficient Large Language Models | ⭐ 1,898 | 2025-11-19 |
+| 146 | [NCRFpp](https://github.com/jiesutd/NCRFpp) | NCRF++, a Neural Sequence Labeling Toolkit. Easy use to any sequence labeling tasks (e.g. NER, POS, Segmentation). It includes character LSTM/CNN, word LSTM/CNN and softmax/CRF components.  | ⭐ 1,896 | 2025-11-07 |
 
 </details>
 
@@ -2917,7 +4105,7 @@ This repository contains a carefully curated list of the most popular and influe
 | 10 | [dash](https://github.com/plotly/dash) | Data Apps & Dashboards for Python. No JavaScript Required. | ⭐ 24,259 | 2025-11-19 |
 
 <details>
-<summary>Show 72 more Web Frameworks repositories...</summary>
+<summary>Show 117 more Web Frameworks repositories...</summary>
 
 | # | Repository | Description | Stars | Last Update |
 |---|------------|-------------|-------|-------------|
@@ -2993,6 +4181,51 @@ This repository contains a carefully curated list of the most popular and influe
 | 80 | [strawberry](https://github.com/strawberry-graphql/strawberry) | A GraphQL library for Python that leverages type annotations 🍓 | ⭐ 4,468 | 2025-11-19 |
 | 81 | [nginx-ui](https://github.com/schenkd/nginx-ui) | Nginx UI allows you to access and modify the nginx configurations files without cli.  | ⭐ 4,465 | 2025-11-16 |
 | 82 | [graphene-django](https://github.com/graphql-python/graphene-django) | Build powerful, efficient, and flexible GraphQL APIs with seamless Django integration. | ⭐ 4,376 | 2025-11-17 |
+| 83 | [flask-sqlalchemy](https://github.com/pallets-eco/flask-sqlalchemy) | Adds SQLAlchemy support to Flask | ⭐ 4,312 | 2025-11-16 |
+| 84 | [djangorestframework-simplejwt](https://github.com/jazzband/djangorestframework-simplejwt) | A JSON Web Token authentication plugin for the Django REST Framework. | ⭐ 4,247 | 2025-11-18 |
+| 85 | [dynaconf](https://github.com/dynaconf/dynaconf) | Configuration Management for Python ⚙ | ⭐ 4,194 | 2025-11-18 |
+| 86 | [pyramid](https://github.com/Pylons/pyramid) | Pyramid - A Python web framework | ⭐ 4,061 | 2025-11-11 |
+| 87 | [opendevops](https://github.com/opendevops-cn/opendevops) | CODO是一款为用户提供企业多混合云、全球一站式DevOps、自动化运维、完全开源的云管理平台、自动化运维平台 | ⭐ 4,038 | 2025-11-18 |
+| 88 | [python-slack-sdk](https://github.com/slackapi/python-slack-sdk) | Slack Developer Kit for Python | ⭐ 3,975 | 2025-11-18 |
+| 89 | [tacticalrmm](https://github.com/amidaware/tacticalrmm) | A remote monitoring & management tool, built with Django, Vue and Go. | ⭐ 3,962 | 2025-11-17 |
+| 90 | [Kokoro-FastAPI](https://github.com/remsky/Kokoro-FastAPI) | Dockerized FastAPI wrapper for Kokoro-82M text-to-speech model w/CPU ONNX and NVIDIA GPU PyTorch support, handling, and auto-stitching | ⭐ 3,962 | 2025-11-19 |
+| 91 | [django-tastypie](https://github.com/django-tastypie/django-tastypie) | Creating delicious APIs for Django apps since 2010. | ⭐ 3,950 | 2025-11-10 |
+| 92 | [sqlite-web](https://github.com/coleifer/sqlite-web) | Web-based SQLite database browser written in Python | ⭐ 3,925 | 2025-11-18 |
+| 93 | [agent-service-toolkit](https://github.com/JoshuaC215/agent-service-toolkit) | Full toolkit for running an AI agent service built with LangGraph, FastAPI and Streamlit | ⭐ 3,835 | 2025-11-18 |
+| 94 | [django-guardian](https://github.com/django-guardian/django-guardian) | Per object permissions for Django | ⭐ 3,832 | 2025-11-15 |
+| 95 | [logfire](https://github.com/pydantic/logfire) | Uncomplicated Observability for Python and beyond! 🪵🔥 | ⭐ 3,767 | 2025-11-18 |
+| 96 | [simpleui](https://github.com/newpanjing/simpleui) | A modern theme based on vue+element-ui for django admin.一款基于vue+element-ui的django admin现代化主题。全球20000+网站都在使用！喜欢可以点个star✨ | ⭐ 3,750 | 2025-11-18 |
+| 97 | [django-haystack](https://github.com/django-haystack/django-haystack) | Modular search for Django | ⭐ 3,732 | 2025-11-19 |
+| 98 | [flasgger](https://github.com/flasgger/flasgger) | Easy OpenAPI specs and Swagger UI for your Flask API | ⭐ 3,730 | 2025-11-18 |
+| 99 | [factory_boy](https://github.com/FactoryBoy/factory_boy) | A test fixtures replacement for Python | ⭐ 3,721 | 2025-11-15 |
+| 100 | [LitServe](https://github.com/Lightning-AI/LitServe) | Build custom inference engines for models, agents, multi-modal systems, RAG, pipelines and more. | ⭐ 3,707 | 2025-11-18 |
+| 101 | [flask-login](https://github.com/maxcountryman/flask-login) | Flask user session management. | ⭐ 3,666 | 2025-11-15 |
+| 102 | [django-jet](https://github.com/geex-arts/django-jet) | Modern responsive template for the Django admin interface with improved functionality. We are proud to announce completely new Jet. Please check out Live Demo | ⭐ 3,630 | 2025-11-18 |
+| 103 | [Zappa](https://github.com/zappa/Zappa) | Serverless Python  | ⭐ 3,618 | 2025-11-17 |
+| 104 | [responder](https://github.com/kennethreitz/responder) | A familiar HTTP Service Framework for Python. | ⭐ 3,615 | 2025-11-18 |
+| 105 | [datamodel-code-generator](https://github.com/koxudaxi/datamodel-code-generator) | Pydantic model and dataclasses.dataclass generator for easy conversion of JSON, OpenAPI, JSON Schema, and YAML data sources. | ⭐ 3,585 | 2025-11-19 |
+| 106 | [Streamer-Sales](https://github.com/PeterH0323/Streamer-Sales) | Streamer-Sales 销冠 —— 卖货主播 LLM 大模型🛒🎁，一个能够根据给定的商品特点从激发用户购买意愿角度出发进行商品解说的卖货主播大模型。🚀⭐内含详细的数据生成流程❗ 📦另外还集成了 LMDeploy 加速推理🚀、RAG检索增强生成 📚、TTS文字转语音🔊、数字人生成 🦸、 Agent 使用网络查询实时信息🌐、ASR 语音转文字🎙️、Vue 生态搭建前端🍍、FastAPI 搭建后端🗝️、Docker-compose 打包部署🐋 | ⭐ 3,550 | 2025-11-19 |
+| 107 | [quart](https://github.com/pallets/quart) | An async Python micro framework for building web applications.  | ⭐ 3,543 | 2025-11-18 |
+| 108 | [toapi](https://github.com/elliotgao2/toapi) | Every web site provides APIs. | ⭐ 3,539 | 2025-11-13 |
+| 109 | [drf-yasg](https://github.com/axnsan12/drf-yasg) | Automated generation of real Swagger/OpenAPI 2.0 schemas from Django REST Framework code. | ⭐ 3,539 | 2025-11-13 |
+| 110 | [fastapi-admin](https://github.com/fastapi-admin/fastapi-admin) | A fast admin dashboard based on FastAPI and TortoiseORM with tabler ui, inspired by Django admin | ⭐ 3,521 | 2025-11-18 |
+| 111 | [Gerapy](https://github.com/Gerapy/Gerapy) | Distributed Crawler Management Framework Based on Scrapy, Scrapyd, Django and Vue.js | ⭐ 3,490 | 2025-11-12 |
+| 112 | [Cactus](https://github.com/eudicots/Cactus) | Static site generator for designers. Uses Python and Django templates. | ⭐ 3,481 | 2025-11-14 |
+| 113 | [django-taggit](https://github.com/jazzband/django-taggit) | Simple tagging for django | ⭐ 3,411 | 2025-11-12 |
+| 114 | [adminset](https://github.com/guohongze/adminset) | 自动化运维平台：CMDB、CD、DevOps、资产管理、任务编排、持续交付、系统监控、运维管理、配置管理 | ⭐ 3,388 | 2025-11-14 |
+| 115 | [modoboa](https://github.com/modoboa/modoboa) | Mail hosting made simple | ⭐ 3,382 | 2025-11-18 |
+| 116 | [django-tables2](https://github.com/jieter/django-tables2) | django-tables2 - An app for creating HTML tables | ⭐ 1,990 | 2025-11-18 |
+| 117 | [indico](https://github.com/indico/indico) | Indico - A feature-rich event management system, made @ CERN, the place where the Web was born. | ⭐ 1,977 | 2025-11-18 |
+| 118 | [ara](https://github.com/ansible-community/ara) | ARA Records Ansible and makes it easier to understand and troubleshoot. | ⭐ 1,971 | 2025-11-16 |
+| 119 | [evennia](https://github.com/evennia/evennia) | Python MUD/MUX/MUSH/MU* development system | ⭐ 1,960 | 2025-11-18 |
+| 120 | [EvalAI](https://github.com/Cloud-CV/EvalAI) | :cloud: :rocket: :bar_chart: :chart_with_upwards_trend: Evaluating state of the art in AI | ⭐ 1,954 | 2025-11-18 |
+| 121 | [django-rules](https://github.com/dfunckt/django-rules) | Awesome Django authorization, without the database | ⭐ 1,947 | 2025-11-14 |
+| 122 | [djongo](https://github.com/doableware/djongo) | Django and MongoDB database connector | ⭐ 1,934 | 2025-11-13 |
+| 123 | [photonix](https://github.com/photonixapp/photonix) | A modern, web-based photo management server. Run it on your home server and it will let you find the right photo from your collection on any device. Smart filtering is made possible by object recognition, face recognition, location awareness, color analysis and other ML algorithms. | ⭐ 1,925 | 2025-11-17 |
+| 124 | [django-notifications](https://github.com/django-notifications/django-notifications) | GitHub notifications alike app for Django | ⭐ 1,923 | 2025-11-16 |
+| 125 | [flask-ask](https://github.com/johnwheeler/flask-ask) | Alexa Skills Kit for Python | ⭐ 1,914 | 2025-10-27 |
+| 126 | [django-rq](https://github.com/rq/django-rq) | A simple app that provides django integration for RQ (Redis Queue) | ⭐ 1,912 | 2025-11-18 |
+| 127 | [django-wiki](https://github.com/django-wiki/django-wiki) | A wiki system with complex functionality for simple integration and a superb interface. Store your knowledge with style: Use django models. | ⭐ 1,898 | 2025-11-12 |
 
 </details>
 
@@ -3013,7 +4246,7 @@ This repository contains a carefully curated list of the most popular and influe
 | 10 | [maigret](https://github.com/soxoj/maigret) | 🕵️‍♂️ Collect a dossier on a person by username from thousands of sites | ⭐ 17,943 | 2025-11-19 |
 
 <details>
-<summary>Show 67 more Security & Cryptography repositories...</summary>
+<summary>Show 105 more Security & Cryptography repositories...</summary>
 
 | # | Repository | Description | Stars | Last Update |
 |---|------------|-------------|-------|-------------|
@@ -3025,10 +4258,10 @@ This repository contains a carefully curated list of the most popular and influe
 | 16 | [dirsearch](https://github.com/maurosoria/dirsearch) | Web path scanner | ⭐ 13,664 | 2025-11-19 |
 | 17 | [routersploit](https://github.com/threat9/routersploit) | Exploitation Framework for Embedded Devices | ⭐ 12,837 | 2025-11-18 |
 | 18 | [borg](https://github.com/borgbackup/borg) | Deduplicating archiver with compression and authenticated encryption. | ⭐ 12,594 | 2025-11-19 |
-| 19 | [mastg](https://github.com/OWASP/mastg) | The OWASP Mobile Application Security Testing Guide (MASTG) is a comprehensive manual for mobile app security testing and reverse engineering. It describes technical processes for verifying the OWASP Mobile Security Weakness Enumeration (MASWE) weaknesses, which are in alignment with the OWASP MASVS. | ⭐ 12,557 | 2025-11-19 |
+| 19 | [mastg](https://github.com/OWASP/mastg) | The OWASP Mobile Application Security Testing Guide (MASTG) is a comprehensive manual for mobile app security testing and reverse engineering. It describes technical processes for verifying the OWASP Mobile Security Weakness Enumeration (MASWE) weaknesses, which are in alignment with the OWASP MA... | ⭐ 12,557 | 2025-11-19 |
 | 20 | [strix](https://github.com/usestrix/strix) | Open-source AI agents for penetration testing | ⭐ 12,456 | 2025-11-19 |
 | 21 | [opensnitch](https://github.com/evilsocket/opensnitch) | OpenSnitch is a GNU/Linux interactive application firewall inspired by Little Snitch. | ⭐ 12,409 | 2025-11-19 |
-| 22 | [prowler](https://github.com/prowler-cloud/prowler) | Prowler is the Open Cloud Security for AWS, Azure, GCP, Kubernetes, M365 and more. As agent-less, it helps for continuous monitoring, security assessments & audits, incident response, compliance, hardening and forensics readiness. Includes CIS, NIST 800, NIST CSF, CISA, FedRAMP, PCI-DSS, GDPR, HIPAA, FFIEC, SOC2, ENS and more | ⭐ 12,328 | 2025-11-19 |
+| 22 | [prowler](https://github.com/prowler-cloud/prowler) | Prowler is the Open Cloud Security for AWS, Azure, GCP, Kubernetes, M365 and more. As agent-less, it helps for continuous monitoring, security assessments & audits, incident response, compliance, hardening and forensics readiness. Includes CIS, NIST 800, NIST CSF, CISA, FedRAMP, PCI-DSS, GDPR, HI... | ⭐ 12,328 | 2025-11-19 |
 | 23 | [urh](https://github.com/jopohl/urh) | Universal Radio Hacker: Investigate Wireless Protocols Like A Boss | ⭐ 11,949 | 2025-11-19 |
 | 24 | [scapy](https://github.com/secdev/scapy) | Scapy: the Python-based interactive packet manipulation program & library. | ⭐ 11,864 | 2025-11-18 |
 | 25 | [mvt](https://github.com/mvt-project/mvt) | MVT (Mobile Verification Toolkit) helps with conducting forensics of mobile devices in order to find signs of a potential compromise. | ⭐ 11,861 | 2025-11-19 |
@@ -3066,7 +4299,7 @@ This repository contains a carefully curated list of the most popular and influe
 | 57 | [PhoneSploit-Pro](https://github.com/AzeemIdrisi/PhoneSploit-Pro) | An all-in-one hacking tool to remotely exploit Android devices using ADB and Metasploit-Framework to get a Meterpreter session. | ⭐ 5,437 | 2025-11-19 |
 | 58 | [Azure-Sentinel](https://github.com/Azure/Azure-Sentinel) | Cloud-native SIEM for intelligent security analytics for your entire enterprise. | ⭐ 5,358 | 2025-11-19 |
 | 59 | [cai](https://github.com/aliasrobotics/cai) | Cybersecurity AI (CAI), the framework for AI Security | ⭐ 5,308 | 2025-11-19 |
-| 60 | [Bjorn](https://github.com/infinition/Bjorn) | Bjorn is a powerful network scanning and offensive security tool for the Raspberry Pi with a 2.13-inch e-Paper HAT. It discovers network targets, identifies open ports, exposed services, and potential vulnerabilities. Bjorn can perform brute force attacks, file stealing, host zombification, and supports custom attack scripts. | ⭐ 5,257 | 2025-11-19 |
+| 60 | [Bjorn](https://github.com/infinition/Bjorn) | Bjorn is a powerful network scanning and offensive security tool for the Raspberry Pi with a 2.13-inch e-Paper HAT. It discovers network targets, identifies open ports, exposed services, and potential vulnerabilities. Bjorn can perform brute force attacks, file stealing, host zombification, and s... | ⭐ 5,257 | 2025-11-19 |
 | 61 | [AutoSploit](https://github.com/NullArray/AutoSploit) | Automated Mass Exploiter | ⭐ 5,167 | 2025-11-19 |
 | 62 | [Learn-Web-Hacking](https://github.com/LyleMi/Learn-Web-Hacking) | Study Notes For Web Hacking / Web安全学习笔记 | ⭐ 5,115 | 2025-11-18 |
 | 63 | [hackerone-reports](https://github.com/reddelexc/hackerone-reports) | Top disclosed reports from HackerOne | ⭐ 5,020 | 2025-11-19 |
@@ -3079,11 +4312,49 @@ This repository contains a carefully curated list of the most popular and influe
 | 70 | [w3af](https://github.com/andresriancho/w3af) | w3af: web application attack and audit framework, the open source web vulnerability scanner. | ⭐ 4,818 | 2025-11-16 |
 | 71 | [Responder](https://github.com/SpiderLabs/Responder) | Responder is a LLMNR, NBT-NS and MDNS poisoner, with built-in HTTP/SMB/MSSQL/FTP/LDAP rogue authentication server supporting NTLMv1/NTLMv2/LMv2, Extended Security NTLMSSP and Basic HTTP authentication.  | ⭐ 4,785 | 2025-11-18 |
 | 72 | [Nettacker](https://github.com/OWASP/Nettacker) | Automated Penetration Testing Framework - Open-Source Vulnerability Scanner - Vulnerability Management | ⭐ 4,599 | 2025-11-18 |
-| 73 | [hexstrike-ai](https://github.com/0x4m4/hexstrike-ai) | HexStrike AI MCP Agents is an advanced MCP server that lets AI agents (Claude, GPT, Copilot, etc.) autonomously run 150+ cybersecurity tools for automated pentesting, vulnerability discovery, bug bounty automation, and security research. Seamlessly bridge LLMs with real-world offensive security capabilities. | ⭐ 4,558 | 2025-11-19 |
+| 73 | [hexstrike-ai](https://github.com/0x4m4/hexstrike-ai) | HexStrike AI MCP Agents is an advanced MCP server that lets AI agents (Claude, GPT, Copilot, etc.) autonomously run 150+ cybersecurity tools for automated pentesting, vulnerability discovery, bug bounty automation, and security research. Seamlessly bridge LLMs with real-world offensive security c... | ⭐ 4,558 | 2025-11-19 |
 | 74 | [frida-dexdump](https://github.com/hluwa/frida-dexdump) | A frida tool to dump dex in memory to support security engineers analyzing malware. | ⭐ 4,418 | 2025-11-17 |
 | 75 | [drozer](https://github.com/ReversecLabs/drozer) | The Leading Security Assessment Framework for Android. | ⭐ 4,371 | 2025-11-19 |
 | 76 | [security_monkey](https://github.com/Netflix/security_monkey) | Security Monkey monitors AWS, GCP, OpenStack, and GitHub orgs for assets and their changes over time. | ⭐ 4,370 | 2025-11-19 |
 | 77 | [IntelOwl](https://github.com/intelowlproject/IntelOwl) | IntelOwl: manage your Threat Intelligence at scale | ⭐ 4,354 | 2025-11-18 |
+| 78 | [Villain](https://github.com/t3l3machus/Villain) | Villain is a high level stage 0/1 C2 framework that can handle multiple reverse TCP & HoaxShell-based shells, enhance their functionality with additional features (commands, utilities) and share them among connected sibling servers (Villain instances running on different machines). | ⭐ 4,265 | 2025-11-14 |
+| 79 | [AndroidSecurityStudy](https://github.com/r0ysue/AndroidSecurityStudy) | 安卓应用安全学习 | ⭐ 4,254 | 2025-11-17 |
+| 80 | [mythril](https://github.com/ConsenSysDiligence/mythril) | Mythril is a symbolic-execution-based securty analysis tool for EVM bytecode. It detects security vulnerabilities in smart contracts built for Ethereum and other EVM-compatible blockchains. | ⭐ 4,152 | 2025-11-16 |
+| 81 | [knock](https://github.com/guelfoweb/knock) | Knock Subdomain Scan | ⭐ 4,097 | 2025-11-16 |
+| 82 | [Awesome-Redteam](https://github.com/Threekiii/Awesome-Redteam) | 一个攻防知识库。A knowledge base for red teaming and offensive security. | ⭐ 3,995 | 2025-11-16 |
+| 83 | [ssh-audit](https://github.com/jtesta/ssh-audit) | SSH server & client security auditing (banner, key exchange, encryption, mac, compression, compatibility, security, etc) | ⭐ 3,973 | 2025-11-18 |
+| 84 | [Xiaomi-cloud-tokens-extractor](https://github.com/PiotrMachowski/Xiaomi-cloud-tokens-extractor) | This tool retrieves tokens for all devices connected to Xiaomi cloud and encryption keys for BLE devices. | ⭐ 3,947 | 2025-11-19 |
+| 85 | [bleachbit](https://github.com/bleachbit/bleachbit) | BleachBit system cleaner for Windows and Linux | ⭐ 3,927 | 2025-11-19 |
+| 86 | [PurpleLlama](https://github.com/meta-llama/PurpleLlama) | Set of tools to assess and improve LLM security. | ⭐ 3,876 | 2025-11-18 |
+| 87 | [ivre](https://github.com/ivre/ivre) | Network recon framework. Build your own, self-hosted and fully-controlled alternatives to Shodan / ZoomEye / Censys and GreyNoise, run your Passive DNS service, build your taylor-made EASM tool, collect and analyse network intelligence from your sensors, and much more! Uses Nmap, Masscan, Zeek, p... | ⭐ 3,847 | 2025-11-19 |
+| 88 | [manticore](https://github.com/trailofbits/manticore) | Symbolic execution tool | ⭐ 3,806 | 2025-11-18 |
+| 89 | [pocsuite3](https://github.com/knownsec/pocsuite3) | pocsuite3 is an open-sourced remote vulnerability testing framework developed by the Knownsec 404 Team. | ⭐ 3,804 | 2025-11-18 |
+| 90 | [ghauri](https://github.com/r0oth3x49/ghauri) | An advanced cross-platform tool that automates the process of detecting and exploiting SQL injection security flaws | ⭐ 3,779 | 2025-11-18 |
+| 91 | [sslyze](https://github.com/nabla-c0d3/sslyze) | Fast and powerful SSL/TLS scanning library. | ⭐ 3,689 | 2025-11-17 |
+| 92 | [pentest-wiki](https://github.com/nixawk/pentest-wiki) | PENTEST-WIKI is a free online security knowledge library for pentesters / researchers. If you have a good idea, please share it with others. | ⭐ 3,659 | 2025-11-13 |
+| 93 | [local-deep-research](https://github.com/LearningCircuit/local-deep-research) | Local Deep Research achieves ~95% on SimpleQA benchmark (tested with GPT-4.1-mini). Supports local and cloud LLMs (Ollama, Google, Anthropic, ...). Searches 10+ sources - arXiv, PubMed, web, and your private documents. Everything Local & Encrypted. | ⭐ 3,628 | 2025-11-19 |
+| 94 | [book](https://github.com/crypto101/book) | Crypto 101, the introductory book on cryptography. | ⭐ 3,609 | 2025-11-18 |
+| 95 | [TorBot](https://github.com/DedSecInside/TorBot) | Dark Web OSINT Tool | ⭐ 3,609 | 2025-11-19 |
+| 96 | [xunfeng](https://github.com/ysrc/xunfeng) | 巡风是一款适用于企业内网的漏洞快速应急，巡航扫描系统。 | ⭐ 3,587 | 2025-11-17 |
+| 97 | [malicious-pdf](https://github.com/jonaslejon/malicious-pdf) | 💀 Generate a bunch of malicious pdf files with phone-home functionality. Can be used with Burp Collaborator or Interact.sh | ⭐ 3,548 | 2025-11-18 |
+| 98 | [Reticulum](https://github.com/markqvist/Reticulum) | The cryptography-based networking stack for building unstoppable networks with LoRa, Packet Radio, WiFi and everything in between. | ⭐ 3,520 | 2025-11-19 |
+| 99 | [vulmap](https://github.com/zhzyker/vulmap) | Vulmap 是一款 web 漏洞扫描和验证工具, 可对 webapps 进行漏洞扫描, 并且具备漏洞验证功能 | ⭐ 3,504 | 2025-11-15 |
+| 100 | [snoop](https://github.com/snooppr/snoop) | Snoop — инструмент разведки на основе открытых данных (OSINT world) | ⭐ 3,503 | 2025-11-18 |
+| 101 | [awesome-hacking](https://github.com/jekil/awesome-hacking) | Awesome hacking is an awesome collection of hacking tools. | ⭐ 3,470 | 2025-11-19 |
+| 102 | [AppInfoScanner](https://github.com/kelvinBen/AppInfoScanner) | 一款适用于以HW行动/红队/渗透测试团队为场景的移动端(Android、iOS、WEB、H5、静态网站)信息收集扫描工具，可以帮助渗透测试工程师、攻击队成员、红队成员快速收集到移动端或者静态WEB站点中关键的资产信息并提供基本的信息输出,如：Title、Domain、CDN、指纹信息、状态信息等。 | ⭐ 3,469 | 2025-11-18 |
+| 103 | [malwoverview](https://github.com/alexandreborges/malwoverview) | Malwoverview is a first response tool used for threat hunting and offers intel information from Virus Total, Hybrid Analysis, URLHaus, Polyswarm, Malshare, Alien Vault, Malpedia, Malware Bazaar, ThreatFox, Triage, InQuest, VxExchange and IPInfo, and it is also able to scan Android devices against... | ⭐ 3,461 | 2025-11-16 |
+| 104 | [cloudgoat](https://github.com/RhinoSecurityLabs/cloudgoat) | CloudGoat is Rhino Security Labs' "Vulnerable by Design" AWS deployment tool | ⭐ 3,382 | 2025-11-19 |
+| 105 | [hoaxshell](https://github.com/t3l3machus/hoaxshell) | A Windows reverse shell payload generator and handler that abuses the http(s) protocol to establish a beacon-like reverse shell. | ⭐ 3,366 | 2025-11-16 |
+| 106 | [ciso-assistant-community](https://github.com/intuitem/ciso-assistant-community) | CISO Assistant is a one-stop-shop for GRC, covering Risk, AppSec, Compliance/Audit Management, Privacy and supporting +100 frameworks worldwide with auto-mapping: NIST CSF, ISO 27001, SOC2, CIS, PCI DSS, NIS2, CMMC, PSPF, GDPR, HIPAA, Essential Eight, NYDFS-500, DORA, NIST AI RMF, 800-53, CyFun, ... | ⭐ 3,365 | 2025-11-19 |
+| 107 | [vulnx](https://github.com/anouarbensaad/vulnx) | vulnx 🕷️ an intelligent Bot, Shell can achieve automatic injection, and help researchers detect security vulnerabilities CMS system. It can perform a quick CMS security detection, information collection (including sub-domain name, ip address, country information, organizational information and ti... | ⭐ 1,996 | 2025-11-17 |
+| 108 | [kernel-hardening-checker](https://github.com/a13xp0p0v/kernel-hardening-checker) | A tool for checking the security hardening options of the Linux kernel | ⭐ 1,988 | 2025-11-17 |
+| 109 | [cloud_enum](https://github.com/initstring/cloud_enum) | Multi-cloud OSINT tool. Enumerate public resources in AWS, Azure, and Google Cloud. | ⭐ 1,959 | 2025-11-19 |
+| 110 | [rapidscan](https://github.com/skavngr/rapidscan) | :new: The Multi-Tool Web Vulnerability Scanner.  | ⭐ 1,947 | 2025-11-17 |
+| 111 | [dirhunt](https://github.com/Nekmo/dirhunt) | Find web directories without bruteforce | ⭐ 1,946 | 2025-11-17 |
+| 112 | [safety](https://github.com/pyupio/safety) | Safety checks Python dependencies for known security vulnerabilities and suggests the proper remediations for vulnerabilities detected. | ⭐ 1,917 | 2025-11-18 |
+| 113 | [msticpy](https://github.com/microsoft/msticpy) | Microsoft Threat Intelligence Security Tools | ⭐ 1,914 | 2025-11-14 |
+| 114 | [owtf](https://github.com/owtf/owtf) | Offensive Web Testing Framework (OWTF), is a framework which tries to unite great tools and make pen testing more efficient http://owtf.org https://twitter.com/owtfp | ⭐ 1,904 | 2025-11-19 |
+| 115 | [NSC_BUILDER](https://github.com/julesontheroad/NSC_BUILDER) | Nintendo Switch Cleaner and Builder. A batchfile, python and html script based in hacbuild and Nut's python libraries. Designed initially to erase titlerights encryption from nsp files and make multicontent nsp/xci files, nowadays is a multicontent tool specialized in batch processing and file in... | ⭐ 1,887 | 2025-11-19 |
 
 </details>
 
@@ -3104,7 +4375,7 @@ This repository contains a carefully curated list of the most popular and influe
 | 10 | [rembg](https://github.com/danielgatis/rembg) | Rembg is a tool to remove images background | ⭐ 21,030 | 2025-11-19 |
 
 <details>
-<summary>Show 63 more Computer Vision repositories...</summary>
+<summary>Show 104 more Computer Vision repositories...</summary>
 
 | # | Repository | Description | Stars | Last Update |
 |---|------------|-------------|-------|-------------|
@@ -3171,6 +4442,47 @@ This repository contains a carefully curated list of the most popular and influe
 | 71 | [ml-road](https://github.com/yanshengjia/ml-road) | Machine Learning and Agentic AI Resources, Practice and Research | ⭐ 4,523 | 2025-11-18 |
 | 72 | [TensorFlow-World](https://github.com/astorfi/TensorFlow-World) | :earth_americas: Simple and ready-to-use tutorials for TensorFlow | ⭐ 4,509 | 2025-11-10 |
 | 73 | [rf-detr](https://github.com/roboflow/rf-detr) | RF-DETR is a real-time object detection and segmentation model architecture developed by Roboflow, SOTA on COCO and designed for fine-tuning. | ⭐ 4,374 | 2025-11-19 |
+| 74 | [PySceneDetect](https://github.com/Breakthrough/PySceneDetect) | :movie_camera: Python and OpenCV-based scene cut/transition detection program & library. | ⭐ 4,323 | 2025-11-18 |
+| 75 | [BallonsTranslator](https://github.com/dmMaze/BallonsTranslator) | 深度学习辅助漫画翻译工具, 支持一键机翻和简单的图像/文本编辑 \| Yet another computer-aided comic/manga translation tool powered by deeplearning | ⭐ 4,289 | 2025-11-18 |
+| 76 | [cs230-code-examples](https://github.com/cs230-stanford/cs230-code-examples) | Code examples in pyTorch and Tensorflow for CS230 | ⭐ 4,142 | 2025-11-19 |
+| 77 | [BEVFormer](https://github.com/fundamentalvision/BEVFormer) | [ECCV 2022] This is the official implementation of BEVFormer, a camera-only framework for autonomous driving perception, e.g., 3D object detection and semantic map segmentation. | ⭐ 4,140 | 2025-11-19 |
+| 78 | [open_flamingo](https://github.com/mlfoundations/open_flamingo) | An open-source framework for training large multimodal models. | ⭐ 4,043 | 2025-11-18 |
+| 79 | [3D-ResNets-PyTorch](https://github.com/kenshohara/3D-ResNets-PyTorch) | 3D ResNets for Action Recognition (CVPR 2018) | ⭐ 4,026 | 2025-11-18 |
+| 80 | [photo2cartoon](https://github.com/minivision-ai/photo2cartoon) | 人像卡通化探索项目 (photo-to-cartoon translation project) | ⭐ 4,017 | 2025-11-14 |
+| 81 | [iGAN](https://github.com/junyanz/iGAN) | Interactive Image Generation via Generative Adversarial Networks | ⭐ 4,006 | 2025-11-15 |
+| 82 | [PINTO_model_zoo](https://github.com/PINTO0309/PINTO_model_zoo) | A repository for storing models that have been inter-converted between various frameworks. Supported frameworks are TensorFlow, PyTorch, ONNX, OpenVINO, TFJS, TFTRT, TensorFlowLite (Float32/16/INT8), EdgeTPU, CoreML. | ⭐ 3,980 | 2025-11-18 |
+| 83 | [geemap](https://github.com/gee-community/geemap) | A Python package for interactive geospatial analysis and visualization with Google Earth Engine. | ⭐ 3,801 | 2025-11-19 |
+| 84 | [fast-reid](https://github.com/JDAI-CV/fast-reid) | SOTA Re-identification Methods and Toolbox | ⭐ 3,759 | 2025-11-18 |
+| 85 | [torchgeo](https://github.com/torchgeo/torchgeo) | TorchGeo: datasets, samplers, transforms, and pre-trained models for geospatial data | ⭐ 3,732 | 2025-11-18 |
+| 86 | [scenic](https://github.com/google-research/scenic) | Scenic: A Jax Library for Computer Vision Research and Beyond | ⭐ 3,707 | 2025-11-17 |
+| 87 | [3DDFA](https://github.com/cleardusk/3DDFA) | The PyTorch improved version of TPAMI 2017 paper: Face Alignment in Full Pose Range: A 3D Total Solution. | ⭐ 3,675 | 2025-11-13 |
+| 88 | [OpenSfM](https://github.com/mapillary/OpenSfM) | Open source Structure-from-Motion pipeline | ⭐ 3,652 | 2025-11-19 |
+| 89 | [vidgear](https://github.com/abhiTronix/vidgear) | A High-performance cross-platform Video Processing Python framework powerpacked with unique trailblazing features :fire: | ⭐ 3,638 | 2025-11-19 |
+| 90 | [lightly](https://github.com/lightly-ai/lightly) | A python library for self-supervised learning on images. | ⭐ 3,617 | 2025-11-19 |
+| 91 | [face.evoLVe](https://github.com/ZhaoJ9014/face.evoLVe) | 🔥🔥High-Performance Face Recognition Library on PaddlePaddle & PyTorch🔥🔥 | ⭐ 3,566 | 2025-11-16 |
+| 92 | [SiamMask](https://github.com/foolwood/SiamMask) | [CVPR19/TPAMI23] SiamMask: A Framework for Fast Online Object Tracking and Segmentation | ⭐ 3,530 | 2025-11-16 |
+| 93 | [ALAE](https://github.com/podgorskiy/ALAE) | [CVPR2020] Adversarial Latent Autoencoders  | ⭐ 3,524 | 2025-11-13 |
+| 94 | [colorization](https://github.com/richzhang/colorization) | Automatic colorization using deep neural networks. "Colorful Image Colorization." In ECCV, 2016. | ⭐ 3,457 | 2025-11-15 |
+| 95 | [pytracking](https://github.com/visionml/pytracking) | Visual tracking library based on PyTorch. | ⭐ 3,455 | 2025-11-19 |
+| 96 | [towhee](https://github.com/towhee-io/towhee) | Towhee is a framework that is dedicated to making neural data processing pipelines simple and fast. | ⭐ 3,435 | 2025-11-19 |
+| 97 | [Crunch](https://github.com/chrissimpkins/Crunch) | Insane(ly slow but wicked good) PNG image optimization | ⭐ 3,423 | 2025-11-06 |
+| 98 | [OpenCV-Python-Tutorial](https://github.com/makelove/OpenCV-Python-Tutorial) | OpenCV问答群不再维护。有问题，自己去搜索。Google能找到大部分答案。 | ⭐ 3,416 | 2025-11-19 |
+| 99 | [VLMEvalKit](https://github.com/open-compass/VLMEvalKit) | Open-source evaluation toolkit of large multi-modality models (LMMs), support 220+ LMMs, 80+ benchmarks | ⭐ 3,387 | 2025-11-19 |
+| 100 | [catalyst](https://github.com/catalyst-team/catalyst) | Accelerated deep learning R&D | ⭐ 3,364 | 2025-11-12 |
+| 101 | [knowledge-distillation-pytorch](https://github.com/haitongli/knowledge-distillation-pytorch) | A PyTorch implementation for exploring deep and shallow knowledge distillation (KD) experiments with flexibility | ⭐ 1,971 | 2025-11-17 |
+| 102 | [custom-diffusion](https://github.com/adobe-research/custom-diffusion) | Custom Diffusion: Multi-Concept Customization of Text-to-Image Diffusion (CVPR 2023) | ⭐ 1,968 | 2025-11-08 |
+| 103 | [theseus](https://github.com/facebookresearch/theseus) | A library for differentiable nonlinear optimization | ⭐ 1,967 | 2025-11-18 |
+| 104 | [cambrian](https://github.com/cambrian-mllm/cambrian) | Cambrian-1 is a family of multimodal LLMs with a vision-centric design. | ⭐ 1,966 | 2025-11-18 |
+| 105 | [MMAudio](https://github.com/hkchengrex/MMAudio) | [CVPR 2025] MMAudio: Taming Multimodal Joint Training for High-Quality Video-to-Audio Synthesis | ⭐ 1,959 | 2025-11-18 |
+| 106 | [pytorch-ssim](https://github.com/Po-Hsun-Su/pytorch-ssim) | pytorch structural similarity (SSIM) loss | ⭐ 1,945 | 2025-11-14 |
+| 107 | [Semaphore](https://github.com/everythingishacked/Semaphore) | A full-body keyboard using gestures to type through computer vision | ⭐ 1,941 | 2025-11-11 |
+| 108 | [ml-cvnets](https://github.com/apple/ml-cvnets) | CVNets: A library for training computer vision networks | ⭐ 1,929 | 2025-11-19 |
+| 109 | [EasyCV](https://github.com/alibaba/EasyCV) | An all-in-one toolkit for computer vision | ⭐ 1,925 | 2025-11-14 |
+| 110 | [photonix](https://github.com/photonixapp/photonix) | A modern, web-based photo management server. Run it on your home server and it will let you find the right photo from your collection on any device. Smart filtering is made possible by object recognition, face recognition, location awareness, color analysis and other ML algorithms. | ⭐ 1,925 | 2025-11-17 |
+| 111 | [XMem](https://github.com/hkchengrex/XMem) | [ECCV 2022] XMem: Long-Term Video Object Segmentation with an Atkinson-Shiffrin Memory Model | ⭐ 1,922 | 2025-11-17 |
+| 112 | [SplaTAM](https://github.com/spla-tam/SplaTAM) | SplaTAM: Splat, Track & Map 3D Gaussians for Dense RGB-D SLAM (CVPR 2024) | ⭐ 1,922 | 2025-11-18 |
+| 113 | [lip-reading-deeplearning](https://github.com/astorfi/lip-reading-deeplearning) | :unlock: Lip Reading - Cross Audio-Visual Recognition using 3D Architectures | ⭐ 1,896 | 2025-11-14 |
+| 114 | [MonoGS](https://github.com/muskie82/MonoGS) | [CVPR'24 Highlight & Best Demo Award] Gaussian Splatting SLAM | ⭐ 1,890 | 2025-11-18 |
 
 </details>
 
@@ -3191,7 +4503,7 @@ This repository contains a carefully curated list of the most popular and influe
 | 10 | [kivy](https://github.com/kivy/kivy) | Open source UI framework written in Python, running on Windows, Linux, macOS, Android and iOS | ⭐ 18,738 | 2025-11-19 |
 
 <details>
-<summary>Show 47 more GUI Applications repositories...</summary>
+<summary>Show 66 more GUI Applications repositories...</summary>
 
 | # | Repository | Description | Stars | Last Update |
 |---|------------|-------------|-------|-------------|
@@ -3201,7 +4513,7 @@ This repository contains a carefully curated list of the most popular and influe
 | 14 | [awesome-aws](https://github.com/donnemartin/awesome-aws) | A curated list of awesome Amazon Web Services (AWS) libraries, open source repos, guides, blogs, and other resources.  Featuring the Fiery Meter of AWSome. | ⭐ 13,807 | 2025-11-19 |
 | 15 | [PySimpleGUI](https://github.com/PySimpleGUI/PySimpleGUI) | Python GUIs for Humans! PySimpleGUI is the top-rated Python application development environment. Launched in 2018 and actively developed, maintained, and supported in 2024. Transforms tkinter, Qt, WxPython, and Remi into a simple, intuitive, and fun experience for both hobbyists and expert users. | ⭐ 13,689 | 2025-11-18 |
 | 16 | [CustomTkinter](https://github.com/TomSchimansky/CustomTkinter) | A modern and customizable python UI-library based on Tkinter | ⭐ 12,904 | 2025-11-19 |
-| 17 | [mastg](https://github.com/OWASP/mastg) | The OWASP Mobile Application Security Testing Guide (MASTG) is a comprehensive manual for mobile app security testing and reverse engineering. It describes technical processes for verifying the OWASP Mobile Security Weakness Enumeration (MASWE) weaknesses, which are in alignment with the OWASP MASVS. | ⭐ 12,557 | 2025-11-19 |
+| 17 | [mastg](https://github.com/OWASP/mastg) | The OWASP Mobile Application Security Testing Guide (MASTG) is a comprehensive manual for mobile app security testing and reverse engineering. It describes technical processes for verifying the OWASP Mobile Security Weakness Enumeration (MASWE) weaknesses, which are in alignment with the OWASP MA... | ⭐ 12,557 | 2025-11-19 |
 | 18 | [pyautogui](https://github.com/asweigart/pyautogui) | A cross-platform GUI automation Python module for human beings. Used to programmatically control the mouse & keyboard. | ⭐ 12,074 | 2025-11-18 |
 | 19 | [fsociety](https://github.com/Manisso/fsociety) | fsociety Hacking Tools Pack – A Penetration Testing Framework | ⭐ 11,662 | 2025-11-19 |
 | 20 | [cua](https://github.com/trycua/cua) | Open-source infrastructure for Computer-Use Agents. Sandboxes, SDKs, and benchmarks to train and evaluate AI agents that can control full desktops (macOS, Linux, Windows). | ⭐ 11,291 | 2025-11-18 |
@@ -3210,7 +4522,7 @@ This repository contains a carefully curated list of the most popular and influe
 | 23 | [lutris](https://github.com/lutris/lutris) | Lutris desktop client | ⭐ 9,301 | 2025-11-19 |
 | 24 | [python-for-android](https://github.com/kivy/python-for-android) | Turn your Python application into an Android APK | ⭐ 8,782 | 2025-11-17 |
 | 25 | [stable-dreamfusion](https://github.com/ashawkey/stable-dreamfusion) | Text-to-3D & Image-to-3D & Mesh Exportation with NeRF + Diffusion. | ⭐ 8,768 | 2025-11-16 |
-| 26 | [KAG](https://github.com/OpenSPG/KAG) | KAG is a logical form-guided reasoning and retrieval framework based on OpenSPG engine and LLMs.  It is used to build logical reasoning and factual Q&A solutions for professional domain knowledge bases. It can effectively overcome the shortcomings of the traditional RAG vector similarity calculation model. | ⭐ 8,254 | 2025-11-19 |
+| 26 | [KAG](https://github.com/OpenSPG/KAG) | KAG is a logical form-guided reasoning and retrieval framework based on OpenSPG engine and LLMs.  It is used to build logical reasoning and factual Q&A solutions for professional domain knowledge bases. It can effectively overcome the shortcomings of the traditional RAG vector similarity calculat... | ⭐ 8,254 | 2025-11-19 |
 | 27 | [InfoSpider](https://github.com/kangvcar/InfoSpider) | INFO-SPIDER 是一个集众多数据源于一身的爬虫工具箱🧰，旨在安全快捷的帮助用户拿回自己的数据，工具代码开源，流程透明。支持数据源包括GitHub、QQ邮箱、网易邮箱、阿里邮箱、新浪邮箱、Hotmail邮箱、Outlook邮箱、京东、淘宝、支付宝、中国移动、中国联通、中国电信、知乎、哔哩哔哩、网易云音乐、QQ好友、QQ群、生成朋友圈相册、浏览器浏览历史、12306、博客园、CSDN博客、开源中国博客、简书。 | ⭐ 8,139 | 2025-11-18 |
 | 28 | [video-subtitle-extractor](https://github.com/YaoFANGUK/video-subtitle-extractor) | 视频硬字幕提取，生成srt文件。无需申请第三方API，本地实现文本识别。基于深度学习的视频字幕提取框架，包含字幕区域检测、字幕内容提取。A GUI tool for extracting hard-coded subtitle (hardsub) from videos and generating srt files.  | ⭐ 8,064 | 2025-11-18 |
 | 29 | [UFO](https://github.com/microsoft/UFO) | UFO³: Weaving the Digital Agent Galaxy | ⭐ 7,724 | 2025-11-18 |
@@ -3242,6 +4554,25 @@ This repository contains a carefully curated list of the most popular and influe
 | 55 | [autopep8](https://github.com/hhatto/autopep8) | A tool that automatically formats Python code to conform to the PEP 8 style guide. | ⭐ 4,648 | 2025-11-11 |
 | 56 | [pythonguis-examples](https://github.com/pythonguis/pythonguis-examples) | Demo desktop apps built with Python & Qt. With examples for PyQt6, PySide6, PyQt5 & PySide2 | ⭐ 4,485 | 2025-11-18 |
 | 57 | [LLM-Engineers-Handbook](https://github.com/PacktPublishing/LLM-Engineers-Handbook) | The LLM's practical guide: From the fundamentals to deploying advanced LLM and RAG apps to AWS using LLMOps best practices | ⭐ 4,394 | 2025-11-19 |
+| 58 | [Ghost-Downloader-3](https://github.com/XiaoYouChR/Ghost-Downloader-3) | A cross-platform QUIC AI-boost fluent-design multi-threaded downloader built with Python. | ⭐ 4,331 | 2025-11-18 |
+| 59 | [BallonsTranslator](https://github.com/dmMaze/BallonsTranslator) | 深度学习辅助漫画翻译工具, 支持一键机翻和简单的图像/文本编辑 \| Yet another computer-aided comic/manga translation tool powered by deeplearning | ⭐ 4,289 | 2025-11-18 |
+| 60 | [JdBuyer](https://github.com/zas023/JdBuyer) | 京东抢购自动下单助手，GUI 支持 Windows 和 macOS | ⭐ 4,275 | 2025-11-19 |
+| 61 | [champ](https://github.com/fudan-generative-vision/champ) | [ECCV 2024] Champ: Controllable and Consistent Human Image Animation with 3D Parametric Guidance | ⭐ 4,239 | 2025-11-18 |
+| 62 | [pyqtgraph](https://github.com/pyqtgraph/pyqtgraph) | Fast data visualization and GUI tools for scientific / engineering applications | ⭐ 4,232 | 2025-11-18 |
+| 63 | [watermark-removal](https://github.com/zuruoke/watermark-removal) | a machine learning image inpainting task that instinctively removes watermarks from image indistinguishable from the ground truth image  | ⭐ 4,172 | 2025-11-19 |
+| 64 | [trash-cli](https://github.com/andreafrancia/trash-cli) | Command line interface to the freedesktop.org trashcan. | ⭐ 4,115 | 2025-11-19 |
+| 65 | [lmql](https://github.com/eth-sri/lmql) | A language for constraint-guided and efficient LLM programming. | ⭐ 4,085 | 2025-11-19 |
+| 66 | [fbs](https://github.com/mherrmann/fbs) | Create Python GUIs with Qt in minutes | ⭐ 3,912 | 2025-11-19 |
+| 67 | [stablediffusion-infinity](https://github.com/lkwq007/stablediffusion-infinity) | Outpainting with Stable Diffusion on an infinite canvas | ⭐ 3,884 | 2025-11-17 |
+| 68 | [autokey](https://github.com/autokey/autokey) | AutoKey, a desktop automation utility for Linux and X11. | ⭐ 3,750 | 2025-11-18 |
+| 69 | [remi](https://github.com/rawpython/remi) | Python REMote Interface library. Platform independent. In about 100 Kbytes, perfect for your diet. | ⭐ 3,638 | 2025-11-16 |
+| 70 | [torchchat](https://github.com/pytorch/torchchat) | Run PyTorch LLMs locally on servers, desktop and mobile | ⭐ 3,617 | 2025-11-15 |
+| 71 | [Windows-MCP](https://github.com/CursorTouch/Windows-MCP) | MCP Server for Computer Use in Windows | ⭐ 3,452 | 2025-11-19 |
+| 72 | [cassowary](https://github.com/casualsnek/cassowary) | Run Windows Applications on Linux as if they are native, Use linux applications to launch files files located in windows vm without needing to install applications on vm. With easy to use configuration GUI | ⭐ 3,438 | 2025-11-16 |
+| 73 | [RehabilitationGuide](https://github.com/AnsonZnl/RehabilitationGuide) | 颈椎病腰突康复指南，为程序员群体提供简单可靠的康复指南。 | ⭐ 3,411 | 2025-11-17 |
+| 74 | [tiptop](https://github.com/nschloe/tiptop) | :desktop_computer: Command-line system monitoring | ⭐ 1,974 | 2025-11-19 |
+| 75 | [guietta](https://github.com/alfiopuglisi/guietta) | No description provided | ⭐ 1,964 | 2025-11-10 |
+| 76 | [PixelFlasher](https://github.com/badabing2005/PixelFlasher) | Pixel™ phone flashing GUI utility with features. | ⭐ 1,912 | 2025-11-18 |
 
 </details>
 
@@ -3262,7 +4593,7 @@ This repository contains a carefully curated list of the most popular and influe
 | 10 | [awesome-python-login-model](https://github.com/Kr1s77/awesome-python-login-model) | 😮python模拟登陆一些大型网站，还有一些简单的爬虫，希望对你们有所帮助❤️，如果喜欢记得给个star哦🌟 | ⭐ 16,217 | 2025-11-18 |
 
 <details>
-<summary>Show 37 more Testing repositories...</summary>
+<summary>Show 52 more Testing repositories...</summary>
 
 | # | Repository | Description | Stars | Last Update |
 |---|------------|-------------|-------|-------------|
@@ -3271,7 +4602,7 @@ This repository contains a carefully curated list of the most popular and influe
 | 13 | [docker-android](https://github.com/budtmo/docker-android) | Android in docker solution with noVNC supported and video recording | ⭐ 13,522 | 2025-11-19 |
 | 14 | [httpbin](https://github.com/postmanlabs/httpbin) | HTTP Request & Response Service, written in Python + Flask. | ⭐ 13,388 | 2025-11-19 |
 | 15 | [pytest](https://github.com/pytest-dev/pytest) | The pytest framework makes it easy to write small tests, yet scales to support complex functional testing | ⭐ 13,291 | 2025-11-18 |
-| 16 | [mastg](https://github.com/OWASP/mastg) | The OWASP Mobile Application Security Testing Guide (MASTG) is a comprehensive manual for mobile app security testing and reverse engineering. It describes technical processes for verifying the OWASP Mobile Security Weakness Enumeration (MASWE) weaknesses, which are in alignment with the OWASP MASVS. | ⭐ 12,557 | 2025-11-19 |
+| 16 | [mastg](https://github.com/OWASP/mastg) | The OWASP Mobile Application Security Testing Guide (MASTG) is a comprehensive manual for mobile app security testing and reverse engineering. It describes technical processes for verifying the OWASP Mobile Security Weakness Enumeration (MASWE) weaknesses, which are in alignment with the OWASP MA... | ⭐ 12,557 | 2025-11-19 |
 | 17 | [strix](https://github.com/usestrix/strix) | Open-source AI agents for penetration testing | ⭐ 12,456 | 2025-11-19 |
 | 18 | [undetected-chromedriver](https://github.com/ultrafunkamsterdam/undetected-chromedriver) | Custom Selenium Chromedriver \| Zero-Config \| Passes ALL bot mitigation systems (like Distil / Imperva/ Datadadome / CloudFlare IUAM) | ⭐ 12,018 | 2025-11-19 |
 | 19 | [SeleniumBase](https://github.com/seleniumbase/SeleniumBase) | Python APIs for web automation, testing, and bypassing bot-detection with ease. | ⭐ 11,889 | 2025-11-18 |
@@ -3301,8 +4632,23 @@ This repository contains a carefully curated list of the most popular and influe
 | 43 | [pacu](https://github.com/RhinoSecurityLabs/pacu) | The AWS exploitation framework, designed for testing the security of Amazon Web Services environments. | ⭐ 4,976 | 2025-11-18 |
 | 44 | [mimesis](https://github.com/lk-geimfari/mimesis) | Mimesis is a robust data generator for Python that can produce a wide range of fake data in multiple languages. | ⭐ 4,636 | 2025-11-15 |
 | 45 | [Nettacker](https://github.com/OWASP/Nettacker) | Automated Penetration Testing Framework - Open-Source Vulnerability Scanner - Vulnerability Management | ⭐ 4,599 | 2025-11-18 |
-| 46 | [hexstrike-ai](https://github.com/0x4m4/hexstrike-ai) | HexStrike AI MCP Agents is an advanced MCP server that lets AI agents (Claude, GPT, Copilot, etc.) autonomously run 150+ cybersecurity tools for automated pentesting, vulnerability discovery, bug bounty automation, and security research. Seamlessly bridge LLMs with real-world offensive security capabilities. | ⭐ 4,558 | 2025-11-19 |
+| 46 | [hexstrike-ai](https://github.com/0x4m4/hexstrike-ai) | HexStrike AI MCP Agents is an advanced MCP server that lets AI agents (Claude, GPT, Copilot, etc.) autonomously run 150+ cybersecurity tools for automated pentesting, vulnerability discovery, bug bounty automation, and security research. Seamlessly bridge LLMs with real-world offensive security c... | ⭐ 4,558 | 2025-11-19 |
 | 47 | [Python-crawler-tutorial-starts-from-zero](https://github.com/Kr1s77/Python-crawler-tutorial-starts-from-zero) | python爬虫教程，带你从零到一，包含js逆向，selenium, tesseract OCR识别,mongodb的使用，以及scrapy框架 | ⭐ 4,539 | 2025-11-18 |
+| 48 | [pandera](https://github.com/unionai-oss/pandera) | A light-weight, flexible, and expressive statistical data testing library | ⭐ 4,090 | 2025-11-19 |
+| 49 | [huxley](https://github.com/facebookarchive/huxley) | A testing system for catching visual regressions in Web applications. | ⭐ 4,054 | 2025-11-17 |
+| 50 | [molecule](https://github.com/ansible/molecule) | An ansible-native testing framework for collections, playbooks, and roles with configurable workflows for testing any system or service | ⭐ 4,029 | 2025-11-18 |
+| 51 | [tox](https://github.com/tox-dev/tox) | Command line driven CI frontend and development task automation tool. | ⭐ 3,859 | 2025-11-18 |
+| 52 | [manticore](https://github.com/trailofbits/manticore) | Symbolic execution tool | ⭐ 3,806 | 2025-11-18 |
+| 53 | [pocsuite3](https://github.com/knownsec/pocsuite3) | pocsuite3 is an open-sourced remote vulnerability testing framework developed by the Knownsec 404 Team. | ⭐ 3,804 | 2025-11-18 |
+| 54 | [factory_boy](https://github.com/FactoryBoy/factory_boy) | A test fixtures replacement for Python | ⭐ 3,721 | 2025-11-15 |
+| 55 | [finmarketpy](https://github.com/cuemacro/finmarketpy) | Python library for backtesting trading strategies & analyzing financial markets (formerly pythalesians) | ⭐ 3,673 | 2025-11-18 |
+| 56 | [pytest-mock](https://github.com/pytest-dev/pytest-mock) | Thin-wrapper around the mock package for easier use with pytest | ⭐ 1,993 | 2025-11-18 |
+| 57 | [selenium-wire](https://github.com/wkeeling/selenium-wire) | Extends Selenium's Python bindings to give you the ability to inspect requests made by the browser. | ⭐ 1,978 | 2025-11-09 |
+| 58 | [powerfulseal](https://github.com/powerfulseal/powerfulseal) | A powerful testing tool for Kubernetes clusters. | ⭐ 1,974 | 2025-11-18 |
+| 59 | [pytest-cov](https://github.com/pytest-dev/pytest-cov) | Coverage plugin for pytest. | ⭐ 1,971 | 2025-11-18 |
+| 60 | [IsaacSim](https://github.com/isaac-sim/IsaacSim) | NVIDIA Isaac Sim™ is an open-source application on NVIDIA Omniverse for developing, simulating, and testing AI-driven robots in realistic virtual environments. | ⭐ 1,949 | 2025-11-19 |
+| 61 | [owtf](https://github.com/owtf/owtf) | Offensive Web Testing Framework (OWTF), is a framework which tries to unite great tools and make pen testing more efficient http://owtf.org https://twitter.com/owtfp | ⭐ 1,904 | 2025-11-19 |
+| 62 | [pybuilder](https://github.com/pybuilder/pybuilder) | Software build automation tool for Python. | ⭐ 1,901 | 2025-11-16 |
 
 </details>
 
@@ -3323,7 +4669,7 @@ This repository contains a carefully curated list of the most popular and influe
 | 10 | [maigret](https://github.com/soxoj/maigret) | 🕵️‍♂️ Collect a dossier on a person by username from thousands of sites | ⭐ 17,943 | 2025-11-19 |
 
 <details>
-<summary>Show 34 more Web Scraping repositories...</summary>
+<summary>Show 51 more Web Scraping repositories...</summary>
 
 | # | Repository | Description | Stars | Last Update |
 |---|------------|-------------|-------|-------------|
@@ -3361,35 +4707,23 @@ This repository contains a carefully curated list of the most popular and influe
 | 42 | [Python-crawler-tutorial-starts-from-zero](https://github.com/Kr1s77/Python-crawler-tutorial-starts-from-zero) | python爬虫教程，带你从零到一，包含js逆向，selenium, tesseract OCR识别,mongodb的使用，以及scrapy框架 | ⭐ 4,539 | 2025-11-18 |
 | 43 | [curl_cffi](https://github.com/lexiforest/curl_cffi) | Python binding for curl-impersonate fork via cffi. A http client that can impersonate browser tls/ja3/http2 fingerprints. | ⭐ 4,471 | 2025-11-18 |
 | 44 | [myGPTReader](https://github.com/myreader-io/myGPTReader) | A community-driven way to read and chat with AI bots - powered by chatGPT. | ⭐ 4,440 | 2025-11-17 |
-
-</details>
-
-
-## Scientific Computing
-
-| # | Repository | Description | Stars | Last Update |
-|---|------------|-------------|-------|-------------|
-| 1 | [data-science-ipython-notebooks](https://github.com/donnemartin/data-science-ipython-notebooks) | Data science Python notebooks: Deep learning (TensorFlow, Theano, Caffe, Keras), scikit-learn, Ka... | ⭐ 28,690 | 2025-11-19 |
-| 2 | [scipy](https://github.com/scipy/scipy) | SciPy library main repository | ⭐ 14,199 | 2025-11-19 |
-| 3 | [dask](https://github.com/dask/dask) | Parallel computing with task scheduling | ⭐ 13,603 | 2025-11-19 |
-| 4 | [awesome-math](https://github.com/rossant/awesome-math) | A curated list of awesome mathematics resources | ⭐ 12,124 | 2025-11-19 |
-| 5 | [cupy](https://github.com/cupy/cupy) | NumPy & SciPy for GPU | ⭐ 10,622 | 2025-11-18 |
-| 6 | [mlcourse.ai](https://github.com/Yorko/mlcourse.ai) | Open Machine Learning Course | ⭐ 10,332 | 2025-11-18 |
-| 7 | [KeymouseGo](https://github.com/taojy123/KeymouseGo) | 类似按键精灵的鼠标键盘录制和自动化操作 模拟点击和键入 \| automate mouse clicks and keyboard input | ⭐ 9,327 | 2025-11-18 |
-| 8 | [librosa](https://github.com/librosa/librosa) | Python library for audio and music analysis | ⭐ 8,009 | 2025-11-18 |
-| 9 | [warp](https://github.com/NVIDIA/warp) | A Python framework for accelerated simulation, data generation and spatial computing. | ⭐ 5,814 | 2025-11-19 |
-| 10 | [orange3](https://github.com/biolab/orange3) | 🍊 :bar_chart: :bulb: Orange: Interactive data analysis | ⭐ 5,469 | 2025-11-19 |
-
-<details>
-<summary>Show 5 more Scientific Computing repositories...</summary>
-
-| # | Repository | Description | Stars | Last Update |
-|---|------------|-------------|-------|-------------|
-| 11 | [eht-imaging](https://github.com/achael/eht-imaging) | Imaging, analysis, and simulation software for radio interferometry | ⭐ 5,308 | 2025-11-18 |
-| 12 | [PINNs](https://github.com/maziarraissi/PINNs) | Physics Informed Deep Learning: Data-driven Solutions and Discovery of Nonlinear Partial Differential Equations | ⭐ 5,279 | 2025-11-19 |
-| 13 | [astropy](https://github.com/astropy/astropy) | Astronomy and astrophysics core library | ⭐ 4,933 | 2025-11-19 |
-| 14 | [spack](https://github.com/spack/spack) | A flexible package manager that supports multiple versions, configurations, platforms, and compilers. | ⭐ 4,865 | 2025-11-19 |
-| 15 | [Cirq](https://github.com/quantumlib/Cirq) | Python framework for creating, editing, and invoking Noisy Intermediate-Scale Quantum (NISQ) circuits. | ⭐ 4,770 | 2025-11-18 |
+| 45 | [Skill_Seekers](https://github.com/yusufkaraaslan/Skill_Seekers) | Convert documentation websites, GitHub repositories, and PDFs into Claude AI skills with automatic conflict detection | ⭐ 4,219 | 2025-11-19 |
+| 46 | [weibo-crawler](https://github.com/dataabc/weibo-crawler) | 新浪微博爬虫，用python爬取新浪微博数据，并下载微博图片和微博视频 | ⭐ 4,186 | 2025-11-19 |
+| 47 | [ProxyBroker](https://github.com/constverum/ProxyBroker) | Proxy [Finder \| Checker \| Server]. HTTP(S) & SOCKS :performing_arts: | ⭐ 4,069 | 2025-11-18 |
+| 48 | [scylla](https://github.com/imWildCat/scylla) | Intelligent proxy pool for Humans™ to extract content from the internet and build your own Large Language Models in this new AI era | ⭐ 4,017 | 2025-11-17 |
+| 49 | [fake-useragent](https://github.com/fake-useragent/fake-useragent) | Up-to-date simple useragent faker with real world database | ⭐ 4,011 | 2025-11-18 |
+| 50 | [WeiboSpider](https://github.com/nghuyong/WeiboSpider) | 持续维护的新浪微博采集工具🚀🚀🚀 | ⭐ 3,979 | 2025-11-19 |
+| 51 | [twikit](https://github.com/d60/twikit) | Twitter API Scraper \| Without an API key \| Twitter Internal API \| Free \| Twitter scraper \| Twitter Bot | ⭐ 3,731 | 2025-11-18 |
+| 52 | [TorBot](https://github.com/DedSecInside/TorBot) | Dark Web OSINT Tool | ⭐ 3,609 | 2025-11-19 |
+| 53 | [toapi](https://github.com/elliotgao2/toapi) | Every web site provides APIs. | ⭐ 3,539 | 2025-11-13 |
+| 54 | [snoop](https://github.com/snooppr/snoop) | Snoop — инструмент разведки на основе открытых данных (OSINT world) | ⭐ 3,503 | 2025-11-18 |
+| 55 | [Gerapy](https://github.com/Gerapy/Gerapy) | Distributed Crawler Management Framework Based on Scrapy, Scrapyd, Django and Vue.js | ⭐ 3,490 | 2025-11-12 |
+| 56 | [feapder](https://github.com/Boris-code/feapder) | 🚀🚀🚀feapder is an easy to use, powerful crawler framework \| feapder是一款上手简单，功能强大的Python爬虫框架。内置AirSpider、Spider、TaskSpider、BatchSpider四种爬虫解决不同场景的需求。且支持断点续爬、监控报警、浏览器渲染、海量数据去重等功能。更有功能强大的爬虫管理系统feaplat为其提供方便的部署及调度 | ⭐ 3,482 | 2025-11-18 |
+| 57 | [vulnx](https://github.com/anouarbensaad/vulnx) | vulnx 🕷️ an intelligent Bot, Shell can achieve automatic injection, and help researchers detect security vulnerabilities CMS system. It can perform a quick CMS security detection, information collection (including sub-domain name, ip address, country information, organizational information and ti... | ⭐ 1,996 | 2025-11-17 |
+| 58 | [DXY-COVID-19-Crawler](https://github.com/BlankerL/DXY-COVID-19-Crawler) | 2019新型冠状病毒疫情实时爬虫及API \| COVID-19/2019-nCoV Realtime Infection Crawler and API | ⭐ 1,982 | 2025-10-13 |
+| 59 | [selenium-wire](https://github.com/wkeeling/selenium-wire) | Extends Selenium's Python bindings to give you the ability to inspect requests made by the browser. | ⭐ 1,978 | 2025-11-09 |
+| 60 | [dirhunt](https://github.com/Nekmo/dirhunt) | Find web directories without bruteforce | ⭐ 1,946 | 2025-11-17 |
+| 61 | [lightnovel-crawler](https://github.com/dipu-bd/lightnovel-crawler) | Generate and download e-books from online sources. | ⭐ 1,928 | 2025-11-19 |
 
 </details>
 
@@ -3410,13 +4744,56 @@ This repository contains a carefully curated list of the most popular and influe
 | 10 | [DeepLearningFlappyBird](https://github.com/yenchenlin/DeepLearningFlappyBird) | Flappy Bird hack using Deep Reinforcement Learning (Deep Q-learning). | ⭐ 6,791 | 2025-11-15 |
 
 <details>
-<summary>Show 3 more Game Development repositories...</summary>
+<summary>Show 12 more Game Development repositories...</summary>
 
 | # | Repository | Description | Stars | Last Update |
 |---|------------|-------------|-------|-------------|
 | 11 | [Games](https://github.com/CharlesPikachu/Games) | Games: Create interesting games in pure python. | ⭐ 5,290 | 2025-11-18 |
 | 12 | [PyBoy](https://github.com/Baekalfen/PyBoy) | Game Boy emulator written in Python | ⭐ 5,015 | 2025-11-15 |
 | 13 | [legendary](https://github.com/derrod/legendary) | Legendary - A free and open-source replacement for the Epic Games Launcher | ⭐ 4,990 | 2025-11-18 |
+| 14 | [SakuraLLM](https://github.com/SakuraLLM/SakuraLLM) | 适配轻小说/Galgame的日中翻译大模型 | ⭐ 4,123 | 2025-11-19 |
+| 15 | [free-python-games](https://github.com/grantjenks/free-python-games) | Free Python Games | ⭐ 3,857 | 2025-11-19 |
+| 16 | [NonSteamLaunchers-On-Steam-Deck](https://github.com/moraroy/NonSteamLaunchers-On-Steam-Deck) | Installs the latest UMU/GE-Proton and Non Steam Launchers under 1 Proton prefix folder and adds them to your steam library. Installs... Battle.net, Epic Games, Ubisoft, GOG, EA App, Amazon Games, itch.io , Legacy Games, The Humble Games Collection, IndieGala, Rockstar Games Launcher,PS Plus, Glyp... | ⭐ 3,829 | 2025-11-19 |
+| 17 | [PythonPlantsVsZombies](https://github.com/marblexu/PythonPlantsVsZombies) | a simple PlantsVsZombies game | ⭐ 3,674 | 2025-11-18 |
+| 18 | [football](https://github.com/google-research/football) | Check out the new game server: | ⭐ 3,510 | 2025-11-18 |
+| 19 | [evennia](https://github.com/evennia/evennia) | Python MUD/MUX/MUSH/MU* development system | ⭐ 1,960 | 2025-11-18 |
+| 20 | [osgameclones](https://github.com/opengaming/osgameclones) | Open Source Clones of Popular Games | ⭐ 1,925 | 2025-11-18 |
+| 21 | [arcade](https://github.com/pythonarcade/arcade) | Easy to use Python library for creating 2D arcade games. | ⭐ 1,905 | 2025-11-18 |
+| 22 | [youre-the-os](https://github.com/plbrault/youre-the-os) | A game where you are a computer's OS and you have to manage processes, memory and I/O events. | ⭐ 1,887 | 2025-11-18 |
+
+</details>
+
+
+## Scientific Computing
+
+| # | Repository | Description | Stars | Last Update |
+|---|------------|-------------|-------|-------------|
+| 1 | [data-science-ipython-notebooks](https://github.com/donnemartin/data-science-ipython-notebooks) | Data science Python notebooks: Deep learning (TensorFlow, Theano, Caffe, Keras), scikit-learn, Ka... | ⭐ 28,690 | 2025-11-19 |
+| 2 | [scipy](https://github.com/scipy/scipy) | SciPy library main repository | ⭐ 14,199 | 2025-11-19 |
+| 3 | [dask](https://github.com/dask/dask) | Parallel computing with task scheduling | ⭐ 13,603 | 2025-11-19 |
+| 4 | [awesome-math](https://github.com/rossant/awesome-math) | A curated list of awesome mathematics resources | ⭐ 12,124 | 2025-11-19 |
+| 5 | [cupy](https://github.com/cupy/cupy) | NumPy & SciPy for GPU | ⭐ 10,622 | 2025-11-18 |
+| 6 | [mlcourse.ai](https://github.com/Yorko/mlcourse.ai) | Open Machine Learning Course | ⭐ 10,332 | 2025-11-18 |
+| 7 | [KeymouseGo](https://github.com/taojy123/KeymouseGo) | 类似按键精灵的鼠标键盘录制和自动化操作 模拟点击和键入 \| automate mouse clicks and keyboard input | ⭐ 9,327 | 2025-11-18 |
+| 8 | [librosa](https://github.com/librosa/librosa) | Python library for audio and music analysis | ⭐ 8,009 | 2025-11-18 |
+| 9 | [warp](https://github.com/NVIDIA/warp) | A Python framework for accelerated simulation, data generation and spatial computing. | ⭐ 5,814 | 2025-11-19 |
+| 10 | [orange3](https://github.com/biolab/orange3) | 🍊 :bar_chart: :bulb: Orange: Interactive data analysis | ⭐ 5,469 | 2025-11-19 |
+
+<details>
+<summary>Show 10 more Scientific Computing repositories...</summary>
+
+| # | Repository | Description | Stars | Last Update |
+|---|------------|-------------|-------|-------------|
+| 11 | [eht-imaging](https://github.com/achael/eht-imaging) | Imaging, analysis, and simulation software for radio interferometry | ⭐ 5,308 | 2025-11-18 |
+| 12 | [PINNs](https://github.com/maziarraissi/PINNs) | Physics Informed Deep Learning: Data-driven Solutions and Discovery of Nonlinear Partial Differential Equations | ⭐ 5,279 | 2025-11-19 |
+| 13 | [astropy](https://github.com/astropy/astropy) | Astronomy and astrophysics core library | ⭐ 4,933 | 2025-11-19 |
+| 14 | [spack](https://github.com/spack/spack) | A flexible package manager that supports multiple versions, configurations, platforms, and compilers. | ⭐ 4,865 | 2025-11-19 |
+| 15 | [Cirq](https://github.com/quantumlib/Cirq) | Python framework for creating, editing, and invoking Noisy Intermediate-Scale Quantum (NISQ) circuits. | ⭐ 4,770 | 2025-11-18 |
+| 16 | [dm_control](https://github.com/google-deepmind/dm_control) | Google DeepMind's software stack for physics-based simulation and Reinforcement Learning environments, using MuJoCo. | ⭐ 4,327 | 2025-11-19 |
+| 17 | [deepxde](https://github.com/lululxvi/deepxde) | A library for scientific machine learning and physics-informed learning | ⭐ 3,627 | 2025-11-19 |
+| 18 | [ruptures](https://github.com/deepcharles/ruptures) | ruptures: change point detection in Python | ⭐ 1,936 | 2025-11-18 |
+| 19 | [PhySO](https://github.com/WassimTenachi/PhySO) | Physical Symbolic Optimization | ⭐ 1,923 | 2025-11-18 |
+| 20 | [mathematics_dataset](https://github.com/google-deepmind/mathematics_dataset) | This dataset code generates mathematical question and answer pairs, from a range of question types at roughly school-level difficulty. | ⭐ 1,916 | 2025-11-15 |
 
 </details>
 
@@ -3437,6 +4814,6 @@ If you find this collection helpful, please consider giving it a ⭐ star on Git
 
 ---
 
-*Last updated: 2025-11-19 07:15:34 UTC*
+*Last updated: 2025-11-19 07:33:52 UTC*
 
 *Made with ❤️ by the Python community*
