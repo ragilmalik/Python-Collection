@@ -24,22 +24,17 @@ def escape_markdown(text: str) -> str:
     """Escape pipe characters in markdown tables"""
     return text.replace('|', '\\|').replace('\n', ' ').replace('\r', '')
 
-def create_repo_table_row(repo: Dict, index: int, truncate: bool = False) -> str:
+def create_repo_table_row(repo: Dict, index: int) -> str:
     """Create a single table row for a repository"""
     name = escape_markdown(repo['name'])
     full_name = escape_markdown(repo['full_name'])
     description = escape_markdown(repo['description'])
 
-    # HARD LIMIT: Max 300 characters for descriptions to prevent table overflow
-    # Top visible rows get 100 chars, collapsible get 300 chars max
-    if truncate:
-        # Top visible rows - shorter for readability
-        if len(description) > 100:
-            description = description[:97] + '...'
-    else:
-        # Collapsible sections - hard limit to 300 chars
-        if len(description) > 300:
-            description = description[:297] + '...'
+    # HARD LIMIT: SAME for ALL rows to keep column widths consistent!
+    # Using 150 characters for ALL descriptions (top 10 AND collapsible)
+    MAX_DESC_LENGTH = 150
+    if len(description) > MAX_DESC_LENGTH:
+        description = description[:MAX_DESC_LENGTH - 3] + '...'
 
     stars = format_number(repo['stars'])
     updated = format_date(repo['last_updated'])
@@ -57,12 +52,12 @@ def generate_category_section(category: str, repos: List[Dict], show_top: int = 
     section += "| # | Repository | Description | Stars | Last Update |\n"
     section += "|---|------------|-------------|-------|-------------|\n"
 
-    # Top repos (always visible) - truncate for better readability
+    # Top repos (always visible) - SAME truncation as collapsible!
     top_repos = repos[:show_top]
     for idx, repo in enumerate(top_repos, 1):
-        section += create_repo_table_row(repo, idx, truncate=True) + "\n"
+        section += create_repo_table_row(repo, idx) + "\n"
 
-    # Remaining repos in collapsible section - show full descriptions
+    # Remaining repos in collapsible section - SAME truncation as top!
     remaining_repos = repos[show_top:]
     if remaining_repos:
         section += "\n<details>\n"
@@ -71,8 +66,8 @@ def generate_category_section(category: str, repos: List[Dict], show_top: int = 
         section += "|---|------------|-------------|-------|-------------|\n"
 
         for idx, repo in enumerate(remaining_repos, show_top + 1):
-            # Don't truncate descriptions in collapsible sections
-            section += create_repo_table_row(repo, idx, truncate=False) + "\n"
+            # SAME truncation for consistent column widths!
+            section += create_repo_table_row(repo, idx) + "\n"
 
         section += "\n</details>\n"
 
