@@ -28,14 +28,15 @@ def create_repo_table_row(repo: Dict, index: int) -> str:
     """Create a single table row for a repository"""
     name = escape_markdown(repo['name'])
     full_name = escape_markdown(repo['full_name'])
-    description = escape_markdown(repo['description'])
+    description = escape_markdown(repo.get('description', 'No description'))
 
-    # Truncate description if too long
-    if len(description) > 100:
-        description = description[:97] + '...'
+    # Truncate description to fit without cutting off
+    if len(description) > 80:
+        description = description[:77] + '...'
 
-    stars = format_number(repo['stars'])
-    updated = format_date(repo['last_updated'])
+    # Handle both field naming conventions
+    stars = format_number(repo.get('stargazers_count', repo.get('stars', 0)))
+    updated = format_date(repo.get('updated_at', repo.get('last_updated', '')))
 
     return f"| {index} | [{name}]({repo['html_url']}) | {description} | ⭐ {stars} | {updated} |"
 
@@ -94,7 +95,7 @@ def generate_readme(categorized_file: str = 'repos_categorized.json', output_fil
 
     # Calculate total repos
     total_repos = sum(len(repos) for repos in categorized.values())
-    total_stars = sum(repo['stars'] for repos in categorized.values() for repo in repos)
+    total_stars = sum(repo.get('stargazers_count', repo.get('stars', 0)) for repos in categorized.values() for repo in repos)
 
     # Start building README
     readme = "# 🐍 The Ultimate Python Projects Collection\n\n"

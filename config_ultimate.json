@@ -1,0 +1,20 @@
+{
+  "language": "python",
+  "min_stars": 0,
+  "include_readme": false,
+  "output_file": "ultimate_python_collection.xlsx",
+  "comments": {
+    "language": "Programming language to collect (python, javascript, java, go, rust, etc.)",
+    "min_stars": "Minimum stars (0 = ALL repos, 10 = repos with 10+ stars, etc.)",
+    "include_readme": "Fetch README files (false = faster, true = complete but slower)",
+    "output_file": "Output Excel filename",
+    "notes": [
+      "This config is for UNLIMITED collection (ALL repositories)",
+      "Set min_stars to 0 to collect EVERYTHING",
+      "Set include_readme to false for maximum speed",
+      "The script will run for hours/days to collect all repos",
+      "Checkpoints are saved every 500 repos - safe to interrupt!",
+      "Run again to resume from checkpoint"
+    ]
+  }
+}
