@@ -30,9 +30,16 @@ def create_repo_table_row(repo: Dict, index: int, truncate: bool = False) -> str
     full_name = escape_markdown(repo['full_name'])
     description = escape_markdown(repo['description'])
 
-    # Only truncate description for top visible rows if requested
-    if truncate and len(description) > 100:
-        description = description[:97] + '...'
+    # HARD LIMIT: Max 300 characters for descriptions to prevent table overflow
+    # Top visible rows get 100 chars, collapsible get 300 chars max
+    if truncate:
+        # Top visible rows - shorter for readability
+        if len(description) > 100:
+            description = description[:97] + '...'
+    else:
+        # Collapsible sections - hard limit to 300 chars
+        if len(description) > 300:
+            description = description[:297] + '...'
 
     stars = format_number(repo['stars'])
     updated = format_date(repo['last_updated'])
