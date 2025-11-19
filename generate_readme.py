@@ -31,8 +31,9 @@ def create_repo_table_row(repo: Dict, index: int) -> str:
     description = escape_markdown(repo['description'])
 
     # HARD LIMIT: SAME for ALL rows to keep column widths consistent!
-    # Using 150 characters for ALL descriptions (top 10 AND collapsible)
-    MAX_DESC_LENGTH = 150
+    # Using 500 characters for ALL descriptions (top 10 AND collapsible)
+    # This ensures descriptions are not cut off and fully visible
+    MAX_DESC_LENGTH = 500
     if len(description) > MAX_DESC_LENGTH:
         description = description[:MAX_DESC_LENGTH - 3] + '...'
 
