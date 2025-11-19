@@ -24,14 +24,14 @@ def escape_markdown(text: str) -> str:
     """Escape pipe characters in markdown tables"""
     return text.replace('|', '\\|').replace('\n', ' ').replace('\r', '')
 
-def create_repo_table_row(repo: Dict, index: int) -> str:
+def create_repo_table_row(repo: Dict, index: int, truncate: bool = False) -> str:
     """Create a single table row for a repository"""
     name = escape_markdown(repo['name'])
     full_name = escape_markdown(repo['full_name'])
     description = escape_markdown(repo['description'])
 
-    # Truncate description if too long
-    if len(description) > 100:
+    # Only truncate description for top visible rows if requested
+    if truncate and len(description) > 100:
         description = description[:97] + '...'
 
     stars = format_number(repo['stars'])
@@ -50,12 +50,12 @@ def generate_category_section(category: str, repos: List[Dict], show_top: int = 
     section += "| # | Repository | Description | Stars | Last Update |\n"
     section += "|---|------------|-------------|-------|-------------|\n"
 
-    # Top repos (always visible)
+    # Top repos (always visible) - truncate for better readability
     top_repos = repos[:show_top]
     for idx, repo in enumerate(top_repos, 1):
-        section += create_repo_table_row(repo, idx) + "\n"
+        section += create_repo_table_row(repo, idx, truncate=True) + "\n"
 
-    # Remaining repos in collapsible section
+    # Remaining repos in collapsible section - show full descriptions
     remaining_repos = repos[show_top:]
     if remaining_repos:
         section += "\n<details>\n"
@@ -64,7 +64,8 @@ def generate_category_section(category: str, repos: List[Dict], show_top: int = 
         section += "|---|------------|-------------|-------|-------------|\n"
 
         for idx, repo in enumerate(remaining_repos, show_top + 1):
-            section += create_repo_table_row(repo, idx) + "\n"
+            # Don't truncate descriptions in collapsible sections
+            section += create_repo_table_row(repo, idx, truncate=False) + "\n"
 
         section += "\n</details>\n"
 
@@ -92,9 +93,16 @@ def generate_readme(categorized_file: str = 'repos_categorized.json', output_fil
     # Sort categories by number of repos (descending)
     categorized = dict(sorted(categorized.items(), key=lambda x: len(x[1]), reverse=True))
 
-    # Calculate total repos
-    total_repos = sum(len(repos) for repos in categorized.values())
-    total_stars = sum(repo['stars'] for repos in categorized.values() for repo in repos)
+    # Calculate total UNIQUE repos (avoid double counting)
+    unique_repos = {}
+    for category, repos in categorized.items():
+        for repo in repos:
+            repo_id = repo.get('id', repo['html_url'])
+            if repo_id not in unique_repos:
+                unique_repos[repo_id] = repo
+
+    total_repos = len(unique_repos)
+    total_stars = sum(repo['stars'] for repo in unique_repos.values())
 
     # Start building README
     readme = "# 🐍 The Ultimate Python Projects Collection\n\n"
